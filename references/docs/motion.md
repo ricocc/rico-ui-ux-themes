@@ -259,6 +259,18 @@ theme: {
 
 ---
 
+## Motion Anti-Patterns (Based on Impeccable)
+
+**DON'T use bounce or elastic easing**—these were trendy in 2015 but now feel tacky and amateurish. Real objects don't bounce when they stop—they decelerate smoothly.
+
+**DON'T animate layout properties** (width, height, padding, margin)—use transform and opacity only. Animating layout properties triggers reflow and hurts performance.
+
+**DON'T animate everything**—animation fatigue is real. Use purposeful animations that enhance understanding.
+
+**DON'T ignore prefers-reduced-motion**—35% of adults over 40 have vestibular disorders. This is not optional.
+
+---
+
 ## Checklist (Designer Perspective)
 
 - [ ] Does the motion have physical meaning?

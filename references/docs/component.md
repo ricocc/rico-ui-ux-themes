@@ -20,19 +20,28 @@ Good components:
 
 ## Professional Component Decision Framework
 
+### Anti-Patterns (Based on Impeccable)
+
+**DON'T use placeholder text as labels**—placeholders disappear on input, leaving users without context.
+
+**DON'T remove focus indicators** without providing alternatives—it's an accessibility violation.
+
+**DON'T make every button primary**—hierarchy matters. Use ghost buttons, text links, and secondary styles.
+
 ### 1. States are Complete
 
-**Every component must consider all possible states.**
+**Every component must consider all possible states (8 states):**
 
 | State | Description | Design Focus |
 |-------|-------------|--------------|
 | **Default** | Initial state | Clearly identifiable |
 | **Hover** | Mouse over | Subtle "interactive here" cue |
-| **Focus** | Keyboard focus | Visible but not obtrusive |
+| **Focus** | Keyboard focus | Visible but not obtrusive (use `:focus-visible`) |
 | **Active** | Pressed | Confirm action |
 | **Disabled** | Unavailable | Clearly non-interactive |
 | **Loading** | In progress | Show progress |
 | **Error** | Problem | Clear problem explanation |
+| **Success** | Completed | Confirmation feedback |
 
 **Apple Approach**: Every Apple component has 10+ state combination tests.
 
@@ -131,21 +140,30 @@ Good components:
 
 ## Focus Management
 
-### Focus Visibility
+### Focus Visibility (Based on Impeccable)
 
-**Never use `outline: none` without providing an alternative.**
+**Never use `outline: none` without providing an alternative.** It's an accessibility violation.
+
+Use `:focus-visible` to show focus only for keyboard users:
 
 ```css
-/* ✅ Correct: Focus visible */
-button:focus-visible {
-  outline: 2px solid blue;
-  outline-offset: 2px;
-}
-
-/* Mouse users don't see, but keyboard users need it */
-button:focus:not(:focus-visible) {
+/* Hide focus ring for mouse/touch */
+button:focus {
   outline: none;
 }
+
+/* Show focus ring for keyboard */
+button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+```
+
+**Focus ring design principles**:
+- High contrast (3:1 minimum against adjacent colors)
+- 2-3px thick
+- Offset from element (not inside it)
+- Consistent across all interactive elements
 ```
 
 ### Focus Order

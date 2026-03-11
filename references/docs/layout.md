@@ -79,6 +79,14 @@ Distance = Relationship
 
 ## Grid System
 
+### Anti-Patterns (Based on Impeccable)
+
+**DON'T use 8pt grid exclusively**—8pt is too coarse. You'll frequently need 12px (between 8 and 16), which breaks the system.
+
+**Use 4pt base grid for granularity**: 4, 8, 12, 16, 24, 32, 48, 64, 96
+
+**DON'T nest cards inside cards**—visual noise that flattens hierarchy. Use spacing, typography, and subtle dividers instead.
+
 ### Apple Grid (8pt Grid)
 
 ```

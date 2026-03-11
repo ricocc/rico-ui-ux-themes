@@ -141,25 +141,32 @@ Good audits help teams:
 
 ---
 
-## Common Problem Patterns
+## Design Anti-Patterns Summary (Based on Impeccable)
 
-### Systemic Issues
-
-| Pattern | Signal | Solution |
-|---------|--------|----------|
-| Hardcoded | Same color value in multiple files | Establish design tokens |
-| Inconsistent | Same component types have different styles | Unify component library |
-| Missing states | Some states not designed | Add missing states |
-| Edge unhandled | Empty/loading/error states not designed | Add edge case designs |
-
-### UI Anti-patterns
+### Visual Anti-Patterns
 
 | Anti-pattern | Description | Solution |
 |--------------|-------------|----------|
-| Christmas tree | Too many colors | Simplify palette |
-| Prison bars | Too many lines | Increase spacing |
-| Font explosion | Too many font sizes | Reduce hierarchy |
-| Component orphans | Components without containers | Unify layout |
+| **Christmas tree** | Too many colors | Simplify palette, follow 60-30-10 rule |
+| **Prison bars** | Too many lines | Increase spacing, use whitespace |
+| **Font explosion** | Too many font sizes | Reduce hierarchy, use modular scale |
+| **Component orphans** | Components without containers | Unify layout |
+| **Cards everywhere** | Wrapping everything in cards | Use spacing and alignment for grouping |
+| **Nested cards** | Cards inside cards | Flatten hierarchy |
+
+### The AI Slop Test
+
+**Critical quality check**: If you showed this interface to someone and said "AI made this," would they believe you immediately? If yes, that's the problem.
+
+A distinctive interface should make someone ask "how was this made?" not "which AI made this?"
+
+Common AI-generated fingerprints:
+- Inter font
+- Purple gradients
+- Cards on cards
+- Generic icon + heading + text card patterns
+- Gray text on colored backgrounds
+- Rounded rectangles with generic shadows
 
 ---
 

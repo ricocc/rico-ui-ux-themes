@@ -123,6 +123,18 @@ font-feature-settings: 'tnum' on, 'lnum' on;
 
 ## Font Selection Decisions
 
+### Anti-Patterns (Based on Impeccable)
+
+**DON'T use overused fonts**—Inter, Roboto, Arial, Open Sans, system defaults unless appropriate for the context. These fonts are everywhere, making your design feel generic and "AI-generated."
+
+**Better alternatives**:
+- Instead of Inter → **Instrument Sans**, **Plus Jakarta Sans**, **Outfit**
+- Instead of Roboto → **Onest**, **Figtree**, **Urbanist**
+- Instead of Open Sans → **Source Sans 3**, **Nunito Sans**, **DM Sans**
+- For editorial/premium feel → **Fraunces**, **Newsreader**, **Lora**
+
+**When system fonts are appropriate**: Native apps, developer tools, performance-critical applications where font loading time matters.
+
 ### When to Use Which Font
 
 | Scenario | Recommended | Avoid |

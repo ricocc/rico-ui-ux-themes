@@ -47,7 +47,7 @@ If command ambiguous, respond with help message listing examples.
 
 2. **For theme creation**: Use visual reverse engineering via webReader tool on provided URL to analyze design patterns, extract color schemes, typography, spacing, and generate complete 14-chapter theme documentation saved to `references/styles/[theme-name].md`.
 
-3. **For theme application**: Load theme from `references/styles/`, analyze current code against design principles, perform 6-dimension check (color, typography, spacing, border-radius, shadow, interaction), and generate optimized code with CSS variables and component styles.
+3. **For theme application**: Load theme from `references/styles/`, analyze current code against design principles, perform 8-dimension check (color, typography, spacing, border-radius, shadow, interaction, icons, gradients), and generate optimized code with CSS variables and component styles.
 
 4. **Natural language adjustments**: Handle requests like "make it more vibrant" by modifying color saturation, "increase rounded corners" by adjusting border-radius values, or "add more whitespace" by updating spacing system.
 
@@ -130,11 +130,6 @@ Before optimization, analyze the current state and make informed decisions based
 
 ### 3. Gradient Evaluation
 
-**Impeccable Motion Principles:**
-- Duration: 100-150ms for instant feedback, 200-300ms for state changes, 300-500ms for layout changes
-- Easing: Use exponential curves (ease-out-quart/quint/expo), avoid bounce/elastic
-- Animate only transform and opacity—never layout properties
-
 **DO**: Understand gradient purpose before making changes
 **DO**: Consider if gradient serves a functional role (CTA emphasis, visual hierarchy)
 **DO**: Adapt gradient colors while preserving structure when appropriate
@@ -202,6 +197,57 @@ When analyzing code, evaluate these dimensions and document findings:
 6. **Interaction** - 8 states implemented, hover/focus/active states, animations, feedback mechanisms
 7. **Icons** - System used, purpose classification, theme compatibility, accessibility
 8. **Gradients** - Purpose identification, theme fit assessment, brand identity preservation
+
+---
+
+## Design Anti-Patterns (What NOT to Do)
+
+Based on Impeccable's anti-patterns and common AI generation mistakes:
+
+### Color Anti-Patterns
+- **DON'T use gray text on colored backgrounds**—it looks washed out; use a shade of the background color instead
+- **DON'T use pure black (#000) or pure white (#fff)**—always tint; they don't exist in nature
+- **DON'T use the "AI color palette"**—cyan-on-dark, purple-to-blue gradients, neon accents on dark
+- **DON'T overuse brand colors**—accent works because it's rare (≤10% of page)
+
+### Typography Anti-Patterns
+- **DON'T use overused fonts**—Inter, Roboto, Arial, Open Sans, system defaults (unless appropriate)
+- **DON'T use monospace as lazy shorthand for "technical"**—it should serve a real purpose
+- **DON'T use too many font sizes close together**—create muddy hierarchy; use fewer sizes with more contrast
+- **DON'T ignore fallback fonts**—always define proper font stacks
+
+### Layout Anti-Patterns
+- **DON'T wrap everything in cards**—not everything needs a container
+- **DON'T nest cards inside cards**—visual noise, flatten the hierarchy
+- **DON'T use identical card grids**—same-sized cards repeated endlessly look templated
+- **DON'T center everything**—left-aligned with asymmetry feels more designed
+- **DON'T use the hero metric layout template**—big number, small label, gradient accent
+
+### Visual Details Anti-Patterns
+- **DON'T use glassmorphism everywhere**—blur effects should have purpose, not decorative
+- **DON'T use sparklines as decoration**—tiny charts that convey nothing meaningful
+- **DON'T use generic drop shadows**—safe and forgettable
+- **DON'T use rounded rectangles with thick colored border on one side**—lazy accent that rarely looks intentional
+
+### Motion Anti-Patterns
+- **DON'T use bounce or elastic easing**—feels dated and tacky; real objects decelerate smoothly
+- **DON'T animate layout properties** (width, height, padding, margin)—use transform and opacity only
+- **DON'T animate everything**—animation fatigue is real
+- **DON'T ignore prefers-reduced-motion**—35% of adults over 40 have vestibular disorders
+
+### Interaction Anti-Patterns
+- **DON'T remove focus indicators** without replacement—accessibility violation
+- **DON'T use placeholders as labels**—they disappear on input
+- **DON'T make every button primary**—hierarchy matters; use ghost buttons, text links
+- **DON'T rely on gestures as the only way** to perform actions—provide visible fallbacks
+
+### The AI Slop Test
+
+**Critical quality check**: If you showed this interface to someone and said "AI made this," would they believe you immediately? If yes, that's the problem.
+
+A distinctive interface should make someone ask "how was this made?" not "which AI made this?"
+
+Review the anti-patterns above—they are the fingerprints of AI-generated work from 2024-2025.
 
 ---
 
@@ -543,15 +589,32 @@ Generating theme file...
 
 [Reading login page code...]
 
-Applying Trust Finance style to your login page:
+**Analysis Results:**
+- Project mode: Dual-mode detected (supports light/dark via `prefers-color-scheme`)
+- Theme mode: Claude theme has both light and dark definitions ✓
+- Icons: Found 5 functional icons (navigation), 2 status icons
+- Gradients: Found 1 gradient button (CTA)
 
-**Key Changes:**
-1. Primary button color: #0052CC (deep blue)
-2. Border radius: 6px (from 4px)
-3. Button height: 44px (touch-friendly)
-4. Box shadow: 0 2px 8px rgba(0,0,0,0.12) (subtle)
-5. Typography: Inter font family
-6. Animations: 150ms ease-out
+**Applying Claude style with Impeccable principles:**
+
+**Key Decisions:**
+1. Theme mode: Dual-mode CSS variables generated
+2. Icons: Preserved all functional icons, adapted colors for theme consistency
+3. Gradient: Preserved CTA gradient, adapted brand colors to Claude's ocher orange
+4. Applied 8-dimension check:
+   - Color: Adjusted to warm white tones, OKLCH recommended
+   - Typography: Changed to distinctive font (not Inter), 14px base
+   - Spacing: 4pt grid system, compact layout
+   - Border-radius: 6px for buttons, 8px for cards
+   - Shadow: Subtle shadows for depth
+   - Interaction: 8 states implemented, focus-visible rings added
+   - Icons: Preserved with theme-compatible colors
+   - Gradients: Preserved CTA gradient structure
+
+**Generated code includes:**
+- CSS variables for both light and dark modes
+- prefers-reduced-motion support
+- WCAG AA compliant contrast ratios
 
 [Generating optimized code...]
 

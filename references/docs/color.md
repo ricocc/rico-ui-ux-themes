@@ -190,6 +190,18 @@ theme: {
 
 ---
 
+## Color Anti-Patterns (Based on Impeccable)
+
+**DON'T use gray text on colored backgrounds**—it looks washed out and "dead." Use a darker shade of the background color instead.
+
+**DON'T use pure black (#000) or pure white (#fff)**—they don't exist in nature. Always tint. Use oklch(12-18%) for dark backgrounds.
+
+**DON'T use the "AI color palette"**—cyan-on-dark, purple-to-blue gradients, neon accents on dark backgrounds are telltale signs of AI-generated design.
+
+**DON'T overuse brand colors**—accent works because it's rare. Following 60-30-10 rule: 60% neutrals, 30% secondary, 10% accent.
+
+---
+
 ## Checklist (Designer Perspective)
 
 - [ ] Does the color convey the right emotion?
