@@ -26,29 +26,32 @@ One-click visual and interaction design optimization for websites. Supports 20 b
 
 ## Installation
 
-### Quick Install (Recommended)
+### Method 1: One-click Install via npx (Recommended)
 
 ```bash
-npx @ricocc/rico-ui-ux-themes
+npx skills add https://github.com/ricocc/rico-ui-ux-themes.git
 ```
 
-That's it! Restart Claude Desktop, then use `rico optimize design` or natural language commands.
+This is the simplest way - it automatically installs the skill to the correct directory.
 
-### Manual Download
-
-1. Download [ZIP](https://github.com/ricocc/rico-ui-ux-themes/archive/refs/heads/main.zip)
-2. Extract and place the `rico-ui-ux-themes` folder to your Claude skills directory:
-   - macOS/Linux: `~/.claude/skills/`
-   - Windows: `%USERPROFILE%\.claude\skills\`
-3. Restart Claude Desktop
-
-### Clone via Git
+### Method 2: Clone via Git
 
 ```bash
-git clone https://github.com/ricocc/rico-ui-ux-themes.git ~/.claude/skills/
+git clone https://github.com/ricocc/rico-ui-ux-themes.git ~/.claude/skills/rico-ui-ux-themes
 ```
 
-Restart Claude Desktop after cloning.
+### Method 3: Manual Install
+
+1. Download the ZIP file or clone locally
+2. Copy the `rico-ui-ux-themes` folder to Claude Code's skills directory:
+   - **macOS/Linux**: `~/.claude/skills/`
+   - **Windows**: `%USERPROFILE%\.claude\skills\`
+3. Ensure folder structure:
+   ```
+   ~/.claude/skills/rico-ui-ux-themes/
+   ├── SKILL.md       # Skill definition file
+   └── README.md      # Documentation
+   ```
 
 ### Verify Installation
 

@@ -24,31 +24,36 @@
 
 ## 安装方法
 
-### 快速安装（推荐）
+### 方法一：通过 npx 一键安装（推荐）
 
 ```bash
-npx @ricocc/rico-ui-ux-themes
+npx skills add https://github.com/ricocc/rico-ui-ux-themes.git
 ```
 
-搞定！重启 Claude Desktop 后，即可使用 `rico 优化设计` 或自然语言命令。
+这是最简单的安装方式，会自动将技能安装到正确的目录。
 
-### 手动下载
-
-1. 下载 [ZIP](https://github.com/ricocc/rico-ui-ux-themes/archive/refs/heads/main.zip)
-2. 解压后将 `rico-ui-ux-themes` 文件夹放到 Claude 技能目录：
-   - macOS/Linux: `~/.claude/skills/`
-   - Windows: `%USERPROFILE%\.claude\skills\`
-3. 重启 Claude Desktop
-
-### Git 克隆
+### 方法二：通过 Git 克隆
 
 ```bash
-git clone https://github.com/ricocc/rico-ui-ux-themes.git ~/.claude/skills/
+git clone https://github.com/ricocc/rico-ui-ux-themes.git ~/.claude/skills/rico-ui-ux-themes
 ```
 
-克隆后重启 Claude Desktop。
+### 方法三：手动安装
+
+1. 下载本项目的 ZIP 文件或克隆到本地
+2. 将 `rico-ui-ux-themes` 文件夹复制到 Claude Code 的 skills 目录：
+   - **macOS/Linux**: `~/.claude/skills/`
+   - **Windows**: `%USERPROFILE%\.claude\skills\`
+3. 确保文件夹结构如下：
+   ```
+   ~/.claude/skills/rico-ui-ux-themes/
+   ├── SKILL.md       # 技能定义文件
+   └── README.md      # 说明文档
+   ```
 
 ### 验证安装
+
+重启 Claude Code 或重新加载 skills 后，输入：
 
 ```
 rico 有哪些主题
