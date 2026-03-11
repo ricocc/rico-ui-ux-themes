@@ -322,7 +322,12 @@ Based on your product type:
 
 **Last Updated**: 2026-03-11
 
-**Maintainer**:  [@ricouii](https://x.com/ricouii)
+- **Maintainer**:  [X @ricouii](https://x.com/ricouii)
 
-**Blog**: [rico'blog](https://ricoui.com)
+- **Blog**: [ricoui.com](https://ricoui.com)
 
+- **WeChat**: Rico的设计漫想
+
+<p align="left">
+  <img src="https://ricoui.com/assets/about/wx.png" alt="WeChat QR" width="600">
+</p>

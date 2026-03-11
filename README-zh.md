@@ -322,7 +322,12 @@ rico-ui-ux-themes/
 
 **最后更新**：2026-03-11
 
-**维护者**： [@ricouii](https://x.com/ricouii)
+- **维护者**：[推特@ricouii](https://x.com/ricouii)
 
-**博客**：[rico'blog](https://ricoui.com)
+- **博客**：[ricoui.com](https://ricoui.com)
 
+- **微信公众号**: Rico的设计漫想
+
+<p align="left">
+  <img src="https://ricoui.com/assets/about/wx.png" alt="WeChat QR" width="600">
+</p>
