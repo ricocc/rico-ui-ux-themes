@@ -55,6 +55,156 @@ If command ambiguous, respond with help message listing examples.
 
 ---
 
+## Optimization Analysis Framework
+
+Before optimization, analyze the current state and make informed decisions based on design principles.
+
+### 1. Theme Mode Detection & Adaptation
+
+→ *Consult [color reference](references/docs/color.md) for dual-mode color systems. Also see Impeccable's color principles below.*
+
+**Impeccable Color Principles:**
+- Use **OKLCH** color space for perceptually uniform palettes
+- Add subtle brand hue to neutrals (tinted neutrals: chroma 0.01)
+- Never use pure black (#000) or pure gray—always tint
+- Follow 60-30-10 rule: 60% neutrals, 30% secondary, 10% accent
+
+**DO**: Detect existing theme mode support in the project
+**DO**: Check if selected theme has both light and dark color definitions
+**DO**: Ensure optimized styles work in all detected modes
+**DON'T**: Apply single-mode styles to a dual-mode project without adaptation
+**DON'T**: Ignore existing dark mode implementation
+
+**Detection Checklist:**
+- Look for `prefers-color-scheme` media queries
+- Look for `[data-theme]`, `[data-mode]`, `.dark`, `.dark-mode` selectors
+- Look for CSS variables with `-dark` suffix or light/dark pairs
+
+**Adaptation Decision Matrix:**
+
+| Project Mode | Theme Support | Recommended Action |
+|-------------|--------------|-------------------|
+| Dual-mode | Both defined | Generate CSS variables for both modes |
+| Dual-mode | Only dark | Option A: Generate light mode via OKLCH inversion; Option B: Ask user |
+| Dual-mode | Only light | Option A: Generate dark mode via OKLCH inversion; Option B: Ask user |
+| Light-only | Any | Apply light mode colors, adapt if theme is dark-first |
+| Dark-only | Any | Apply dark mode colors, adapt if theme is light-first |
+
+**When theme lacks a mode (e.g., Agent Dark only has dark colors):**
+- Use OKLCH color space to generate complementary light/dark variants
+- Maintain brand color hue while adjusting lightness
+- Or inform user and ask for preference
+
+**Dark Mode Specific (from Impeccable):**
+- Dark mode is NOT inverted light mode
+- Use lighter surfaces for depth (not shadows)
+- Reduce text font weight slightly in dark mode
+- Never use pure black—use oklch(12-18%) dark gray
+
+### 2. Icon Handling
+
+**Impeccable Interaction Principles:**
+- Every interactive element needs 8 states: Default, Hover, Focus, Active, Disabled, Loading, Error, Success
+- Focus rings: Use `:focus-visible`, never `outline: none` without replacement
+- Touch targets: Minimum 44x44px
+
+**DO**: Analyze icon purpose before making changes
+**DO**: Preserve functional icons that convey meaning (navigation, actions, status)
+**DO**: Adapt icon colors for theme consistency when appropriate
+**DON'T**: Remove icons without understanding their purpose
+**DON'T**: Replace icon systems without migration strategy
+
+**Icon Analysis Framework:**
+
+| Icon Type | Purpose | Optimization Approach |
+|-----------|---------|----------------------|
+| Functional | Navigation, actions, status indicators | Preserve, adapt color if needed |
+| Decorative | Visual enhancement, brand identity | Can adapt style/color to match theme |
+| Interactive | Buttons, toggles, clickable elements | Maintain recognizability, adapt to theme |
+| Status | Success, error, warning indicators | Keep semantic meaning, adapt colors |
+
+**Color Adaptation Guidelines:**
+- SVG icons: Adjust `fill`, `stroke`, or use `currentColor`
+- Icon fonts: Ensure font-family is maintained, adjust color property
+- Image icons: Consider CSS filters for dark/light mode adaptation
+
+### 3. Gradient Evaluation
+
+**Impeccable Motion Principles:**
+- Duration: 100-150ms for instant feedback, 200-300ms for state changes, 300-500ms for layout changes
+- Easing: Use exponential curves (ease-out-quart/quint/expo), avoid bounce/elastic
+- Animate only transform and opacity—never layout properties
+
+**DO**: Understand gradient purpose before making changes
+**DO**: Consider if gradient serves a functional role (CTA emphasis, visual hierarchy)
+**DO**: Adapt gradient colors while preserving structure when appropriate
+**DON'T**: Replace gradients with solid colors without evaluating purpose
+**DON'T**: Ignore gradient's role in brand identity
+
+**Gradient Analysis Framework:**
+
+| Gradient Purpose | Example | Optimization Approach |
+|-----------------|---------|----------------------|
+| Brand identity | Hero backgrounds, signature buttons | Adapt colors, preserve gradient structure |
+| CTA emphasis | Primary action buttons | Evaluate if theme's button style is more effective |
+| Visual depth | Card backgrounds, overlays | Adapt to theme's depth language |
+| Decorative | Accents, highlights | Consider theme's aesthetic direction |
+
+**Decision Factors:**
+- Does the selected theme have a specific gradient style?
+- Is the gradient a key brand element or functional tool?
+- Would solid colors better serve the theme's aesthetic?
+- User preference (ask if unclear)
+
+### 4. Typography Analysis
+
+→ *Consult [typography reference](references/docs/typography.md). Also see Impeccable principles below.*
+
+**Impeccable Typography Principles:**
+- Use **modular scale** with fewer sizes but more contrast (xs, sm, base, lg, xl+)
+- Choose distinctive fonts—avoid Inter, Roboto, Open Sans (too generic)
+- Use `ch` units for measure (max-width: 65ch)
+- Line-height scales inversely with line length
+- Minimum 16px body text for accessibility
+- Use `font-display: swap` and match fallback metrics
+
+### 5. Spacing & Layout Analysis
+
+→ *Consult [layout reference](references/docs/layout.md). Also see Impeccable principles below.*
+
+**Impeccable Spatial Principles:**
+- Use **4pt base grid** (not 8pt) for granularity: 4, 8, 12, 16, 24, 32, 48, 64, 96
+- Use `gap` instead of margins for sibling spacing
+- Cards are overused—use spacing and alignment for grouping
+- Never nest cards inside cards
+- Use container queries (`@container`) for component-level responsiveness
+- Create hierarchy through multiple dimensions: size, weight, color, position, space
+
+### 6. Motion & Animation Analysis
+
+→ *Consult [motion reference](references/docs/motion.md). Also see Impeccable principles below.*
+
+**Impeccable Motion Principles:**
+- Use `prefers-reduced-motion` for accessibility (35% of adults over 40 have vestibular disorders)
+- Exit animations should be ~75% of enter duration
+- Use stagger with cap—don't stagger too many items
+- Perceived performance: 80ms threshold feels instant
+
+### 8-Dimension Analysis Checklist
+
+When analyzing code, evaluate these dimensions and document findings:
+
+1. **Color** - Contrast ratios (WCAG AA 4.5:1, AAA 7:1), saturation levels, brand color usage (≤10%), theme mode support, tinted neutrals
+2. **Typography** - Font scale, line-height rhythm, weight distribution, font family choices (distinctive vs generic), readability
+3. **Spacing** - Grid system used (4pt base), whitespace rhythm, compactness level, gap vs margin usage
+4. **Border Radius** - Size consistency, style unity with theme, avoid over-rounding
+5. **Shadow** - Weight, consistency, purpose (depth vs emphasis), subtle is better
+6. **Interaction** - 8 states implemented, hover/focus/active states, animations, feedback mechanisms
+7. **Icons** - System used, purpose classification, theme compatibility, accessibility
+8. **Gradients** - Purpose identification, theme fit assessment, brand identity preservation
+
+---
+
 ## Quick Start
 
 ### First Time Use
@@ -280,25 +430,28 @@ User Input: rico 用 [主题] 风格优化
     ↓
 ┌─────────────────────────────────────────┐
 │  1. Load theme from references/styles/    │
-│  2. Analyze current code                 │
-│  3. 6-dimension check:                   │
-│     - Color / Typography / Spacing       │
-│     - Border-radius / Shadow / Interaction │
-│  4. Generate optimized code              │
-│  5. Explain key changes                  │
+│  2. Detect project theme mode support     │
+│  3. Check theme's light/dark definitions │
+│  4. Determine adaptation strategy        │
+│  5. Analyze code: 8-dimension check     │
+│  6. Apply Impeccable design principles   │
+│  7. Generate optimized code              │
+│  8. Explain key decisions               │
 └─────────────────────────────────────────┘
 ```
 
-### Analysis Dimensions (6-Dimension Check)
+### Analysis Dimensions (8-Dimension Check)
 
 AI checks these design dimensions:
 
-1. **Color** - Contrast, saturation, brand color usage
+1. **Color** - Contrast ratios, saturation, brand color usage, light/dark theme support, tinted neutrals
 2. **Typography** - Font size, line-height, weight, font family
 3. **Spacing** - Grid system, whitespace, compactness
 4. **Border Radius** - Size consistency, style unity
 5. **Shadow** - Weight, consistency, meaningful
 6. **Interaction** - Button/link states, animations, feedback
+7. **Icons** - All original icons preserved (SVG, icon fonts, images)
+8. **Gradients** - All gradient backgrounds preserved
 
 ---
 
@@ -523,11 +676,20 @@ AI: Increasing to 12px...
 
 Optimized code includes:
 
-1. **CSS Variables** - Complete color, spacing, typography system
-2. **Component Styles** - Button, input, card, navigation styles
+1. **CSS Variables** - Complete color, spacing, typography system with appropriate theme mode support (using OKLCH recommended)
+2. **Component Styles** - Button, input, card, navigation styles adapted to theme
 3. **Responsive Design** - Mobile, tablet, desktop breakpoints
-4. **Accessibility** - WCAG 2.1 AA compliant
-5. **Code Comments** - Explanation of key design decisions
+4. **Accessibility** - WCAG 2.1 AA compliant (4.5:1 for text, 3:1 for UI)
+5. **Code Comments** - Explanation of key design decisions and rationale
+6. **Icon Handling** - Icons preserved or adapted with explanation
+7. **Gradient Handling** - Gradients preserved, adapted, or replaced with explanation
+8. **Motion Support** - Include prefers-reduced-motion support
+
+**Output should include a brief decision summary:**
+- Theme mode strategy applied (dual-mode / single-mode)
+- Icon handling decisions with rationale
+- Gradient handling decisions with rationale
+- Key Impeccable principles applied
 
 ---
 
