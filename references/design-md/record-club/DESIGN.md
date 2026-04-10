@@ -1,10 +1,6 @@
-# Record Club Style
+﻿# Design System Inspired by Record Club Style
 
-Retro, Vinyl, Analog, Music, Nostalgic
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -48,13 +44,15 @@ Record Club design philosophy creates a nostalgic vinyl aesthetic for music plat
 
 ---
 
-## Overview
+---
 
 Record Club style is designed for record stores, music platforms, vinyl communities, and audio culture brands. Warm earth tones with vintage textures, suitable for conveying the warmth and authenticity of analog music culture.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -147,90 +145,66 @@ Record Club style is designed for record stores, music platforms, vinyl communit
 
 ---
 
-## Interaction Philosophy
+### Paper Texture Overlay
 
-### Animation Principles
+```css
+.paper-texture {
+  position: relative;
+}
 
-**Smooth, Organic, Mechanical**
-
-Vinyl culture combines smooth organic motion with mechanical precision.
-
-#### State Feedback
-
-- Hover: Subtle warm overlay
-- Click: Mechanical press feel
-- Transitions: Smooth rotation (vinyl spin)
-
-#### Transition Duration
-
-- Fast: 200ms (button states)
-- Normal: 300ms (panel transitions)
-- Slow: 500ms (vinyl rotation animations)
-
-**Why These Durations?**
-- Matches turntable rotation feel
-- Organic, not digital
-- Reflects physical media interaction
-
-#### Signature Animations
-
-- Vinyl spin animation (playing state)
-- Record slide animation (selection)
-- Needle drop animation (play start)
-- Groove texture movement
-
-### Feedback Mechanisms
-
-**Tactile, Auditory, Visual**
-
-- Button press: Mechanical feel
-- Vinyl selection: Subtle movement
-- Play state: Rotation animation
-- Volume control: Analog knob feel
+.paper-texture::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  opacity: 0.5;
+}
+```
 
 ---
 
-## Layout Principles
+---
 
-### Spacing Strategy
+## 3. Typography Rules
 
-**Classic Grid - Organized Collection**
+```css
+--font-size-xs: 11px;
+--font-size-sm: 13px;
+--font-size-base: 15px;
+--font-size-md: 17px;
+--font-size-lg: 19px;
+--font-size-xl: 24px;
+--font-size-2xl: 32px;
+--font-size-3xl: 40px;
+--font-size-4xl: 56px;
+```
 
-- Traditional grid layouts
-- Generous spacing for browsing
-- Collection-focused display
+### Font Weights
 
-**Common Spacing:**
+```css
+--font-weight-light: 300;
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+```
 
-- Small spacing: 12px, 16px
-- Medium spacing: 24px, 32px
-- Large spacing: 48px, 64px
+### Font Family
 
-### Album-First Layout
-
-**Cover Art Priority**
-
-Record Club puts album artwork front and center:
-
-- Large album covers
-- Grid-based collection views
-- Visual browsing experience
-
-**Why This Layout?**
-- Vinyl is visual
-- Cover art is iconic
-- Browsing is discovery
-
-### Content Max Width
-
-- Collection grid: 1400px
-- Album detail: 800px
-- Sidebar: 280px
-- Mobile: 100%
+```css
+/* Vintage-inspired fonts */
+--font-family: 'Crimson Pro', 'Merriweather', Georgia, serif;
+--font-family-display: 'Playfair Display', 'DM Serif Display', Georgia, serif;
+--font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+--font-family-mono: 'Courier New', 'Fira Code', monospace;
+```
 
 ---
 
-## Component Design Decisions
+---
+
+## 4. Component Stylings
 
 ### Vinyl Record Element
 
@@ -276,212 +250,7 @@ Record Club puts album artwork front and center:
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: Record Store
-
-**Core Applications:**
-
-- Collection grid display
-- Genre categorization
-- New arrivals section
-- Wishlist functionality
-
-**Adjustments:**
-
-- Add inventory management
-- Include price filtering
-- Optimize for browsing
-
-### Scenario 2: Music Streaming (Vinyl Theme)
-
-**Core Applications:**
-
-- Now playing vinyl animation
-- Queue as record stack
-- Artist pages
-- Playlist creation
-
-**Adjustments:**
-
-- Add streaming functionality
-- Include audio quality settings
-- Optimize playback experience
-
-### Scenario 3: Vinyl Collection Manager
-
-**Core Applications:**
-
-- Collection cataloging
-- Wantlist management
-- Value tracking
-- Listening history
-
-**Adjustments:**
-
-- Add barcode scanning
-- Include marketplace links
-- Enable collection sharing
-
-### Scenario 4: Music Blog/Review
-
-**Core Applications:**
-
-- Album reviews
-- Featured articles
-- Genre exploration
-- Artist interviews
-
-**Adjustments:**
-
-- Add rich text support
-- Include audio snippets
-- Enable comments
-
-### Scenario 5: Vinyl Community
-
-**Core Applications:**
-
-- Member profiles
-- Collection sharing
-- Discussion forums
-- Marketplace
-
-**Adjustments:**
-
-- Add social features
-- Include trading functionality
-- Enable event calendar
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Modern Minimalist Overdose
-
-- Wrong: Clean, sterile, white-space-heavy
-- Correct: Warm, textured, nostalgic
-- Reason: Loses vinyl warmth and character
-
-#### Error 2: Digital-First Animations
-
-- Wrong: Bouncy, springy, fast animations
-- Correct: Smooth, mechanical, organic
-- Reason: Breaks analog illusion
-
-#### Error 3: Cool Color Temperature
-
-- Wrong: Blue undertones, cool grays
-- Correct: Warm earth tones, cream
-- Reason: Feels cold, not vinyl-warm
-
-#### Error 4: Sans-Serif Everything
-
-- Wrong: All sans-serif typography
-- Correct: Mix serif display with clean body
-- Reason: Loses vintage character
-
-#### Error 5: Flat Design
-
-- Wrong: Completely flat, no texture
-- Correct: Subtle textures, tactile feel
-- Reason: Loses physical media quality
-
-#### Error 6: Small Album Art
-
-- Wrong: Tiny thumbnails
-- Correct: Large, prominent album art
-- Reason: Album art is central to vinyl
-
-### Negative Checklist
-
-- Don't use cool color temperatures
-- Don't use flat, textureless design
-- Don't use all sans-serif fonts
-- Don't make album art small
-- Don't use bouncy digital animations
-- Don't ignore the vinyl record motif
-- Don't sacrifice warmth for minimalism
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 11px;
---font-size-sm: 13px;
---font-size-base: 15px;
---font-size-md: 17px;
---font-size-lg: 19px;
---font-size-xl: 24px;
---font-size-2xl: 32px;
---font-size-3xl: 40px;
---font-size-4xl: 56px;
-```
-
-### Font Weights
-
-```css
---font-weight-light: 300;
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
-```
-
-### Font Family
-
-```css
-/* Vintage-inspired fonts */
---font-family: 'Crimson Pro', 'Merriweather', Georgia, serif;
---font-family-display: 'Playfair Display', 'DM Serif Display', Georgia, serif;
---font-family-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
---font-family-mono: 'Courier New', 'Fira Code', monospace;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 8px;
---space-2: 12px;
---space-3: 16px;
---space-4: 24px;
---space-5: 32px;
---space-6: 48px;
---space-8: 64px;
---space-10: 80px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-none: 0;
---radius-sm: 2px;
---radius-md: 4px;
---radius-lg: 8px;
---radius-full: 9999px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 3px rgba(26, 24, 20, 0.1);
---shadow-md: 0 4px 8px rgba(26, 24, 20, 0.15);
---shadow-lg: 0 8px 24px rgba(26, 24, 20, 0.2);
---shadow-inset: inset 0 2px 4px rgba(26, 24, 20, 0.1);
-```
-
----
-
-## Component Specifications
 
 ### Vinyl Record
 
@@ -806,42 +575,240 @@ Record Club puts album artwork front and center:
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**Classic Grid - Organized Collection**
+
+- Traditional grid layouts
+- Generous spacing for browsing
+- Collection-focused display
+
+**Common Spacing:**
+
+- Small spacing: 12px, 16px
+- Medium spacing: 24px, 32px
+- Large spacing: 48px, 64px
+
+### Album-First Layout
+
+**Cover Art Priority**
+
+Record Club puts album artwork front and center:
+
+- Large album covers
+- Grid-based collection views
+- Visual browsing experience
+
+**Why This Layout?**
+- Vinyl is visual
+- Cover art is iconic
+- Browsing is discovery
+
+### Content Max Width
+
+- Collection grid: 1400px
+- Album detail: 800px
+- Sidebar: 280px
+- Mobile: 100%
+
+---
+
+---
 
 ```css
---duration-fast: 200ms;
---duration-normal: 300ms;
---duration-slow: 500ms;
-
---ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
---ease-mechanical: cubic-bezier(0.25, 0.1, 0.25, 1);
+--space-1: 8px;
+--space-2: 12px;
+--space-3: 16px;
+--space-4: 24px;
+--space-5: 32px;
+--space-6: 48px;
+--space-8: 64px;
+--space-10: 80px;
 ```
 
 ---
 
-## Textures
-
-### Paper Texture Overlay
+---
 
 ```css
-.paper-texture {
-  position: relative;
-}
-
-.paper-texture::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
-  pointer-events: none;
-  opacity: 0.5;
-}
+--radius-none: 0;
+--radius-sm: 2px;
+--radius-md: 4px;
+--radius-lg: 8px;
+--radius-full: 9999px;
 ```
 
 ---
 
-## Best For
+---
 
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 3px rgba(26, 24, 20, 0.1);
+--shadow-md: 0 4px 8px rgba(26, 24, 20, 0.15);
+--shadow-lg: 0 8px 24px rgba(26, 24, 20, 0.2);
+--shadow-inset: inset 0 2px 4px rgba(26, 24, 20, 0.1);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Modern Minimalist Overdose
+
+- Wrong: Clean, sterile, white-space-heavy
+- Correct: Warm, textured, nostalgic
+- Reason: Loses vinyl warmth and character
+
+#### Error 2: Digital-First Animations
+
+- Wrong: Bouncy, springy, fast animations
+- Correct: Smooth, mechanical, organic
+- Reason: Breaks analog illusion
+
+#### Error 3: Cool Color Temperature
+
+- Wrong: Blue undertones, cool grays
+- Correct: Warm earth tones, cream
+- Reason: Feels cold, not vinyl-warm
+
+#### Error 4: Sans-Serif Everything
+
+- Wrong: All sans-serif typography
+- Correct: Mix serif display with clean body
+- Reason: Loses vintage character
+
+#### Error 5: Flat Design
+
+- Wrong: Completely flat, no texture
+- Correct: Subtle textures, tactile feel
+- Reason: Loses physical media quality
+
+#### Error 6: Small Album Art
+
+- Wrong: Tiny thumbnails
+- Correct: Large, prominent album art
+- Reason: Album art is central to vinyl
+
+### Negative Checklist
+
+- Don't use cool color temperatures
+- Don't use flat, textureless design
+- Don't use all sans-serif fonts
+- Don't make album art small
+- Don't use bouncy digital animations
+- Don't ignore the vinyl record motif
+- Don't sacrifice warmth for minimalism
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Record Store
+
+**Core Applications:**
+
+- Collection grid display
+- Genre categorization
+- New arrivals section
+- Wishlist functionality
+
+**Adjustments:**
+
+- Add inventory management
+- Include price filtering
+- Optimize for browsing
+
+### Scenario 2: Music Streaming (Vinyl Theme)
+
+**Core Applications:**
+
+- Now playing vinyl animation
+- Queue as record stack
+- Artist pages
+- Playlist creation
+
+**Adjustments:**
+
+- Add streaming functionality
+- Include audio quality settings
+- Optimize playback experience
+
+### Scenario 3: Vinyl Collection Manager
+
+**Core Applications:**
+
+- Collection cataloging
+- Wantlist management
+- Value tracking
+- Listening history
+
+**Adjustments:**
+
+- Add barcode scanning
+- Include marketplace links
+- Enable collection sharing
+
+### Scenario 4: Music Blog/Review
+
+**Core Applications:**
+
+- Album reviews
+- Featured articles
+- Genre exploration
+- Artist interviews
+
+**Adjustments:**
+
+- Add rich text support
+- Include audio snippets
+- Enable comments
+
+### Scenario 5: Vinyl Community
+
+**Core Applications:**
+
+- Member profiles
+- Collection sharing
+- Discussion forums
+- Marketplace
+
+**Adjustments:**
+
+- Add social features
+- Include trading functionality
+- Enable event calendar
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Record Club Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Retro, Vinyl, Analog, Music, Nostalgic
+
+### Best Fit
 - Record stores
 - Music streaming (vinyl theme)
 - Vinyl collection managers

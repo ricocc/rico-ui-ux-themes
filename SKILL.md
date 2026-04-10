@@ -3,12 +3,7 @@ name: rico-ui-ux-themes
 description: |
   UI/UX design optimization toolkit with 20 built-in themes and custom theme generation.
   Applies design systems with color, typography, spacing optimization for any tech stack.
-  Use when user says "rico optimize", "rico 优化设计", "rico use style", "rico 用风格", "rico theme","rico 应用主题", "rico 生成主题", "rico design".
-license: MIT
-metadata:
-  author: RicoUI (@ricouii)
-  version: 1.0.0
-  user-invocable: true
+  Use when user says "rico optimize", "rico 优化设计", "rico list themes", "rico 用风格", "rico theme","rico 应用主题", "rico 生成主题", "rico design".
 ---
 
 # rico-ui-ux-themes
@@ -18,7 +13,7 @@ UI/UX design optimization toolkit with 20 built-in themes and custom theme gener
 ## Workflow
 
 ```
-[User Input] → [Read Current Project Code] → [Analyze 6 Issues] → [Select Mode] → [Confirm] → [Output]
+[User Input] → [Read Current Project Code] → [Analyze 8 Dimensions] → [Select Mode] → [Confirm] → [Output]
 ```
 
 **CRITICAL EXECUTION RULES:**
@@ -63,7 +58,7 @@ All commands use `rico` prefix. Supports 4 patterns:
 When user triggers "rico optimize", the workflow is:
 
 ```
-[Read Current Project] → [Analyze 6 Dimensions] → [Show Menu A/B/C/D] → [User Selects] → [Confirm] → [Output]
+[Read Current Project] → [Analyze 8 Dimensions] → [Show Menu A/B/C/D] → [User Selects] → [Confirm] → [Output]
 ```
 
 **IMPORTANT:** Show the menu immediately after reading code. Do NOT ask "what do you want to do" or show welcome message.
@@ -84,7 +79,7 @@ Enter option (A/B/C/D):
 User inputs: A
 
 ```
-📋 6-Dimension Analysis Results
+📋 8-Dimension Analysis Results
 
 1. [⚠️] Color    - Contrast 3.2:1, below WCAG AA
 2. [⚠️] Typography - Inter font, unclear hierarchy
@@ -92,10 +87,12 @@ User inputs: A
 4. [✓]  Border-radius - Unified style
 5. [⚠️] Shadow   - Too heavy
 6. [⚠️] Interaction - Missing hover/focus states
+7. [⚠️] Icons - Inconsistent stroke and semantic mismatch
+8. [⚠️] Gradients - Decorative gradients dilute hierarchy
 
 Select optimization mode:
 - a: All (recommended)
-- b: Issues only (1,2,3,5,6)
+- b: Issues only (1,2,3,5,6,7,8)
 - Or directly input numbers: 1,3 (custom), 3 (single)
 
 Enter (a/b or numbers):
@@ -258,11 +255,11 @@ Enter theme name: [my-brand]
 
 Save location:
    1. Current project
-      → references/styles/my-brand.md
+      → references/design-md/my-brand/DESIGN.md
       → Project-only access
 
    2. User global directory
-      → ~/.rico/themes/my-brand.md
+      → ~/.rico/design-md/my-brand/DESIGN.md
       → Available for all projects
 
 Enter (1/2):
@@ -275,7 +272,7 @@ AI response:
 Analyzing project design features...
 Generating theme file...
 
-✅ Theme saved to: references/styles/my-brand.md
+✅ Theme saved to: references/design-md/my-brand/DESIGN.md
 
 Apply to optimization? (y/n)
 ```
@@ -287,7 +284,7 @@ Apply to optimization? (y/n)
 
 ---
 
-## 6-Dimension Analysis Framework
+## 8-Dimension Analysis Framework
 
 For detailed guidelines, see `references/docs/`.
 
@@ -299,6 +296,8 @@ For detailed guidelines, see `references/docs/`.
 | **4. Border-radius** | Consistency, unified style | component.md |
 | **5. Shadow** | Hierarchy, meaning, avoid generic | component.md |
 | **6. Interaction** | 8 states (default/hover/focus/active/disabled/loading/error/success), feedback | motion.md |
+| **7. Icons** | Functional/decorative distinction, consistency, accessibility labels | component.md |
+| **8. Gradients** | Purpose-driven usage, brand fit, contrast and readability | color.md |
 
 ### Quick Analysis Checklist
 
@@ -310,6 +309,8 @@ For detailed guidelines, see `references/docs/`.
 | Border-radius | Inconsistent sizes, mixed styles |
 | Shadow | Too heavy, meaningless, generic |
 | Interaction | Missing states, weak feedback |
+| Icons | Mixed icon sets, inconsistent stroke/size |
+| Gradients | Decorative overuse, low text readability |
 
 For complete audit methodology, see `references/docs/polish.md`.
 
@@ -347,8 +348,8 @@ Distinctive design makes people ask "how was this made?" not "which AI?"
 ## Built-in Themes
 
 **Theme Sources:**
-- Built-in: 20 themes stored in `references/styles/`
-- User-created: Any `.md` file in `references/styles/` is automatically available
+- Built-in: 20 themes stored in `references/design-md/<theme>/DESIGN.md`
+- User-created: Any `references/design-md/<theme>/DESIGN.md` file is automatically available
 
 When user creates a new theme (Option D), it is automatically added to the theme list.
 
@@ -402,64 +403,38 @@ When user creates a new theme (Option D), it is automatically added to the theme
 
 ### Workflow
 ```
-[URL] → [webReader fetch] → [Extract design] → [Generate 14-chapter doc] → [Save]
+[URL] → [webReader fetch] → [Extract design] → [Generate DESIGN.md (9 sections)] → [Save]
 ```
 
 ### Reference Documents
 
 Use these docs from `references/docs/` when generating themes:
 
-- **themes-guide.md** - 14-chapter template for theme structure
+- **themes-guide.md** - DESIGN.md 9-section template
 - **color.md** - Color system guidelines
 - **typography.md** - Typography rules
 - **layout.md** - Spacing/grid system
 - **component.md** - Component design standards
 - **motion.md** - Animation principles
-- **polish.md** - 6-dimension audit framework
+- **polish.md** - 8-dimension audit framework
 
-### Generated Theme Structure (14 Chapters)
+### Generated Theme Structure (DESIGN.md 9 Sections)
 
-Every generated theme includes:
-
-1. **Design Philosophy** (设计核心理念)
-   - Brand concept / Design philosophy
-   - Core keywords (3-5)
-   - Why this design?
-
-2. **Color System + Usage Guidelines** (颜色系统 + 使用原则)
-   - Primary, background, text, accent colors
-   - When to use each color
-   - Usage proportion rules
-   - Common mistakes
-
-3. **Interaction Philosophy** (交互理念)
-   - Animation principles
-   - Feedback mechanisms
-   - Transition timing
-
-4. **Layout Principles** (布局原则)
-   - Spacing strategy (grid system)
-   - Whitespace principles
-   - Content max-width
-
-5. **Component Design Decisions** (组件设计决策)
-   - Why this height/radius/color?
-   - Design rationale
-
-6. **Application Scenarios** (应用场景)
-   - Suitable project types
-   - Adjustments for different scenarios
-
-7. **Common Mistakes** (避免的误区)
-   - 5+ common errors
-   - Negative checklist
-
-Plus 7 more chapters covering typography, spacing, shadows, components, animations, and use cases.
+Every generated theme uses this fixed structure:
+1. Visual Theme & Atmosphere
+2. Color Palette & Roles
+3. Typography Rules
+4. Component Stylings
+5. Layout Principles
+6. Depth & Elevation
+7. Do's and Don'ts
+8. Responsive Behavior
+9. Agent Prompt Guide
 
 
 ### Save Location
-- Project: `references/styles/[theme-name].md`
-- Global: `~/.rico/themes/[theme-name].md`
+- Project: `references/design-md/[theme-name]/DESIGN.md`
+- Global: `~/.rico/design-md/[theme-name]/DESIGN.md`
 
 ---
 
@@ -469,10 +444,10 @@ Plus 7 more chapters covering typography, spacing, shadows, components, animatio
 User Input: rico apply [theme-name]
     ↓
 ┌──────────────────────────────────────────┐
-│  1. Load theme from references/styles/   │
+│  1. Load theme from references/design-md/│
 │  2. Detect theme mode (light/dark)      │
 │  3. Switch project to theme's mode       │  ← Key: Apply dark → switch to dark
-│  4. Analyze code: 6-dimension check     │
+│  4. Analyze code: 8-dimension check     │
 │  5. Apply theme colors, spacing, etc.   │
 │  6. Generate optimized code             │
 │  7. Explain key decisions               │
@@ -514,6 +489,36 @@ Located in `references/docs/`:
 - **polish.md** - Design audit reference
 - **themes-guide.md** - Theme generation prompt template
 - **typography.md** - Typography design reference
+
+---
+
+## Theme Storage (DESIGN.md)
+
+This skill stores each built-in theme at:
+- `references/design-md/[theme-name]/DESIGN.md`
+
+Each exported file follows a fixed 9-section structure:
+1. Visual Theme & Atmosphere
+2. Color Palette & Roles
+3. Typography Rules
+4. Component Stylings
+5. Layout Principles
+6. Depth & Elevation
+7. Do's and Don'ts
+8. Responsive Behavior
+9. Agent Prompt Guide
+
+---
+
+## Awesome Source Index
+
+Local source mapping is stored at:
+- `references/sources/awesome-index.json`
+
+The index is generated from local files under:
+- `../awesome-design-md-main/design-md/*/README.md`
+
+Use it in `rico list themes` style responses to display "reference sources" context.
 
 ---
 
@@ -604,7 +609,7 @@ Generated code includes:
 ### User: rico optimize this website
 
 ```
-[Read code] → [Analyze 6 dimensions] → [Show menu A/B/C/D] → [User selects] → [Confirm] → [Generate]
+[Read code] → [Analyze 8 dimensions] → [Show menu A/B/C/D] → [User selects] → [Confirm] → [Generate]
 ```
 
 ### User: rico use Claude style

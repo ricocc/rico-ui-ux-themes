@@ -1,10 +1,6 @@
-# Minimal Blue Style
+﻿# Design System Inspired by Minimal Blue Style
 
-Minimal, Efficient, Professional, Performance-First, Collaborative
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -44,13 +40,15 @@ Minimal Blue design philosophy creates a minimal style for high-performance code
 
 ---
 
-## Overview
+---
 
 Minimal Blue style is designed for code editors, developer tools, and AI programming assistants. Dark background as primary, paired with blue/purple accent colors, high contrast ensures visual comfort during extended programming sessions.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -151,91 +149,41 @@ Minimal Blue style is designed for code editors, developer tools, and AI program
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Fast, Fluid, Non-Intrusive**
+```css
+--font-size-xs: 11px;
+--font-size-sm: 13px;
+--font-size-base: 14px;
+--font-size-md: 16px;
+--font-size-lg: 18px;
+--font-size-xl: 20px;
+--font-size-2xl: 24px;
+```
 
-Code editors need zero-lag response, animations cannot affect programming efficiency.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+```
 
-- Focus: Border highlight (blue) + slight glow
-- Hover: Slight background change (#161B22)
-- Click: Immediate response, no scaling
+### Font Family
 
-#### Transition Duration
-
-- Fast: 100ms (button hover)
-- Normal: 150ms (panel expand)
-- Slow: 200ms (page transition)
-
-**Why So Fast?**
-- Editors need zero lag feeling
-- Reduce visual distraction
-- Maintain fluid experience
-
-#### Animations to Avoid
-
-- Any animation that blocks input
-- Bounce effects
-- Complex 3D effects
-- Long animations (> 200ms)
-
-### Feedback Mechanisms
-
-**Instant, Clear, Non-Intrusive**
-
-- Button click: Immediate background change
-- Input focus: Immediate border highlight
-- Operation success: Blue toast (2s auto-dismiss)
-- Operation failure: Red prompt + error explanation
-- Loading state: Minimal spinner or progress bar
+```css
+/* Modern monospace font */
+--font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+--font-family-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', Consolas, monospace;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**4px Grid System**
-
-- All spacing is multiples of 4
-- Compact layout, high information density
-- Suitable for code editing scenarios
-
-**Common Spacing:**
-
-- Small spacing: 4px, 8px (related elements)
-- Medium spacing: 12px, 16px (inside components)
-- Large spacing: 24px, 32px (between modules)
-
-### Compact Layout
-
-**Information Density First**
-
-Developer tools need to display lots of information, layout is relatively compact:
-
-- Button height: 32-36px (compact)
-- Spacing: 8-12px (dense)
-- Font size: 13-14px (body text)
-- Line height: 1.4-1.5 (code lines)
-
-**Why So Compact?**
-- Screen space is precious
-- Developers are used to dense information
-- Maximize code visible area
-
-### Content Max Width
-
-- Editor area: Unlimited (full width)
-- Sidebar: 280px
-- Terminal panel: Height 200px (adjustable)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Buttons
 
@@ -297,73 +245,7 @@ Developer tools need to display lots of information, layout is relatively compac
 
 ---
 
-## Typography Scale
-
-```css
---font-size-xs: 11px;
---font-size-sm: 13px;
---font-size-base: 14px;
---font-size-md: 16px;
---font-size-lg: 18px;
---font-size-xl: 20px;
---font-size-2xl: 24px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
-```
-
-### Font Family
-
-```css
-/* Modern monospace font */
---font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
---font-family-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', Consolas, monospace;
-```
-
 ---
-
-## Spacing System
-
-```css
---space-1: 4px;
---space-2: 8px;
---space-3: 12px;
---space-4: 16px;
---space-5: 20px;
---space-6: 24px;
---space-8: 32px;
---space-10: 40px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 4px;
---radius-md: 6px;
---radius-lg: 8px;
---radius-xl: 12px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
---shadow-md: 0 4px 6px rgba(0, 0, 0, 0.25);
---shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.2);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -442,19 +324,143 @@ Developer tools need to display lots of information, layout is relatively compac
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**4px Grid System**
+
+- All spacing is multiples of 4
+- Compact layout, high information density
+- Suitable for code editing scenarios
+
+**Common Spacing:**
+
+- Small spacing: 4px, 8px (related elements)
+- Medium spacing: 12px, 16px (inside components)
+- Large spacing: 24px, 32px (between modules)
+
+### Compact Layout
+
+**Information Density First**
+
+Developer tools need to display lots of information, layout is relatively compact:
+
+- Button height: 32-36px (compact)
+- Spacing: 8-12px (dense)
+- Font size: 13-14px (body text)
+- Line height: 1.4-1.5 (code lines)
+
+**Why So Compact?**
+- Screen space is precious
+- Developers are used to dense information
+- Maximize code visible area
+
+### Content Max Width
+
+- Editor area: Unlimited (full width)
+- Sidebar: 280px
+- Terminal panel: Height 200px (adjustable)
+
+---
+
+---
 
 ```css
---duration-fast: 100ms;
---duration-normal: 150ms;
---duration-slow: 200ms;
-
---ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 20px;
+--space-6: 24px;
+--space-8: 32px;
+--space-10: 40px;
 ```
 
 ---
 
-## Application Scenarios
+---
+
+```css
+--radius-sm: 4px;
+--radius-md: 6px;
+--radius-lg: 8px;
+--radius-xl: 12px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+--shadow-md: 0 4px 6px rgba(0, 0, 0, 0.25);
+--shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.2);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Overusing Blue
+
+- Wrong: All buttons, all icons use blue
+- Correct: Restrained accents, not exceeding 8% of page area
+- Reason: Loses minimal aesthetic, appears cluttered
+
+#### Error 2: Syntax Highlighting Too Flashy
+
+- Wrong: Rainbow syntax highlighting, high saturation
+- Correct: Restrained blue/purple/green/orange low saturation
+- Reason: Interferes with reading, loses professional feel
+
+#### Error 3: Border Radius Too Large
+
+- Wrong: 12px, 16px border-radius
+- Correct: 4-6px border-radius
+- Reason: Loses professional feel, appears insufficiently rigorous
+
+#### Error 4: Animations Too Slow
+
+- Wrong: 300ms, 500ms slow transitions
+- Correct: 100-150ms fast response
+- Reason: Affects programming efficiency, developers don't need flashy animations
+
+#### Error 5: Too Much Whitespace
+
+- Wrong: Lots of whitespace, like marketing pages
+- Correct: Compact layout, high information density
+- Reason: Screen space is precious, need to see more code
+
+#### Error 6: Font Size Too Large
+
+- Wrong: 16px, 18px body text
+- Correct: 13-14px body text
+- Reason: Loses compact feel, doesn't match editor positioning
+
+### Negative Checklist
+
+- Don't use light background (#FFFFFF) as main editor background, use dark (#0D1117)
+- Don't use large border-radius (> 6px), use small (4-6px)
+- Don't use slow animations (> 200ms), use fast response (100-150ms)
+- Don't over-decorate, maintain minimal
+- Don't use high saturation syntax highlighting, use low saturation professional colors
+- Don't use bounce effects, use fluid transitions
+- Don't hide important information, maintain transparency
+
+---
+
+---
+
+## 8. Responsive Behavior
 
 ### Scenario 1: Code Editor (IDE)
 
@@ -534,60 +540,23 @@ Developer tools need to display lots of information, layout is relatively compac
 
 ---
 
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Overusing Blue
-
-- Wrong: All buttons, all icons use blue
-- Correct: Restrained accents, not exceeding 8% of page area
-- Reason: Loses minimal aesthetic, appears cluttered
-
-#### Error 2: Syntax Highlighting Too Flashy
-
-- Wrong: Rainbow syntax highlighting, high saturation
-- Correct: Restrained blue/purple/green/orange low saturation
-- Reason: Interferes with reading, loses professional feel
-
-#### Error 3: Border Radius Too Large
-
-- Wrong: 12px, 16px border-radius
-- Correct: 4-6px border-radius
-- Reason: Loses professional feel, appears insufficiently rigorous
-
-#### Error 4: Animations Too Slow
-
-- Wrong: 300ms, 500ms slow transitions
-- Correct: 100-150ms fast response
-- Reason: Affects programming efficiency, developers don't need flashy animations
-
-#### Error 5: Too Much Whitespace
-
-- Wrong: Lots of whitespace, like marketing pages
-- Correct: Compact layout, high information density
-- Reason: Screen space is precious, need to see more code
-
-#### Error 6: Font Size Too Large
-
-- Wrong: 16px, 18px body text
-- Correct: 13-14px body text
-- Reason: Loses compact feel, doesn't match editor positioning
-
-### Negative Checklist
-
-- Don't use light background (#FFFFFF) as main editor background, use dark (#0D1117)
-- Don't use large border-radius (> 6px), use small (4-6px)
-- Don't use slow animations (> 200ms), use fast response (100-150ms)
-- Don't over-decorate, maintain minimal
-- Don't use high saturation syntax highlighting, use low saturation professional colors
-- Don't use bounce effects, use fluid transitions
-- Don't hide important information, maintain transparency
-
 ---
 
-## Best For
+## 9. Agent Prompt Guide
 
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Minimal Blue Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Minimal, Efficient, Professional, Performance-First, Collaborative
+
+### Best Fit
 - Code editors / IDE
 - AI programming assistants
 - Developer tools

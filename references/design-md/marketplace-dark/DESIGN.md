@@ -1,10 +1,6 @@
-# Marketplace Dark Style
+﻿# Design System Inspired by Marketplace Dark Style
 
-Developer Marketplace, Dark Theme, Code Aesthetics, Efficient Browsing
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -48,13 +44,15 @@ Marketplace Dark design philosophy creates a code aesthetics style for developer
 
 ---
 
-## Overview
+---
 
 Marketplace Dark style is designed for developer marketplaces, technical resource platforms, and open source project showcases. Dark theme, code aesthetics, suitable for scenarios that need to display large amounts of technical resources and tools.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -153,92 +151,42 @@ Marketplace Dark style is designed for developer marketplaces, technical resourc
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Fast, Smooth, Efficient**
+```css
+--font-size-xs: 11px;
+--font-size-sm: 13px;
+--font-size-base: 14px;
+--font-size-md: 16px;
+--font-size-lg: 18px;
+--font-size-xl: 20px;
+--font-size-2xl: 24px;
+```
 
-Developer marketplaces need efficient browsing experience, animations should be fast and smooth.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+```
 
-- Focus: Border highlight (blue) + glow
-- Hover: Slight background change (#161B22)
-- Click: Slight scale (scale 0.98)
+### Font Family
 
-#### Transition Duration
-
-- Fast: 100ms (button hover)
-- Normal: 150ms (panel expand)
-- Slow: 200ms (page transition)
-
-**Why So Fast?**
-- Developers need efficient browsing
-- Fast response improves experience
-- Maintains smoothness
-
-#### Animations to Avoid
-
-- Rotating spinners (use linear indicators)
-- Bounce effects (unprofessional)
-- Complex 3D effects (too flashy)
-- Long animations (> 200ms)
-
-### Feedback Mechanisms
-
-**Instant, Clear, Professional**
-
-- Button click: Immediate background change
-- Card hover: Immediately show action buttons
-- Operation success: Green prompt (1.5s auto-dismiss)
-- Operation failure: Red prompt + error explanation
-- Loading state: Skeleton screen or linear indicator
+```css
+/* Code-style font */
+--font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+--font-family-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', Consolas, monospace;
+--font-family-code: 'Fira Code', 'JetBrains Mono', monospace;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**4px Grid System**
-
-- All spacing is multiples of 4
-- Compact layout, high information density
-- Suitable for developer tool standards
-
-**Common Spacing:**
-
-- Small spacing: 4px, 8px (related elements)
-- Medium spacing: 12px, 16px (inside components)
-- Large spacing: 24px, 32px (between modules)
-
-### Compact Layout
-
-**Information Density First**
-
-Developer marketplaces need to display lots of resources:
-
-- Button height: 32-36px (compact)
-- Spacing: 8-12px (dense)
-- Font size: 13-14px (body)
-- Line height: 1.4-1.5 (compact)
-
-**Why So Compact?**
-- Screen space is precious
-- Developers are used to dense information
-- Improves browsing efficiency
-
-### Content Max Width
-
-- Resource list: Unlimited (full width)
-- Content area: 1400px
-- Sidebar: 280px
-- Mobile: 100% (full width)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Resource Cards
 
@@ -304,203 +252,7 @@ Developer marketplaces need to display lots of resources:
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: Developer Marketplace
-
-**Core Applications:**
-
-- Dark theme
-- Code-style design
-- Resource card display
-- Search and filter
-
-**Adjustments:**
-
-- Maintain compact layout
-- Strengthen search function
-- Optimize resource display
-
-### Scenario 2: Open Source Project Directory
-
-**Core Applications:**
-
-- GitHub integration
-- Project cards
-- Quality metrics
-- Categories and tags
-
-**Adjustments:**
-
-- Strengthen GitHub integration
-- Optimize project info
-- Add contributor display
-
-### Scenario 3: Technical Resource Platform
-
-**Core Applications:**
-
-- Resource categories
-- Filter and sort
-- Favorite and share
-- Ratings and reviews
-
-**Adjustments:**
-
-- Add user features
-- Strengthen community interaction
-- Optimize discovery mechanism
-
-### Scenario 4: Plugin Marketplace
-
-**Core Applications:**
-
-- Plugin display
-- Installation guide
-- Version history
-- Compatibility info
-
-**Adjustments:**
-
-- Strengthen installation flow
-- Optimize version display
-- Add compatibility notes
-
-### Scenario 5: API Documentation Center
-
-**Core Applications:**
-
-- API list
-- Code examples
-- Parameter descriptions
-- Request/Response
-
-**Adjustments:**
-
-- Strengthen code display
-- Optimize example code
-- Add testing features
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Overusing Blue
-
-- Wrong: All buttons, all icons use blue
-- Correct: Restrained accents, not exceeding 8% of page area
-- Reason: Loses professionalism, appears cluttered
-
-#### Error 2: Information Density Too Low
-
-- Wrong: Too much whitespace, too large font sizes
-- Correct: Compact layout, maintain information density
-- Reason: Loses developer tool character
-
-#### Error 3: Border Radius Too Large
-
-- Wrong: 12px, 16px large border-radius
-- Correct: 4-6px small border-radius
-- Reason: Loses technical feel
-
-#### Error 4: Animations Too Slow
-
-- Wrong: 300ms, 500ms slow transitions
-- Correct: 100-150ms fast response
-- Reason: Affects browsing efficiency
-
-#### Error 5: Ignoring Dark Mode
-
-- Wrong: Light mode primarily
-- Correct: Dark mode primarily
-- Reason: Developers prefer dark
-
-#### Error 6: Inconsistent Code Style
-
-- Wrong: Mixing multiple code styles
-- Correct: Unified code style (GitHub style)
-- Reason: Loses professionalism
-
-### Negative Checklist
-
-- Don't overuse blue, restrained accents (<= 8%)
-- Don't lower information density, maintain compact layout
-- Don't use large border-radius (> 6px), use small (4-6px)
-- Don't use slow animations (> 200ms), use fast (100-150ms)
-- Don't ignore dark mode, prioritize dark
-- Don't mix code styles, maintain consistency
-- Don't ignore quality metrics, show stars and downloads
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 11px;
---font-size-sm: 13px;
---font-size-base: 14px;
---font-size-md: 16px;
---font-size-lg: 18px;
---font-size-xl: 20px;
---font-size-2xl: 24px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
-```
-
-### Font Family
-
-```css
-/* Code-style font */
---font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
---font-family-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', Consolas, monospace;
---font-family-code: 'Fira Code', 'JetBrains Mono', monospace;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 4px;
---space-2: 8px;
---space-3: 12px;
---space-4: 16px;
---space-5: 20px;
---space-6: 24px;
---space-8: 32px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 4px;
---radius-md: 6px;
---radius-lg: 8px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
---shadow-md: 0 4px 6px rgba(0, 0, 0, 0.25);
---shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.2);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -786,20 +538,237 @@ Developer marketplaces need to display lots of resources:
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**4px Grid System**
+
+- All spacing is multiples of 4
+- Compact layout, high information density
+- Suitable for developer tool standards
+
+**Common Spacing:**
+
+- Small spacing: 4px, 8px (related elements)
+- Medium spacing: 12px, 16px (inside components)
+- Large spacing: 24px, 32px (between modules)
+
+### Compact Layout
+
+**Information Density First**
+
+Developer marketplaces need to display lots of resources:
+
+- Button height: 32-36px (compact)
+- Spacing: 8-12px (dense)
+- Font size: 13-14px (body)
+- Line height: 1.4-1.5 (compact)
+
+**Why So Compact?**
+- Screen space is precious
+- Developers are used to dense information
+- Improves browsing efficiency
+
+### Content Max Width
+
+- Resource list: Unlimited (full width)
+- Content area: 1400px
+- Sidebar: 280px
+- Mobile: 100% (full width)
+
+---
+
+---
 
 ```css
---duration-fast: 100ms;
---duration-normal: 150ms;
---duration-slow: 200ms;
-
---ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 20px;
+--space-6: 24px;
+--space-8: 32px;
 ```
 
 ---
 
-## Best For
+---
 
+```css
+--radius-sm: 4px;
+--radius-md: 6px;
+--radius-lg: 8px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+--shadow-md: 0 4px 6px rgba(0, 0, 0, 0.25);
+--shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.2);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Overusing Blue
+
+- Wrong: All buttons, all icons use blue
+- Correct: Restrained accents, not exceeding 8% of page area
+- Reason: Loses professionalism, appears cluttered
+
+#### Error 2: Information Density Too Low
+
+- Wrong: Too much whitespace, too large font sizes
+- Correct: Compact layout, maintain information density
+- Reason: Loses developer tool character
+
+#### Error 3: Border Radius Too Large
+
+- Wrong: 12px, 16px large border-radius
+- Correct: 4-6px small border-radius
+- Reason: Loses technical feel
+
+#### Error 4: Animations Too Slow
+
+- Wrong: 300ms, 500ms slow transitions
+- Correct: 100-150ms fast response
+- Reason: Affects browsing efficiency
+
+#### Error 5: Ignoring Dark Mode
+
+- Wrong: Light mode primarily
+- Correct: Dark mode primarily
+- Reason: Developers prefer dark
+
+#### Error 6: Inconsistent Code Style
+
+- Wrong: Mixing multiple code styles
+- Correct: Unified code style (GitHub style)
+- Reason: Loses professionalism
+
+### Negative Checklist
+
+- Don't overuse blue, restrained accents (<= 8%)
+- Don't lower information density, maintain compact layout
+- Don't use large border-radius (> 6px), use small (4-6px)
+- Don't use slow animations (> 200ms), use fast (100-150ms)
+- Don't ignore dark mode, prioritize dark
+- Don't mix code styles, maintain consistency
+- Don't ignore quality metrics, show stars and downloads
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Developer Marketplace
+
+**Core Applications:**
+
+- Dark theme
+- Code-style design
+- Resource card display
+- Search and filter
+
+**Adjustments:**
+
+- Maintain compact layout
+- Strengthen search function
+- Optimize resource display
+
+### Scenario 2: Open Source Project Directory
+
+**Core Applications:**
+
+- GitHub integration
+- Project cards
+- Quality metrics
+- Categories and tags
+
+**Adjustments:**
+
+- Strengthen GitHub integration
+- Optimize project info
+- Add contributor display
+
+### Scenario 3: Technical Resource Platform
+
+**Core Applications:**
+
+- Resource categories
+- Filter and sort
+- Favorite and share
+- Ratings and reviews
+
+**Adjustments:**
+
+- Add user features
+- Strengthen community interaction
+- Optimize discovery mechanism
+
+### Scenario 4: Plugin Marketplace
+
+**Core Applications:**
+
+- Plugin display
+- Installation guide
+- Version history
+- Compatibility info
+
+**Adjustments:**
+
+- Strengthen installation flow
+- Optimize version display
+- Add compatibility notes
+
+### Scenario 5: API Documentation Center
+
+**Core Applications:**
+
+- API list
+- Code examples
+- Parameter descriptions
+- Request/Response
+
+**Adjustments:**
+
+- Strengthen code display
+- Optimize example code
+- Add testing features
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Marketplace Dark Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Developer Marketplace, Dark Theme, Code Aesthetics, Efficient Browsing
+
+### Best Fit
 - Developer marketplaces
 - Open source project directories
 - Technical resource platforms

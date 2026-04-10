@@ -1,10 +1,6 @@
-# Agent Dark Style
+﻿# Design System Inspired by Agent Dark Style
 
-Creative, Artistic, Experimental, Bold, Contemporary
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -48,13 +44,15 @@ HyperStudio Dark design philosophy creates a bold artistic style for creative st
 
 ---
 
-## Overview
+---
 
 HyperStudio Dark style is designed for creative studios, design agencies, art portfolios, and experimental projects. Deep black backgrounds with vibrant accents, suitable for showcasing creative work with maximum visual impact.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -143,90 +141,47 @@ HyperStudio Dark style is designed for creative studios, design agencies, art po
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Smooth, Elegant, Immersive**
+```css
+--font-size-xs: 12px;
+--font-size-sm: 14px;
+--font-size-base: 16px;
+--font-size-md: 18px;
+--font-size-lg: 20px;
+--font-size-xl: 24px;
+--font-size-2xl: 32px;
+--font-size-3xl: 48px;
+--font-size-4xl: 64px;
+--font-size-5xl: 96px;
+```
 
-Creative portfolios need smooth, elegant animations that enhance storytelling without distracting from the work.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-light: 300;
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+```
 
-- Focus: Subtle glow effect
-- Hover: Color shift + slight scale
-- Click: Smooth transitions
+### Font Family
 
-#### Transition Duration
-
-- Fast: 200ms (micro-interactions)
-- Normal: 400ms (panel transitions)
-- Slow: 600ms (page transitions, reveals)
-
-**Why These Durations?**
-- Creative portfolios benefit from slightly slower, more elegant transitions
-- Creates sense of quality and polish
-- Allows visual storytelling to unfold
-
-#### Signature Animations
-
-- Fade in on scroll (reveal effects)
-- Parallax scrolling (depth)
-- Smooth image loading transitions
-- Hover zoom effects on project cards
-
-### Feedback Mechanisms
-
-**Subtle, Non-Intrusive, Elegant**
-
-- Button hover: Background shift + slight lift
-- Link hover: Underline animation
-- Image hover: Slight zoom + overlay
-- Navigation: Smooth scroll or fade transition
+```css
+/* Modern creative fonts */
+--font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+--font-family-display: 'Playfair Display', 'DM Serif Display', Georgia, serif;
+--font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**Generous Whitespace - Gallery Feel**
-
-- Larger spacing for breathing room
-- Content given room to breathe
-- Gallery-like presentation
-
-**Common Spacing:**
-
-- Small spacing: 16px, 24px
-- Medium spacing: 32px, 48px
-- Large spacing: 64px, 96px, 128px
-
-### Full-Bleed Design
-
-**Immersive, Edge-to-Edge**
-
-Creative portfolios often use full-bleed imagery:
-
-- Hero sections: Full viewport
-- Project galleries: Full width
-- Minimal borders and frames
-
-**Why This Design?**
-- Maximizes visual impact
-- Creates immersive experience
-- Puts work in spotlight
-
-### Content Max Width
-
-- Content area: 1440px
-- Project gallery: Full width
-- Text content: 720px (readable)
-- Mobile: 100% (full width)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Project Cards
 
@@ -272,215 +227,7 @@ Creative portfolios often use full-bleed imagery:
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: Creative Agency Portfolio
-
-**Core Applications:**
-
-- Full-bleed project images
-- Smooth scroll animations
-- Minimal navigation
-- Large typography
-
-**Adjustments:**
-
-- Emphasize project case studies
-- Add client testimonials
-- Optimize for image loading
-
-### Scenario 2: Design Studio
-
-**Core Applications:**
-
-- Gallery-style layout
-- Project filtering
-- Hover interactions
-- Contact section
-
-**Adjustments:**
-
-- Add process documentation
-- Include team section
-- Optimize for various devices
-
-### Scenario 3: Artist Portfolio
-
-**Core Applications:**
-
-- Image-focused layout
-- Minimal text
-- Full-screen viewing
-- Category organization
-
-**Adjustments:**
-
-- Add artist statement
-- Include exhibition history
-- Optimize for art presentation
-
-### Scenario 4: Photography Portfolio
-
-**Core Applications:**
-
-- Grid and masonry layouts
-- Lightbox functionality
-- Category filtering
-- Full-screen viewing
-
-**Adjustments:**
-
-- Optimize image loading
-- Add image metadata
-- Include print/store options
-
-### Scenario 5: Experimental Web Projects
-
-**Core Applications:**
-
-- Non-traditional layouts
-- WebGL effects
-- Scroll animations
-- Interactive elements
-
-**Adjustments:**
-
-- Balance creativity and usability
-- Ensure accessibility
-- Optimize performance
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Over-Animating
-
-- Wrong: Every element animates on load
-- Correct: Strategic, purposeful animations
-- Reason: Overwhelming, distracting
-
-#### Error 2: Poor Image Optimization
-
-- Wrong: Unoptimized large images
-- Correct: Proper compression and lazy loading
-- Reason: Slow loading kills experience
-
-#### Error 3: Text Contrast Issues
-
-- Wrong: Low contrast text on dark backgrounds
-- Correct: High contrast (#FFFFFF on #000000)
-- Reason: Accessibility and readability
-
-#### Error 4: Navigation Complexity
-
-- Wrong: Too many navigation options
-- Correct: Minimal, focused navigation
-- Reason: Overwhelming, confusing
-
-#### Error 5: Ignoring Mobile
-
-- Wrong: Desktop-only design
-- Correct: Responsive, mobile-first
-- Reason: Most users on mobile
-
-#### Error 6: Inconsistent Style
-
-- Wrong: Mixing multiple design languages
-- Correct: Cohesive visual system
-- Reason: Loses brand identity
-
-### Negative Checklist
-
-- Don't over-animate, use purposeful animations
-- Don't skip image optimization
-- Don't use low contrast text
-- Don't create complex navigation
-- Don't ignore mobile experience
-- Don't mix inconsistent styles
-- Don't sacrifice performance for effects
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 12px;
---font-size-sm: 14px;
---font-size-base: 16px;
---font-size-md: 18px;
---font-size-lg: 20px;
---font-size-xl: 24px;
---font-size-2xl: 32px;
---font-size-3xl: 48px;
---font-size-4xl: 64px;
---font-size-5xl: 96px;
-```
-
-### Font Weights
-
-```css
---font-weight-light: 300;
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
-```
-
-### Font Family
-
-```css
-/* Modern creative fonts */
---font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
---font-family-display: 'Playfair Display', 'DM Serif Display', Georgia, serif;
---font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 8px;
---space-2: 16px;
---space-3: 24px;
---space-4: 32px;
---space-5: 48px;
---space-6: 64px;
---space-8: 96px;
---space-10: 128px;
---space-12: 160px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-none: 0;
---radius-sm: 4px;
---radius-md: 8px;
---radius-lg: 16px;
---radius-xl: 24px;
---radius-full: 9999px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.5);
---shadow-md: 0 4px 16px rgba(0, 0, 0, 0.6);
---shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.7);
---shadow-glow: 0 0 40px rgba(139, 92, 246, 0.3);
---shadow-glow-pink: 0 0 40px rgba(236, 72, 153, 0.3);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -741,45 +488,243 @@ Creative portfolios often use full-bleed imagery:
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**Generous Whitespace - Gallery Feel**
+
+- Larger spacing for breathing room
+- Content given room to breathe
+- Gallery-like presentation
+
+**Common Spacing:**
+
+- Small spacing: 16px, 24px
+- Medium spacing: 32px, 48px
+- Large spacing: 64px, 96px, 128px
+
+### Full-Bleed Design
+
+**Immersive, Edge-to-Edge**
+
+Creative portfolios often use full-bleed imagery:
+
+- Hero sections: Full viewport
+- Project galleries: Full width
+- Minimal borders and frames
+
+**Why This Design?**
+- Maximizes visual impact
+- Creates immersive experience
+- Puts work in spotlight
+
+### Content Max Width
+
+- Content area: 1440px
+- Project gallery: Full width
+- Text content: 720px (readable)
+- Mobile: 100% (full width)
+
+---
+
+---
 
 ```css
---duration-fast: 200ms;
---duration-normal: 400ms;
---duration-slow: 600ms;
-
---ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
---ease-out: cubic-bezier(0.16, 1, 0.3, 1);
---ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
-```
-
-### Reveal Animation
-
-```css
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(40px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.reveal {
-  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-
-.reveal-delay-1 { animation-delay: 0.1s; }
-.reveal-delay-2 { animation-delay: 0.2s; }
-.reveal-delay-3 { animation-delay: 0.3s; }
+--space-1: 8px;
+--space-2: 16px;
+--space-3: 24px;
+--space-4: 32px;
+--space-5: 48px;
+--space-6: 64px;
+--space-8: 96px;
+--space-10: 128px;
+--space-12: 160px;
 ```
 
 ---
 
-## Best For
+---
 
+```css
+--radius-none: 0;
+--radius-sm: 4px;
+--radius-md: 8px;
+--radius-lg: 16px;
+--radius-xl: 24px;
+--radius-full: 9999px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.5);
+--shadow-md: 0 4px 16px rgba(0, 0, 0, 0.6);
+--shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.7);
+--shadow-glow: 0 0 40px rgba(139, 92, 246, 0.3);
+--shadow-glow-pink: 0 0 40px rgba(236, 72, 153, 0.3);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Over-Animating
+
+- Wrong: Every element animates on load
+- Correct: Strategic, purposeful animations
+- Reason: Overwhelming, distracting
+
+#### Error 2: Poor Image Optimization
+
+- Wrong: Unoptimized large images
+- Correct: Proper compression and lazy loading
+- Reason: Slow loading kills experience
+
+#### Error 3: Text Contrast Issues
+
+- Wrong: Low contrast text on dark backgrounds
+- Correct: High contrast (#FFFFFF on #000000)
+- Reason: Accessibility and readability
+
+#### Error 4: Navigation Complexity
+
+- Wrong: Too many navigation options
+- Correct: Minimal, focused navigation
+- Reason: Overwhelming, confusing
+
+#### Error 5: Ignoring Mobile
+
+- Wrong: Desktop-only design
+- Correct: Responsive, mobile-first
+- Reason: Most users on mobile
+
+#### Error 6: Inconsistent Style
+
+- Wrong: Mixing multiple design languages
+- Correct: Cohesive visual system
+- Reason: Loses brand identity
+
+### Negative Checklist
+
+- Don't over-animate, use purposeful animations
+- Don't skip image optimization
+- Don't use low contrast text
+- Don't create complex navigation
+- Don't ignore mobile experience
+- Don't mix inconsistent styles
+- Don't sacrifice performance for effects
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Creative Agency Portfolio
+
+**Core Applications:**
+
+- Full-bleed project images
+- Smooth scroll animations
+- Minimal navigation
+- Large typography
+
+**Adjustments:**
+
+- Emphasize project case studies
+- Add client testimonials
+- Optimize for image loading
+
+### Scenario 2: Design Studio
+
+**Core Applications:**
+
+- Gallery-style layout
+- Project filtering
+- Hover interactions
+- Contact section
+
+**Adjustments:**
+
+- Add process documentation
+- Include team section
+- Optimize for various devices
+
+### Scenario 3: Artist Portfolio
+
+**Core Applications:**
+
+- Image-focused layout
+- Minimal text
+- Full-screen viewing
+- Category organization
+
+**Adjustments:**
+
+- Add artist statement
+- Include exhibition history
+- Optimize for art presentation
+
+### Scenario 4: Photography Portfolio
+
+**Core Applications:**
+
+- Grid and masonry layouts
+- Lightbox functionality
+- Category filtering
+- Full-screen viewing
+
+**Adjustments:**
+
+- Optimize image loading
+- Add image metadata
+- Include print/store options
+
+### Scenario 5: Experimental Web Projects
+
+**Core Applications:**
+
+- Non-traditional layouts
+- WebGL effects
+- Scroll animations
+- Interactive elements
+
+**Adjustments:**
+
+- Balance creativity and usability
+- Ensure accessibility
+- Optimize performance
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Agent Dark Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Creative, Artistic, Experimental, Bold, Contemporary
+
+### Best Fit
 - Creative agency portfolios
 - Design studios
 - Artist portfolios

@@ -1,10 +1,6 @@
-# Duolingo Style
+﻿# Design System Inspired by Duolingo Style
 
-Playful, Gamified, Friendly, Vibrant, Fun
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -44,13 +40,15 @@ Duolingo's design philosophy makes learning fun through gamification. Design con
 
 ---
 
-## Overview
+---
 
 Duolingo style originates from the Duolingo language learning platform—playful, friendly, gamified. Suitable for educational products, learning tools, and gamified applications.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -120,282 +118,9 @@ Duolingo style originates from the Duolingo language learning platform—playful
 
 ---
 
-## Interaction Philosophy
-
-### Animation Principles
-
-**Fun, Feedback, Celebration**
-
-#### Button Feedback
-
-- Hover: Slight zoom (scale 1.05)
-- Click: Press effect (scale 0.95)
-- Bounce: Important buttons have bounce animation
-
-#### Answer Feedback
-
-- Correct: Green checkmark + bounce + sound effect
-- Wrong: Red X + shake
-- Streak: Flame animation + particle effects
-
-#### Celebration Animations
-
-- Complete lesson: Confetti
-- Level up: Glow effect
-- Achievement: Badge popup
-
-#### Transition Duration
-
-- Fast: 150ms (buttons)
-- Normal: 200ms (panels)
-- Slow: 300ms (celebration animations)
-
-**Why Emphasize Animations?**
-- Increases fun
-- Instant feedback reinforces learning
-- Reduces boredom
-- Gamified experience
-
-### Feedback Mechanisms
-
-**Instant, Fun, Encouraging**
-
-- Operation success: Green + bounce
-- Operation failure: Red + shake
-- Progress update: Progress bar animation
-- Streak reward: Flame + number
-
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**Generous but Not Wasteful**
-
-**Standard Spacing:**
-
-- Minimum: 8px
-- Small spacing: 12px, 16px
-- Medium spacing: 24px, 32px
-- Large spacing: 48px, 64px
-
-**Why Larger than Linear?**
-- Educational products need breathing room
-- Reduces visual pressure
-- Suitable for long learning sessions
-
-### Border Radius System
-
-**Super Rounded**
-
-- Buttons: 16px (larger than other styles)
-- Cards: 16-20px
-- Inputs: 12px
-- Small elements: 8px
-
-**Why Such Large Border Radius?**
-- Friendly and approachable
-- Reduces learning pressure
-- Gamified feel
-- Distinguishes from serious tools
-
-### Content Max Width
-
-- Learning content: 600px (focused)
-- Course list: 900px
-- Mobile: Full width
-
----
-
-## Component Design Decisions
-
-### Buttons
-
-#### Why 16px Border Radius?
-
-- Twice as large as Airbnb (8px)
-- Nearly circular, super friendly
-- Reduces seriousness
-- Increases fun
-
-#### Why High Saturation Green?
-
-- Brand identity
-- Positive association (correct, success)
-- Eye-catching on white background
-- Gamification element
-
-#### Why Bounce on Click?
-
-- Increases fun
-- Instant feedback
-- Gamified experience
-- Makes operations enjoyable
-
-### Progress Bars
-
-#### Why So Prominent?
-
-- Learning progress visualization
-- Gamification element
-- Motivates users to continue
-- Instant feedback
-
-**Design Features:**
-- High saturation green
-- Rounded ends (16px)
-- Animated updates
-
-### Cards/Courses
-
-#### Why Colorful Cards?
-
-- Visually distinguish course types
-- Increases fun
-- Reduces learning pressure
-- Gamified feel
-
-**Color Usage:**
-- Language courses: Green
-- Math courses: Blue
-- Music courses: Purple
-- And so on...
-
----
-
-## Application Scenarios
-
-### Scenario 1: Language Learning App
-
-**Core Applications:**
-
-- High saturation green primary button
-- Rounded buttons (16px)
-- Colorful course cards
-- Progress bars and achievement system
-
-**Adjustments:**
-
-- Emphasize gamification elements
-- Use mascot Duo
-- Streak and consecutive day systems
-
-### Scenario 2: Educational Platform
-
-**Core Applications:**
-
-- Course categories (colorful cards)
-- Learning path visualization
-- Achievement badge system
-- Progress tracking
-
-**Adjustments:**
-
-- Add social elements
-- Leaderboards
-- Study groups
-
-### Scenario 3: Kids Learning App
-
-**Core Applications:**
-
-- Super large border-radius (16-20px)
-- Cartoon icons
-- Simplified interface
-- Sound feedback
-
-**Adjustments:**
-
-- Larger font sizes (16-18px)
-- Larger touch targets (48px+)
-- Voice guidance
-
-### Scenario 4: Skills Training
-
-**Core Applications:**
-
-- Gamified learning
-- Progress visualization
-- Achievement system
-- Instant feedback
-
-**Adjustments:**
-
-- Lower color saturation (for adults)
-- Reduce playful elements
-- Maintain gamification core
-
-### Scenario 5: Mobile Learning
-
-**Key Adjustments:**
-
-- Buttons: 44px (touch-friendly)
-- Spacing: Relatively compact
-- Bottom navigation
-- Gesture operations
-
-**Keep Unchanged:**
-
-- High saturation colors
-- Super large border-radius
-- Fun animations
-
----
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Using Low Saturation Colors
-
-- Wrong: Soft green, gray tones
-- Correct: High saturation green (#58CC02)
-- Reason: Loses vitality, doesn't look like Duolingo
-
-#### Error 2: Border Radius Too Small
-
-- Wrong: 4px, 8px border-radius
-- Correct: 16px, 20px super large border-radius
-- Reason: Loses friendliness, too serious
-
-#### Error 3: Missing Fun Elements
-
-- Wrong: Minimal, no decoration
-- Correct: Mascot, celebration animations, colorful cards
-- Reason: Loses gamification character
-
-#### Error 4: Too Few Animations
-
-- Wrong: Fast transitions, no feedback
-- Correct: Bounce, zoom, celebration animations
-- Reason: Loses fun and instant feedback
-
-#### Error 5: Using Pure Black and White
-
-- Wrong: Black text, white background
-- Correct: Deep brown-gray (#1A1A1A), light gray background
-- Reason: Too high contrast, not friendly enough
-
-#### Error 6: Missing Gamification Elements
-
-- Wrong: Regular learning tool
-- Correct: Progress bars, achievements, streaks, leaderboards
-- Reason: Loses Duolingo's core character
-
-### Negative Checklist
-
-- Don't use low saturation colors, use high saturation colorful
-- Don't use small border-radius (< 12px), use super large (16-20px)
-- Don't remove fun elements, maintain gamification
-- Don't reduce animations, increase fun feedback
-- Don't use pure black and white, use soft deep brown-gray
-- Don't make serious design, stay playful and friendly
-- Don't skip celebration, add achievements and rewards
-
----
-
-## Visual Design Specifications
+## 3. Typography Rules
 
 ### Color System
 
@@ -637,7 +362,65 @@ Duolingo style originates from the Duolingo language learning platform—playful
 
 ---
 
-## Page Structure and UI Component Specifications
+---
+
+## 4. Component Stylings
+
+### Buttons
+
+#### Why 16px Border Radius?
+
+- Twice as large as Airbnb (8px)
+- Nearly circular, super friendly
+- Reduces seriousness
+- Increases fun
+
+#### Why High Saturation Green?
+
+- Brand identity
+- Positive association (correct, success)
+- Eye-catching on white background
+- Gamification element
+
+#### Why Bounce on Click?
+
+- Increases fun
+- Instant feedback
+- Gamified experience
+- Makes operations enjoyable
+
+### Progress Bars
+
+#### Why So Prominent?
+
+- Learning progress visualization
+- Gamification element
+- Motivates users to continue
+- Instant feedback
+
+**Design Features:**
+- High saturation green
+- Rounded ends (16px)
+- Animated updates
+
+### Cards/Courses
+
+#### Why Colorful Cards?
+
+- Visually distinguish course types
+- Increases fun
+- Reduces learning pressure
+- Gamified feel
+
+**Color Usage:**
+- Language courses: Green
+- Math courses: Blue
+- Music courses: Purple
+- And so on...
+
+---
+
+---
 
 ### Overall Layout Structure
 
@@ -734,7 +517,116 @@ Duolingo style originates from the Duolingo language learning platform—playful
 
 ---
 
-## Design Execution Rules
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**Generous but Not Wasteful**
+
+**Standard Spacing:**
+
+- Minimum: 8px
+- Small spacing: 12px, 16px
+- Medium spacing: 24px, 32px
+- Large spacing: 48px, 64px
+
+**Why Larger than Linear?**
+- Educational products need breathing room
+- Reduces visual pressure
+- Suitable for long learning sessions
+
+### Border Radius System
+
+**Super Rounded**
+
+- Buttons: 16px (larger than other styles)
+- Cards: 16-20px
+- Inputs: 12px
+- Small elements: 8px
+
+**Why Such Large Border Radius?**
+- Friendly and approachable
+- Reduces learning pressure
+- Gamified feel
+- Distinguishes from serious tools
+
+### Content Max Width
+
+- Learning content: 600px (focused)
+- Course list: 900px
+- Mobile: Full width
+
+---
+
+---
+
+Standardized section placeholder for duolingo.
+
+---
+
+Standardized section placeholder for duolingo.
+
+---
+
+## 6. Depth & Elevation
+
+Standardized section placeholder for duolingo.
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Using Low Saturation Colors
+
+- Wrong: Soft green, gray tones
+- Correct: High saturation green (#58CC02)
+- Reason: Loses vitality, doesn't look like Duolingo
+
+#### Error 2: Border Radius Too Small
+
+- Wrong: 4px, 8px border-radius
+- Correct: 16px, 20px super large border-radius
+- Reason: Loses friendliness, too serious
+
+#### Error 3: Missing Fun Elements
+
+- Wrong: Minimal, no decoration
+- Correct: Mascot, celebration animations, colorful cards
+- Reason: Loses gamification character
+
+#### Error 4: Too Few Animations
+
+- Wrong: Fast transitions, no feedback
+- Correct: Bounce, zoom, celebration animations
+- Reason: Loses fun and instant feedback
+
+#### Error 5: Using Pure Black and White
+
+- Wrong: Black text, white background
+- Correct: Deep brown-gray (#1A1A1A), light gray background
+- Reason: Too high contrast, not friendly enough
+
+#### Error 6: Missing Gamification Elements
+
+- Wrong: Regular learning tool
+- Correct: Progress bars, achievements, streaks, leaderboards
+- Reason: Loses Duolingo's core character
+
+### Negative Checklist
+
+- Don't use low saturation colors, use high saturation colorful
+- Don't use small border-radius (< 12px), use super large (16-20px)
+- Don't remove fun elements, maintain gamification
+- Don't reduce animations, increase fun feedback
+- Don't use pure black and white, use soft deep brown-gray
+- Don't make serious design, stay playful and friendly
+- Don't skip celebration, add achievements and rewards
+
+---
 
 ### Design Decision Principles
 
@@ -753,7 +645,86 @@ Duolingo style originates from the Duolingo language learning platform—playful
 
 ---
 
-## Implementation Guide
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Language Learning App
+
+**Core Applications:**
+
+- High saturation green primary button
+- Rounded buttons (16px)
+- Colorful course cards
+- Progress bars and achievement system
+
+**Adjustments:**
+
+- Emphasize gamification elements
+- Use mascot Duo
+- Streak and consecutive day systems
+
+### Scenario 2: Educational Platform
+
+**Core Applications:**
+
+- Course categories (colorful cards)
+- Learning path visualization
+- Achievement badge system
+- Progress tracking
+
+**Adjustments:**
+
+- Add social elements
+- Leaderboards
+- Study groups
+
+### Scenario 3: Kids Learning App
+
+**Core Applications:**
+
+- Super large border-radius (16-20px)
+- Cartoon icons
+- Simplified interface
+- Sound feedback
+
+**Adjustments:**
+
+- Larger font sizes (16-18px)
+- Larger touch targets (48px+)
+- Voice guidance
+
+### Scenario 4: Skills Training
+
+**Core Applications:**
+
+- Gamified learning
+- Progress visualization
+- Achievement system
+- Instant feedback
+
+**Adjustments:**
+
+- Lower color saturation (for adults)
+- Reduce playful elements
+- Maintain gamification core
+
+### Scenario 5: Mobile Learning
+
+**Key Adjustments:**
+
+- Buttons: 44px (touch-friendly)
+- Spacing: Relatively compact
+- Bottom navigation
+- Gesture operations
+
+**Keep Unchanged:**
+
+- High saturation colors
+- Super large border-radius
+- Fun animations
+
+---
 
 ### For Frontend Engineers
 
@@ -771,8 +742,23 @@ Duolingo style originates from the Duolingo language learning platform—playful
 
 ---
 
-## Best For
+---
 
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Duolingo Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Playful, Gamified, Friendly, Vibrant, Fun
+
+### Best Fit
 - Educational products
 - Kids apps
 - Gamified products

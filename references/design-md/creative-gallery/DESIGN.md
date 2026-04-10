@@ -1,10 +1,6 @@
-# Creative Gallery Style
+﻿# Design System Inspired by Creative Gallery Style
 
-Visual First, Grid Layout, Creative Inspiration, Resource Aggregation
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -44,13 +40,15 @@ Creative Gallery design philosophy creates a content-first style for design reso
 
 ---
 
-## Overview
+---
 
 Creative Gallery style is designed for design resource sites, inspiration galleries, and portfolio showcases. Large image grid layout, visual first, suitable for scenarios that need to display lots of images and visual content.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -150,106 +148,43 @@ Creative Gallery style is designed for design resource sites, inspiration galler
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Smooth, Quick, Non-Intrusive**
+```css
+--font-size-xs: 12px;
+--font-size-sm: 14px;
+--font-size-base: 16px;
+--font-size-md: 18px;
+--font-size-lg: 20px;
+--font-size-xl: 24px;
+--font-size-2xl: 30px;
+--font-size-3xl: 36px;
+```
 
-Image galleries need a smooth browsing experience, animations should be quick and not distract from content.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+```
 
-- Focus: Border highlight (deep blue-purple)
-- Hover: Image slight zoom (scale 1.05) + info overlay
-- Click: Slight scale (scale 0.98)
+### Font Family
 
-#### Transition Duration
-
-- Fast: 150ms (button hover)
-- Normal: 200ms (image zoom)
-- Slow: 300ms (page transition)
-
-**Why This Design?**
-- Fast response improves browsing experience
-- Image zoom needs slightly longer (avoid dizziness)
-- Maintain smoothness
-
-#### Animations to Avoid
-
-- Rotation, bounce (distracts from content)
-- Complex 3D effects (too flashy)
-- Long animations (> 300ms)
-- Modal animations that block browsing
-
-### Feedback Mechanisms
-
-**Instant, Clear, Lightweight**
-
-- Button click: Immediate background change
-- Image hover: Immediately show info overlay
-- Operation success: Green prompt (1.5s auto-dismiss)
-- Operation failure: Red prompt + error explanation
-- Loading state: Skeleton screen (image position)
+```css
+/* Modern design font */
+--font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+--font-family-display: 'Cal Sans', 'Inter', sans-serif;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**8px Grid System**
-
-- All spacing is multiples of 8
-- Ensures consistent grid alignment
-- Suitable for image gallery standards
-
-**Common Spacing:**
-
-- Small spacing: 8px, 16px (grid gaps)
-- Medium spacing: 24px, 32px (inside components)
-- Large spacing: 48px, 64px (between modules)
-
-### Grid Layout
-
-**Responsive Grid System**
-
-Image galleries need to adapt to various screens:
-
-- Mobile: 2-column grid
-- Tablet: 3-4 column grid
-- Desktop: 4-5 column grid
-- Large screen: 6-column grid
-
-**Why This Design?**
-- Maximize image display
-- Adapt to various screen sizes
-- Maintain consistent visual rhythm
-
-### Image Specifications
-
-**Unified Card Sizes**
-
-- Card width: Adaptive to grid
-- Card height: Fixed ratio (16:9 or 4:3)
-- Image cropping: cover (fill)
-- Image quality: Optimized loading
-
-**Why Fixed Ratio?**
-- Keeps grid neat
-- Avoids layout jumping
-- Easy batch processing
-
-### Content Max Width
-
-- Gallery area: Unlimited (full width)
-- Content area: 1400px (max container)
-- Sidebar: 320px
-- Mobile: 100% (full width)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Image Cards
 
@@ -315,205 +250,7 @@ Image galleries need to adapt to various screens:
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: Design Resource Sites
-
-**Core Applications:**
-
-- Large image grid layout
-- Categories and tag system
-- Favorite and share functions
-- Quick search and filtering
-
-**Adjustments:**
-
-- Maintain image quality
-- Optimize loading speed
-- Strengthen category functions
-
-### Scenario 2: Inspiration Gallery
-
-**Core Applications:**
-
-- Visual-first layout
-- Minimal distraction design
-- High-quality image display
-- Smooth browsing experience
-
-**Adjustments:**
-
-- Add masonry layout
-- Optimize image loading
-- Strengthen discovery features
-
-### Scenario 3: Portfolio Showcase
-
-**Core Applications:**
-
-- Personal brand display
-- Project case display
-- Contact information
-- Social media links
-
-**Adjustments:**
-
-- Add personal introduction
-- Strengthen project descriptions
-- Optimize mobile experience
-
-### Scenario 4: Product Screenshot Display
-
-**Core Applications:**
-
-- Product feature screenshots
-- Multi-image carousel
-- Detailed descriptions
-- Download and share
-
-**Adjustments:**
-
-- Add image zoom function
-- Optimize image annotations
-- Strengthen download function
-
-### Scenario 5: Photography Portfolio
-
-**Core Applications:**
-
-- High-quality images
-- EXIF info display
-- Photographer info
-- Work categories
-
-**Adjustments:**
-
-- Add dark mode
-- Optimize image display
-- Strengthen share function
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Overusing Colors
-
-- Wrong: All tags, all buttons use colors
-- Correct: Restrained accents, highlight key points
-- Reason: Loses focus, appears cluttered
-
-#### Error 2: Cards Too Small
-
-- Wrong: Too small image cards
-- Correct: Adequate card size (minimum 280px)
-- Reason: Affects browsing experience, loses visual impact
-
-#### Error 3: Grid Gaps Too Large
-
-- Wrong: 32px, 48px grid gaps
-- Correct: 8-16px grid gaps
-- Reason: Wastes space, low browsing efficiency
-
-#### Error 4: Animations Too Slow
-
-- Wrong: 300ms, 500ms slow transitions
-- Correct: 150-200ms fast response
-- Reason: Affects browsing efficiency
-
-#### Error 5: Info Overlay Too Heavy
-
-- Wrong: Dark background, large text info overlay
-- Correct: Semi-transparent background, concise text
-- Reason: Blocks images, affects browsing
-
-#### Error 6: Ignoring Image Quality
-
-- Wrong: Over-compressed, blurry images
-- Correct: High-quality image optimization
-- Reason: Loses visual impact
-
-### Negative Checklist
-
-- Don't use too small cards (< 280px), use appropriate size (280-400px)
-- Don't use too large grid gaps (> 24px), use compact gaps (8-16px)
-- Don't use slow animations (> 300ms), use fast (150-200ms)
-- Don't over-decorate, let images speak
-- Don't ignore image quality, optimize loading
-- Don't use heavy info overlays, use lightweight overlays
-- Don't ignore mobile experience, optimize touch interaction
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 12px;
---font-size-sm: 14px;
---font-size-base: 16px;
---font-size-md: 18px;
---font-size-lg: 20px;
---font-size-xl: 24px;
---font-size-2xl: 30px;
---font-size-3xl: 36px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
-```
-
-### Font Family
-
-```css
-/* Modern design font */
---font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
---font-family-display: 'Cal Sans', 'Inter', sans-serif;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 8px;
---space-2: 16px;
---space-3: 24px;
---space-4: 32px;
---space-5: 48px;
---space-6: 64px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 4px;
---radius-md: 8px;
---radius-lg: 12px;
---radius-xl: 16px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
---shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
---shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
---shadow-hover: 0 20px 25px rgba(0, 0, 0, 0.15);
-```
-
----
-
-## Component Specifications
 
 ### Image Cards
 
@@ -776,21 +513,6 @@ Image galleries need to adapt to various screens:
 
 ---
 
-## Animations
-
-```css
---duration-fast: 150ms;
---duration-normal: 200ms;
---duration-slow: 300ms;
-
---ease-out: cubic-bezier(0.16, 1, 0.3, 1);
---ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-```
-
----
-
-## Image Optimization
-
 ### Responsive Images
 
 ```html
@@ -832,8 +554,252 @@ Image galleries need to adapt to various screens:
 
 ---
 
-## Best For
+---
 
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**8px Grid System**
+
+- All spacing is multiples of 8
+- Ensures consistent grid alignment
+- Suitable for image gallery standards
+
+**Common Spacing:**
+
+- Small spacing: 8px, 16px (grid gaps)
+- Medium spacing: 24px, 32px (inside components)
+- Large spacing: 48px, 64px (between modules)
+
+### Grid Layout
+
+**Responsive Grid System**
+
+Image galleries need to adapt to various screens:
+
+- Mobile: 2-column grid
+- Tablet: 3-4 column grid
+- Desktop: 4-5 column grid
+- Large screen: 6-column grid
+
+**Why This Design?**
+- Maximize image display
+- Adapt to various screen sizes
+- Maintain consistent visual rhythm
+
+### Image Specifications
+
+**Unified Card Sizes**
+
+- Card width: Adaptive to grid
+- Card height: Fixed ratio (16:9 or 4:3)
+- Image cropping: cover (fill)
+- Image quality: Optimized loading
+
+**Why Fixed Ratio?**
+- Keeps grid neat
+- Avoids layout jumping
+- Easy batch processing
+
+### Content Max Width
+
+- Gallery area: Unlimited (full width)
+- Content area: 1400px (max container)
+- Sidebar: 320px
+- Mobile: 100% (full width)
+
+---
+
+---
+
+```css
+--space-1: 8px;
+--space-2: 16px;
+--space-3: 24px;
+--space-4: 32px;
+--space-5: 48px;
+--space-6: 64px;
+```
+
+---
+
+---
+
+```css
+--radius-sm: 4px;
+--radius-md: 8px;
+--radius-lg: 12px;
+--radius-xl: 16px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+--shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+--shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+--shadow-hover: 0 20px 25px rgba(0, 0, 0, 0.15);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Overusing Colors
+
+- Wrong: All tags, all buttons use colors
+- Correct: Restrained accents, highlight key points
+- Reason: Loses focus, appears cluttered
+
+#### Error 2: Cards Too Small
+
+- Wrong: Too small image cards
+- Correct: Adequate card size (minimum 280px)
+- Reason: Affects browsing experience, loses visual impact
+
+#### Error 3: Grid Gaps Too Large
+
+- Wrong: 32px, 48px grid gaps
+- Correct: 8-16px grid gaps
+- Reason: Wastes space, low browsing efficiency
+
+#### Error 4: Animations Too Slow
+
+- Wrong: 300ms, 500ms slow transitions
+- Correct: 150-200ms fast response
+- Reason: Affects browsing efficiency
+
+#### Error 5: Info Overlay Too Heavy
+
+- Wrong: Dark background, large text info overlay
+- Correct: Semi-transparent background, concise text
+- Reason: Blocks images, affects browsing
+
+#### Error 6: Ignoring Image Quality
+
+- Wrong: Over-compressed, blurry images
+- Correct: High-quality image optimization
+- Reason: Loses visual impact
+
+### Negative Checklist
+
+- Don't use too small cards (< 280px), use appropriate size (280-400px)
+- Don't use too large grid gaps (> 24px), use compact gaps (8-16px)
+- Don't use slow animations (> 300ms), use fast (150-200ms)
+- Don't over-decorate, let images speak
+- Don't ignore image quality, optimize loading
+- Don't use heavy info overlays, use lightweight overlays
+- Don't ignore mobile experience, optimize touch interaction
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Design Resource Sites
+
+**Core Applications:**
+
+- Large image grid layout
+- Categories and tag system
+- Favorite and share functions
+- Quick search and filtering
+
+**Adjustments:**
+
+- Maintain image quality
+- Optimize loading speed
+- Strengthen category functions
+
+### Scenario 2: Inspiration Gallery
+
+**Core Applications:**
+
+- Visual-first layout
+- Minimal distraction design
+- High-quality image display
+- Smooth browsing experience
+
+**Adjustments:**
+
+- Add masonry layout
+- Optimize image loading
+- Strengthen discovery features
+
+### Scenario 3: Portfolio Showcase
+
+**Core Applications:**
+
+- Personal brand display
+- Project case display
+- Contact information
+- Social media links
+
+**Adjustments:**
+
+- Add personal introduction
+- Strengthen project descriptions
+- Optimize mobile experience
+
+### Scenario 4: Product Screenshot Display
+
+**Core Applications:**
+
+- Product feature screenshots
+- Multi-image carousel
+- Detailed descriptions
+- Download and share
+
+**Adjustments:**
+
+- Add image zoom function
+- Optimize image annotations
+- Strengthen download function
+
+### Scenario 5: Photography Portfolio
+
+**Core Applications:**
+
+- High-quality images
+- EXIF info display
+- Photographer info
+- Work categories
+
+**Adjustments:**
+
+- Add dark mode
+- Optimize image display
+- Strengthen share function
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Creative Gallery Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Visual First, Grid Layout, Creative Inspiration, Resource Aggregation
+
+### Best Fit
 - Design resource sites
 - Inspiration galleries
 - Portfolio showcases

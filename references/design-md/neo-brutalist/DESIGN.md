@@ -1,10 +1,6 @@
-# Neo-Brutalist Style
+﻿# Design System Inspired by Neo-Brutalist Style
 
-Raw Brutalism, Bold Borders, Solid Shadows, High Saturation
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -48,13 +44,15 @@ Neo-Brutalist design philosophy is an anti-refined, anti-traditional brutalist s
 
 ---
 
-## Overview
+---
 
 Neo-Brutalist style is designed for brands seeking personality and attitude. Thick black borders, solid shadows, and high saturation colors, suitable for products that need to break conventions and express rebellious spirit.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -150,91 +148,76 @@ Neo-Brutalist style is designed for brands seeking personality and attitude. Thi
 
 ---
 
-## Interaction Philosophy
+### Preset Schemes
 
-### Animation Principles
+```css
+/* Blue scheme */
+--scheme-blue-bg: #3B82F6;
+--scheme-blue-border: #000000;
+--scheme-blue-shadow: #000000;
 
-**Direct, Abrupt, Unpolished**
+/* Green scheme */
+--scheme-green-bg: #22C55E;
+--scheme-green-border: #000000;
+--scheme-green-shadow: #000000;
 
-Neo-Brutalist style animations should be direct and abrupt, not seeking smooth transitions.
+/* Yellow scheme */
+--scheme-yellow-bg: #EAB308;
+--scheme-yellow-border: #000000;
+--scheme-yellow-shadow: #000000;
 
-#### State Feedback
+/* Red scheme */
+--scheme-red-bg: #EF4444;
+--scheme-red-border: #000000;
+--scheme-red-shadow: #000000;
 
-- Focus: Border thickening + solid shadow
-- Hover: Shadow translation + 3D effect
-- Click: Press effect (shadow reduction)
-
-#### Transition Duration
-
-- Fast: 50ms (button hover)
-- Normal: 100ms (panel expand)
-- Slow: 150ms (page transition)
-
-**Why So Fast?**
-- Abrupt feel: Quick transitions embody raw aesthetic
-- Directness: No smooth transitions
-- Attitude expression: Unpolished, unrefined
-
-#### Signature Animations
-
-- Shadow translation (shadow moves on hover)
-- Press effect (shadow reduces on click)
-- Hard border flash (on focus)
-
-### Feedback Mechanisms
-
-**Obvious, Direct, Not Soft**
-
-- Button click: Immediate shadow change
-- Input focus: Immediate border thickening
-- Operation success: Solid color background flash
-- Operation failure: Red background flash
-- Loading state: Thick progress bar or rotating square
+/* Purple scheme */
+--scheme-purple-bg: #8B5CF6;
+--scheme-purple-border: #000000;
+--scheme-purple-shadow: #000000;
+```
 
 ---
 
-## Layout Principles
+---
 
-### Spacing Strategy
+## 3. Typography Rules
 
-**4px Grid System**
+```css
+--font-size-xs: 12px;
+--font-size-sm: 14px;
+--font-size-base: 16px;
+--font-size-md: 18px;
+--font-size-lg: 20px;
+--font-size-xl: 24px;
+--font-size-2xl: 32px;
+--font-size-3xl: 48px;
+```
 
-- All spacing is multiples of 4
-- Relatively compact spacing
-- Maintains raw brutalist feel
+### Font Weights
 
-**Common Spacing:**
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+--font-weight-black: 900;
+```
 
-- Small spacing: 4px, 8px (related elements)
-- Medium spacing: 12px, 16px (inside components)
-- Large spacing: 24px, 32px (between modules)
+### Font Family
 
-### Brutalist Layout
-
-**Clear Boundaries**
-
-Neo-Brutalist style needs clear boundaries:
-
-- Thick border separation (2-4px)
-- Solid shadow hierarchy
-- No blur shadows
-- No gradient transitions
-
-**Why This Design?**
-- Raw feel: Thick borders embody brutalist style
-- Hierarchy: Solid shadows create layers
-- Boundary sense: Clearly distinguishes elements
-- Attitude expression: Unmodified
-
-### Content Max Width
-
-- Content area: Unlimited (full width)
-- Cards: Adaptive
-- Mobile: 100% (full width)
+```css
+/* Brutalist fonts */
+--font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+--font-family-display: 'Arial Black', 'Impact', sans-serif;
+--font-family-mono: 'Courier New', 'Fira Code', monospace;
+```
 
 ---
 
-## Component Design Decisions
+---
+
+## 4. Component Stylings
 
 ### Buttons
 
@@ -293,214 +276,7 @@ Neo-Brutalist style needs clear boundaries:
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: Creative Agency Website
-
-**Core Applications:**
-
-- Thick black border design
-- High saturation colors
-- Solid shadows
-- Bold typography
-
-**Adjustments:**
-
-- Maintain brutalist feel
-- Reinforce visual impact
-- Optimize mobile experience
-
-### Scenario 2: Trendy Brands
-
-**Core Applications:**
-
-- Vivid colors
-- Bold design
-- Anti-traditional aesthetics
-- Attitude expression
-
-**Adjustments:**
-
-- Add brand elements
-- Reinforce product display
-- Optimize interaction experience
-
-### Scenario 3: Indie Games
-
-**Core Applications:**
-
-- Pixel style
-- Retro elements
-- Bold color schemes
-- Gamified design
-
-**Adjustments:**
-
-- Add game elements
-- Reinforce interactivity
-- Optimize animations
-
-### Scenario 4: Art Exhibitions
-
-**Core Applications:**
-
-- Experimental design
-- Breaking conventions
-- Artistic expression
-- Visual impact
-
-**Adjustments:**
-
-- Add artistic elements
-- Reinforce experimental nature
-- Optimize display effects
-
-### Scenario 5: Anti-Mainstream Products
-
-**Core Applications:**
-
-- Anti-traditional design
-- Attitude expression
-- Alternative aesthetics
-- Distinct personality
-
-**Adjustments:**
-
-- Reinforce attitude expression
-- Optimize user experience
-- Maintain balance
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Using Gradients
-
-- Wrong: Using gradient backgrounds, gradient shadows
-- Correct: Using solid colors, solid shadows
-- Reason: Loses brutalist raw feel
-
-#### Error 2: Borders Too Thin
-
-- Wrong: 1px thin borders
-- Correct: 2-4px thick borders
-- Reason: Loses brutalist feel
-
-#### Error 3: Blurred Shadows
-
-- Wrong: Blur shadows (box-shadow: 0 4px 12px rgba(0,0,0,0.1))
-- Correct: Solid shadows (box-shadow: 4px 4px 0 #000)
-- Reason: Loses raw feel
-
-#### Error 4: Border Radius Too Large
-
-- Wrong: 8px, 12px large radius
-- Correct: 0-2px square corners or small radius
-- Reason: Loses hard feel
-
-#### Error 5: Colors Too Soft
-
-- Wrong: Using muted tones, low saturation
-- Correct: Using high saturation solid colors
-- Reason: Loses visual impact
-
-#### Error 6: Animations Too Smooth
-
-- Wrong: 300ms, 500ms smooth transitions
-- Correct: 50-150ms fast abrupt transitions
-- Reason: Loses raw feel
-
-### Negative Checklist
-
-- Don't use gradients, use solid colors
-- Don't use thin borders, use thick borders (2-4px)
-- Don't use blur shadows, use solid shadows
-- Don't use large radius (> 2px), use square corners (0-2px)
-- Don't use soft colors, use high saturation solid colors
-- Don't use smooth animations, use fast abrupt animations
-- Don't polish or refine, maintain raw rough feel
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 12px;
---font-size-sm: 14px;
---font-size-base: 16px;
---font-size-md: 18px;
---font-size-lg: 20px;
---font-size-xl: 24px;
---font-size-2xl: 32px;
---font-size-3xl: 48px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
---font-weight-black: 900;
-```
-
-### Font Family
-
-```css
-/* Brutalist fonts */
---font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
---font-family-display: 'Arial Black', 'Impact', sans-serif;
---font-family-mono: 'Courier New', 'Fira Code', monospace;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 4px;
---space-2: 8px;
---space-3: 12px;
---space-4: 16px;
---space-5: 24px;
---space-6: 32px;
---space-8: 48px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-none: 0;
---radius-sm: 2px;
---radius-md: 4px;
-```
-
----
-
-## Shadows
-
-```css
-/* Solid shadows (no blur) */
---shadow-sm: 2px 2px 0 #000000;
---shadow-md: 4px 4px 0 #000000;
---shadow-lg: 6px 6px 0 #000000;
---shadow-xl: 8px 8px 0 #000000;
-
-/* Colored solid shadows */
---shadow-blue: 4px 4px 0 #3B82F6;
---shadow-green: 4px 4px 0 #22C55E;
---shadow-yellow: 4px 4px 0 #EAB308;
---shadow-red: 4px 4px 0 #EF4444;
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -763,54 +539,245 @@ Neo-Brutalist style needs clear boundaries:
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**4px Grid System**
+
+- All spacing is multiples of 4
+- Relatively compact spacing
+- Maintains raw brutalist feel
+
+**Common Spacing:**
+
+- Small spacing: 4px, 8px (related elements)
+- Medium spacing: 12px, 16px (inside components)
+- Large spacing: 24px, 32px (between modules)
+
+### Brutalist Layout
+
+**Clear Boundaries**
+
+Neo-Brutalist style needs clear boundaries:
+
+- Thick border separation (2-4px)
+- Solid shadow hierarchy
+- No blur shadows
+- No gradient transitions
+
+**Why This Design?**
+- Raw feel: Thick borders embody brutalist style
+- Hierarchy: Solid shadows create layers
+- Boundary sense: Clearly distinguishes elements
+- Attitude expression: Unmodified
+
+### Content Max Width
+
+- Content area: Unlimited (full width)
+- Cards: Adaptive
+- Mobile: 100% (full width)
+
+---
+
+---
 
 ```css
---duration-instant: 50ms;
---duration-fast: 100ms;
---duration-normal: 150ms;
-
---ease-linear: linear;
---ease-hard: cubic-bezier(0, 0, 1, 1);
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 24px;
+--space-6: 32px;
+--space-8: 48px;
 ```
 
 ---
 
-## Color Schemes
-
-### Preset Schemes
+---
 
 ```css
-/* Blue scheme */
---scheme-blue-bg: #3B82F6;
---scheme-blue-border: #000000;
---scheme-blue-shadow: #000000;
-
-/* Green scheme */
---scheme-green-bg: #22C55E;
---scheme-green-border: #000000;
---scheme-green-shadow: #000000;
-
-/* Yellow scheme */
---scheme-yellow-bg: #EAB308;
---scheme-yellow-border: #000000;
---scheme-yellow-shadow: #000000;
-
-/* Red scheme */
---scheme-red-bg: #EF4444;
---scheme-red-border: #000000;
---scheme-red-shadow: #000000;
-
-/* Purple scheme */
---scheme-purple-bg: #8B5CF6;
---scheme-purple-border: #000000;
---scheme-purple-shadow: #000000;
+--radius-none: 0;
+--radius-sm: 2px;
+--radius-md: 4px;
 ```
 
 ---
 
-## Best For
+---
 
+## 6. Depth & Elevation
+
+```css
+/* Solid shadows (no blur) */
+--shadow-sm: 2px 2px 0 #000000;
+--shadow-md: 4px 4px 0 #000000;
+--shadow-lg: 6px 6px 0 #000000;
+--shadow-xl: 8px 8px 0 #000000;
+
+/* Colored solid shadows */
+--shadow-blue: 4px 4px 0 #3B82F6;
+--shadow-green: 4px 4px 0 #22C55E;
+--shadow-yellow: 4px 4px 0 #EAB308;
+--shadow-red: 4px 4px 0 #EF4444;
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Using Gradients
+
+- Wrong: Using gradient backgrounds, gradient shadows
+- Correct: Using solid colors, solid shadows
+- Reason: Loses brutalist raw feel
+
+#### Error 2: Borders Too Thin
+
+- Wrong: 1px thin borders
+- Correct: 2-4px thick borders
+- Reason: Loses brutalist feel
+
+#### Error 3: Blurred Shadows
+
+- Wrong: Blur shadows (box-shadow: 0 4px 12px rgba(0,0,0,0.1))
+- Correct: Solid shadows (box-shadow: 4px 4px 0 #000)
+- Reason: Loses raw feel
+
+#### Error 4: Border Radius Too Large
+
+- Wrong: 8px, 12px large radius
+- Correct: 0-2px square corners or small radius
+- Reason: Loses hard feel
+
+#### Error 5: Colors Too Soft
+
+- Wrong: Using muted tones, low saturation
+- Correct: Using high saturation solid colors
+- Reason: Loses visual impact
+
+#### Error 6: Animations Too Smooth
+
+- Wrong: 300ms, 500ms smooth transitions
+- Correct: 50-150ms fast abrupt transitions
+- Reason: Loses raw feel
+
+### Negative Checklist
+
+- Don't use gradients, use solid colors
+- Don't use thin borders, use thick borders (2-4px)
+- Don't use blur shadows, use solid shadows
+- Don't use large radius (> 2px), use square corners (0-2px)
+- Don't use soft colors, use high saturation solid colors
+- Don't use smooth animations, use fast abrupt animations
+- Don't polish or refine, maintain raw rough feel
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Creative Agency Website
+
+**Core Applications:**
+
+- Thick black border design
+- High saturation colors
+- Solid shadows
+- Bold typography
+
+**Adjustments:**
+
+- Maintain brutalist feel
+- Reinforce visual impact
+- Optimize mobile experience
+
+### Scenario 2: Trendy Brands
+
+**Core Applications:**
+
+- Vivid colors
+- Bold design
+- Anti-traditional aesthetics
+- Attitude expression
+
+**Adjustments:**
+
+- Add brand elements
+- Reinforce product display
+- Optimize interaction experience
+
+### Scenario 3: Indie Games
+
+**Core Applications:**
+
+- Pixel style
+- Retro elements
+- Bold color schemes
+- Gamified design
+
+**Adjustments:**
+
+- Add game elements
+- Reinforce interactivity
+- Optimize animations
+
+### Scenario 4: Art Exhibitions
+
+**Core Applications:**
+
+- Experimental design
+- Breaking conventions
+- Artistic expression
+- Visual impact
+
+**Adjustments:**
+
+- Add artistic elements
+- Reinforce experimental nature
+- Optimize display effects
+
+### Scenario 5: Anti-Mainstream Products
+
+**Core Applications:**
+
+- Anti-traditional design
+- Attitude expression
+- Alternative aesthetics
+- Distinct personality
+
+**Adjustments:**
+
+- Reinforce attitude expression
+- Optimize user experience
+- Maintain balance
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Neo-Brutalist Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Raw Brutalism, Bold Borders, Solid Shadows, High Saturation
+
+### Best Fit
 - Creative agency websites
 - Trendy brands
 - Indie games

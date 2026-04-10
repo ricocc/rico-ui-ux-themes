@@ -1,10 +1,6 @@
-# Vibrant Commerce Style
+﻿# Design System Inspired by Vibrant Commerce Style
 
-Energetic Promotions, Visual Impact, Urgent Action, Large Image Display
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -47,13 +43,15 @@ Vibrant Commerce design philosophy stimulates purchase desire and action. In e-c
 
 ---
 
-## Overview
+---
 
 Vibrant Commerce style is designed for e-commerce, shopping, retail, group buying, and other conversion-focused industries. Orange-red primary tone stimulates purchase desire, yellow accents convey promotions, and large image display highlights products.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -176,96 +174,44 @@ Vibrant Commerce style is designed for e-commerce, shopping, retail, group buyin
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Fast, Powerful, Attractive**
+```css
+--font-size-xs: 10px;
+--font-size-sm: 12px;
+--font-size-base: 14px;
+--font-size-md: 16px;
+--font-size-lg: 18px;
+--font-size-xl: 20px;
+--font-size-2xl: 24px;
+--font-size-3xl: 32px;
+--font-size-4xl: 48px;
+```
 
-E-commerce products need quick response to user actions, animations should be fast and powerful.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+```
 
-- Focus: Border highlight (orange-red) + glow (prominent)
-- Hover: Noticeable background change (#FFF3E0)
-- Click: Quick scale (scale 0.95)
+### Font Family
 
-#### Transition Duration
-
-- Fast: 100ms (button hover)
-- Normal: 150ms (panel expand)
-- Slow: 200ms (page transition)
-
-**Why So Fast?**
-- Quick response to user actions
-- Reduces waiting feeling
-- Improves conversion rate
-- Maintains shopping pace
-
-#### Animations to Avoid
-
-- Slow transitions (> 300ms)
-- Complex animations (dragging)
-- Flashy effects (distracting)
-- Long loading times
-- Blocking operations
-
-### Feedback Mechanisms
-
-**Instant, Noticeable, Rewarding**
-
-- Button click: Immediate background change + scale
-- Input focus: Immediate border highlight
-- Add to cart: Animation + quantity update
-- Operation success: Green prompt + checkmark animation
-- Operation failure: Red prompt + shake
+```css
+/* Modern, compact font */
+--font-family: 'Inter', 'Roboto', -apple-system, sans-serif;
+--font-family-mono: 'JetBrains Mono', 'Roboto Mono', monospace;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**Compact 4px/8px Grid System**
-
-- All spacing is multiples of 4
-- Values tend to be smaller (compact)
-- High information density
-
-**Common Spacing:**
-
-- Small spacing: 4px, 8px (related elements)
-- Medium spacing: 12px, 16px (inside components)
-- Large spacing: 24px, 32px (between modules)
-- Page edges: 24px (mobile), 48px (desktop)
-
-### Compact Layout
-
-**Information Density First**
-
-E-commerce needs to display lots of product information, layout is relatively compact:
-
-- Product card spacing: 16px
-- Product info spacing: 8px
-- Price tags prominent
-- Ratings/sales clear
-
-**Why So Compact?**
-- Display more products per screen
-- Reduce scrolling
-- Improve browsing efficiency
-- Promote discovery and purchase
-
-### Content Max Width
-
-- Product list: 1400px (display more)
-- Product detail: 1200px
-- Shopping cart: 1000px
-- Articles: 800px (campaign info)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Buttons
 
@@ -331,214 +277,7 @@ E-commerce needs to display lots of product information, layout is relatively co
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: E-commerce Platform
-
-**Core Applications:**
-
-- Orange-red CTA ("Buy Now")
-- Prominent price tags
-- Yellow discount indicators
-- Compact product cards
-
-**Adjustments:**
-
-- Optimize product image quality
-- Highlight price and discounts
-- Add social proof (reviews)
-
-### Scenario 2: Shopping/Retail
-
-**Core Applications:**
-
-- Large image display (product-focused)
-- Prominent promotion info
-- Compact product list
-- Fast checkout flow
-
-**Adjustments:**
-
-- Highlight product features
-- Optimize mobile experience
-- Simplify checkout process
-
-### Scenario 3: Group Buying/Flash Sales
-
-**Core Applications:**
-
-- Red countdown (urgency)
-- Limited quantity indicator (stock)
-- Prominent discounts
-- Social proof (sold count)
-
-**Adjustments:**
-
-- Strengthen urgency elements
-- Highlight social interaction
-- Optimize sharing features
-
-### Scenario 4: Brand Website
-
-**Core Applications:**
-
-- Large image visual impact
-- Brand storytelling
-- Product series display
-- Store locator
-
-**Adjustments:**
-
-- Add brand personality
-- Optimize visual design
-- Highlight product series
-
-### Scenario 5: O2O Services
-
-**Core Applications:**
-
-- Orange-red action buttons
-- Clear service list
-- Prominent pricing
-- User review display
-
-**Adjustments:**
-
-- Highlight service features
-- Optimize mobile experience
-- Strengthen trust elements
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Using Low Saturation Colors
-
-- Wrong: Soft orange, gray tones
-- Correct: High saturation orange-red (#FF5722)
-- Reason: Loses urgency, cannot stimulate purchase
-
-#### Error 2: Information Layout Too Loose
-
-- Wrong: Lots of whitespace, sparse layout
-- Correct: Compact layout, information dense
-- Reason: Low browsing efficiency, affects conversion
-
-#### Error 3: Animations Too Slow
-
-- Wrong: 300ms+ slow transitions
-- Correct: 100-150ms fast response
-- Reason: Dragging feeling, affects purchase pace
-
-#### Error 4: Price Tags Not Prominent
-
-- Wrong: Small font size, low contrast
-- Correct: Large font size, orange-red, bold
-- Reason: Misses key information, affects decisions
-
-#### Error 5: Missing Promotional Elements
-
-- Wrong: No discounts, no badges, no countdown
-- Correct: Yellow discounts, red hot sellers, countdown
-- Reason: Loses urgency, lowers conversion
-
-#### Error 6: Poor Image Quality
-
-- Wrong: Blurry, small images, multiple image collage
-- Correct: HD large images, single image focus
-- Reason: Loses visual impact, affects purchase desire
-
-### Negative Checklist
-
-- Don't use low saturation colors, use high saturation orange-red
-- Don't use loose layout, use compact layout
-- Don't use slow animations (> 200ms), use fast (100-150ms)
-- Don't make price tags subtle, make them prominent
-- Don't miss promotional elements (discounts, badges, countdown)
-- Don't use poor quality images, use HD large images
-- Don't over-decorate, keep product-focused
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 10px;
---font-size-sm: 12px;
---font-size-base: 14px;
---font-size-md: 16px;
---font-size-lg: 18px;
---font-size-xl: 20px;
---font-size-2xl: 24px;
---font-size-3xl: 32px;
---font-size-4xl: 48px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
-```
-
-### Font Family
-
-```css
-/* Modern, compact font */
---font-family: 'Inter', 'Roboto', -apple-system, sans-serif;
---font-family-mono: 'JetBrains Mono', 'Roboto Mono', monospace;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 4px;
---space-2: 8px;
---space-3: 12px;
---space-4: 16px;
---space-5: 24px;
---space-6: 32px;
---space-8: 48px;
---space-10: 64px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 4px;
---radius-md: 8px;
---radius-lg: 12px;
---radius-xl: 16px;
---radius-2xl: 24px;
---radius-full: 9999px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
---shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
---shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.18);
---shadow-xl: 0 16px 32px rgba(0, 0, 0, 0.22);
-
-/* Colored shadows - Vibrant feature */
---shadow-accent: 0 4px 16px rgba(255, 87, 34, 0.3);
---shadow-glow: 0 0 20px rgba(255, 87, 34, 0.4);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -783,54 +522,248 @@ E-commerce needs to display lots of product information, layout is relatively co
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**Compact 4px/8px Grid System**
+
+- All spacing is multiples of 4
+- Values tend to be smaller (compact)
+- High information density
+
+**Common Spacing:**
+
+- Small spacing: 4px, 8px (related elements)
+- Medium spacing: 12px, 16px (inside components)
+- Large spacing: 24px, 32px (between modules)
+- Page edges: 24px (mobile), 48px (desktop)
+
+### Compact Layout
+
+**Information Density First**
+
+E-commerce needs to display lots of product information, layout is relatively compact:
+
+- Product card spacing: 16px
+- Product info spacing: 8px
+- Price tags prominent
+- Ratings/sales clear
+
+**Why So Compact?**
+- Display more products per screen
+- Reduce scrolling
+- Improve browsing efficiency
+- Promote discovery and purchase
+
+### Content Max Width
+
+- Product list: 1400px (display more)
+- Product detail: 1200px
+- Shopping cart: 1000px
+- Articles: 800px (campaign info)
+
+---
+
+---
 
 ```css
---duration-fast: 0.1s;
---duration-normal: 0.15s;
---duration-slow: 0.2s;
-
---ease-out: cubic-bezier(0.25, 0.1, 0.25, 1);
---ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
-```
-
-### Animation Characteristics
-
-- **Quick Response**: 100-150ms transitions
-- **Scale Click**: Button press (scale 0.95)
-- **Lift on Hover**: Card lift (translateY -4px)
-- **Colored Shadow**: Brand color shadow on hover
-- **Pulse Animation**: Countdown, limited indicators
-
-```css
-/* Add to cart animation */
-@keyframes cart-bounce {
-  0% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.2);
-  }
-  100% {
-    transform: scale(1);
-  }
-}
-
-/* Countdown pulse */
-@keyframes countdown-pulse {
-  0%, 100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.6;
-  }
-}
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 24px;
+--space-6: 32px;
+--space-8: 48px;
+--space-10: 64px;
 ```
 
 ---
 
-## Best For
+---
 
+```css
+--radius-sm: 4px;
+--radius-md: 8px;
+--radius-lg: 12px;
+--radius-xl: 16px;
+--radius-2xl: 24px;
+--radius-full: 9999px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
+--shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+--shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.18);
+--shadow-xl: 0 16px 32px rgba(0, 0, 0, 0.22);
+
+/* Colored shadows - Vibrant feature */
+--shadow-accent: 0 4px 16px rgba(255, 87, 34, 0.3);
+--shadow-glow: 0 0 20px rgba(255, 87, 34, 0.4);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Using Low Saturation Colors
+
+- Wrong: Soft orange, gray tones
+- Correct: High saturation orange-red (#FF5722)
+- Reason: Loses urgency, cannot stimulate purchase
+
+#### Error 2: Information Layout Too Loose
+
+- Wrong: Lots of whitespace, sparse layout
+- Correct: Compact layout, information dense
+- Reason: Low browsing efficiency, affects conversion
+
+#### Error 3: Animations Too Slow
+
+- Wrong: 300ms+ slow transitions
+- Correct: 100-150ms fast response
+- Reason: Dragging feeling, affects purchase pace
+
+#### Error 4: Price Tags Not Prominent
+
+- Wrong: Small font size, low contrast
+- Correct: Large font size, orange-red, bold
+- Reason: Misses key information, affects decisions
+
+#### Error 5: Missing Promotional Elements
+
+- Wrong: No discounts, no badges, no countdown
+- Correct: Yellow discounts, red hot sellers, countdown
+- Reason: Loses urgency, lowers conversion
+
+#### Error 6: Poor Image Quality
+
+- Wrong: Blurry, small images, multiple image collage
+- Correct: HD large images, single image focus
+- Reason: Loses visual impact, affects purchase desire
+
+### Negative Checklist
+
+- Don't use low saturation colors, use high saturation orange-red
+- Don't use loose layout, use compact layout
+- Don't use slow animations (> 200ms), use fast (100-150ms)
+- Don't make price tags subtle, make them prominent
+- Don't miss promotional elements (discounts, badges, countdown)
+- Don't use poor quality images, use HD large images
+- Don't over-decorate, keep product-focused
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: E-commerce Platform
+
+**Core Applications:**
+
+- Orange-red CTA ("Buy Now")
+- Prominent price tags
+- Yellow discount indicators
+- Compact product cards
+
+**Adjustments:**
+
+- Optimize product image quality
+- Highlight price and discounts
+- Add social proof (reviews)
+
+### Scenario 2: Shopping/Retail
+
+**Core Applications:**
+
+- Large image display (product-focused)
+- Prominent promotion info
+- Compact product list
+- Fast checkout flow
+
+**Adjustments:**
+
+- Highlight product features
+- Optimize mobile experience
+- Simplify checkout process
+
+### Scenario 3: Group Buying/Flash Sales
+
+**Core Applications:**
+
+- Red countdown (urgency)
+- Limited quantity indicator (stock)
+- Prominent discounts
+- Social proof (sold count)
+
+**Adjustments:**
+
+- Strengthen urgency elements
+- Highlight social interaction
+- Optimize sharing features
+
+### Scenario 4: Brand Website
+
+**Core Applications:**
+
+- Large image visual impact
+- Brand storytelling
+- Product series display
+- Store locator
+
+**Adjustments:**
+
+- Add brand personality
+- Optimize visual design
+- Highlight product series
+
+### Scenario 5: O2O Services
+
+**Core Applications:**
+
+- Orange-red action buttons
+- Clear service list
+- Prominent pricing
+- User review display
+
+**Adjustments:**
+
+- Highlight service features
+- Optimize mobile experience
+- Strengthen trust elements
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Vibrant Commerce Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Energetic Promotions, Visual Impact, Urgent Action, Large Image Display
+
+### Best Fit
 - E-commerce platforms
 - Shopping/Retail
 - Group buying/Flash sales

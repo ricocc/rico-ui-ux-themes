@@ -1,10 +1,6 @@
-# Dashboard Clean Style
+﻿# Design System Inspired by Dashboard Clean Style
 
-Enterprise Admin, Dashboard, B2B, Data-Driven, Efficient
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -48,13 +44,15 @@ Tailark Admin design philosophy creates a professional admin dashboard style for
 
 ---
 
-## Overview
+---
 
 Tailark Admin style is designed for enterprise admin panels, B2B dashboards, management systems, and business applications. Clean layouts with data-focused design, suitable for scenarios requiring efficient data management and business operations.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -171,92 +169,44 @@ Tailark Admin style is designed for enterprise admin panels, B2B dashboards, man
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Smooth, Professional, Efficient**
+```css
+--font-size-xs: 12px;
+--font-size-sm: 13px;
+--font-size-base: 14px;
+--font-size-md: 16px;
+--font-size-lg: 18px;
+--font-size-xl: 20px;
+--font-size-2xl: 24px;
+--font-size-3xl: 30px;
+--font-size-4xl: 36px;
+```
 
-Enterprise dashboards need smooth, professional animations that don't slow down workflow.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+```
 
-- Focus: Indigo ring highlight
-- Hover: Light background change
-- Click: Subtle scale (0.98)
+### Font Family
 
-#### Transition Duration
-
-- Fast: 150ms (button states)
-- Normal: 200ms (panel transitions)
-- Slow: 300ms (modal animations)
-
-**Why These Durations?**
-- Professional feel
-- Not distracting
-- Efficient workflow
-
-#### Animations to Avoid
-
-- Bounce effects
-- Long loading animations
-- Distracting transitions
-- Complex 3D effects
-
-### Feedback Mechanisms
-
-**Instant, Clear, Professional**
-
-- Button click: Immediate visual feedback
-- Form validation: Inline error messages
-- Save success: Toast notification
-- Data loading: Skeleton screens
-- Actions: Confirmation dialogs for destructive
+```css
+/* Enterprise fonts */
+--font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+--font-family-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**8px Grid System**
-
-- All spacing is multiples of 8
-- Consistent visual rhythm
-- Enterprise standard
-
-**Common Spacing:**
-
-- Small spacing: 8px, 16px (related elements)
-- Medium spacing: 24px, 32px (inside panels)
-- Large spacing: 48px, 64px (between sections)
-
-### Admin Layout Structure
-
-**Classic Dashboard Pattern**
-
-- Sidebar: Navigation and user info
-- Header: Search, notifications, profile
-- Main content: Data and actions
-- Footer: Optional, minimal
-
-**Why This Layout?**
-- Familiar to enterprise users
-- Efficient navigation
-- Maximum content space
-- Industry standard
-
-### Content Max Width
-
-- Dashboard: Full width (fluid)
-- Forms: 800px max
-- Tables: Full width
-- Cards: Flexible grid
-- Detail pages: 1200px
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Sidebar Navigation
 
@@ -308,210 +258,7 @@ Enterprise dashboards need smooth, professional animations that don't slow down 
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: Enterprise Dashboard
-
-**Core Applications:**
-
-- KPI metric cards
-- Data charts
-- Recent activity
-- Quick actions
-
-**Adjustments:**
-
-- Add customizable widgets
-- Include date range picker
-- Enable dashboard export
-
-### Scenario 2: CRM System
-
-**Core Applications:**
-
-- Contact tables
-- Pipeline views
-- Activity timeline
-- Communication logs
-
-**Adjustments:**
-
-- Add kanban views
-- Include email integration
-- Enable task management
-
-### Scenario 3: Inventory Management
-
-**Core Applications:**
-
-- Product tables
-- Stock levels
-- Order management
-- Supplier info
-
-**Adjustments:**
-
-- Add barcode scanning
-- Include low stock alerts
-- Enable bulk operations
-
-### Scenario 4: User Management
-
-**Core Applications:**
-
-- User tables
-- Role management
-- Permission settings
-- Activity logs
-
-**Adjustments:**
-
-- Add audit trails
-- Include SSO options
-- Enable bulk user actions
-
-### Scenario 5: Analytics Platform
-
-**Core Applications:**
-
-- Data visualizations
-- Report builder
-- Metric comparisons
-- Trend analysis
-
-**Adjustments:**
-
-- Add custom dashboards
-- Include export options
-- Enable scheduled reports
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Too Many Colors
-
-- Wrong: Colorful, playful palette
-- Correct: Restrained, professional colors
-- Reason: Enterprise users expect seriousness
-
-#### Error 2: Low Information Density
-
-- Wrong: Large fonts, lots of whitespace
-- Correct: Efficient, dense data display
-- Reason: Enterprise users need data efficiency
-
-#### Error 3: Slow Performance
-
-- Wrong: Heavy animations, large assets
-- Correct: Optimized, fast-loading
-- Reason: Enterprise users value efficiency
-
-#### Error 4: Inconsistent Patterns
-
-- Wrong: Different UI patterns per page
-- Correct: Consistent design system
-- Reason: Reduces learning curve
-
-#### Error 5: Poor Mobile Support
-
-- Wrong: Desktop-only design
-- Correct: Responsive, mobile-friendly
-- Reason: Enterprise users work everywhere
-
-#### Error 6: Missing Keyboard Support
-
-- Wrong: Mouse-only interactions
-- Correct: Full keyboard navigation
-- Reason: Power users need efficiency
-
-### Negative Checklist
-
-- Don't use too many colors
-- Don't sacrifice information density
-- Don't have slow performance
-- Don't create inconsistent patterns
-- Don't ignore mobile users
-- Don't forget keyboard navigation
-- Don't skip accessibility requirements
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 12px;
---font-size-sm: 13px;
---font-size-base: 14px;
---font-size-md: 16px;
---font-size-lg: 18px;
---font-size-xl: 20px;
---font-size-2xl: 24px;
---font-size-3xl: 30px;
---font-size-4xl: 36px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
-```
-
-### Font Family
-
-```css
-/* Enterprise fonts */
---font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
---font-family-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 4px;
---space-2: 8px;
---space-3: 12px;
---space-4: 16px;
---space-5: 20px;
---space-6: 24px;
---space-8: 32px;
---space-10: 40px;
---space-12: 48px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 4px;
---radius-md: 6px;
---radius-lg: 8px;
---radius-xl: 12px;
---radius-full: 9999px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
---shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
---shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
---shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -1111,21 +858,242 @@ Enterprise dashboards need smooth, professional animations that don't slow down 
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**8px Grid System**
+
+- All spacing is multiples of 8
+- Consistent visual rhythm
+- Enterprise standard
+
+**Common Spacing:**
+
+- Small spacing: 8px, 16px (related elements)
+- Medium spacing: 24px, 32px (inside panels)
+- Large spacing: 48px, 64px (between sections)
+
+### Admin Layout Structure
+
+**Classic Dashboard Pattern**
+
+- Sidebar: Navigation and user info
+- Header: Search, notifications, profile
+- Main content: Data and actions
+- Footer: Optional, minimal
+
+**Why This Layout?**
+- Familiar to enterprise users
+- Efficient navigation
+- Maximum content space
+- Industry standard
+
+### Content Max Width
+
+- Dashboard: Full width (fluid)
+- Forms: 800px max
+- Tables: Full width
+- Cards: Flexible grid
+- Detail pages: 1200px
+
+---
+
+---
 
 ```css
---duration-fast: 150ms;
---duration-normal: 200ms;
---duration-slow: 300ms;
-
---ease-out: cubic-bezier(0.16, 1, 0.3, 1);
---ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 20px;
+--space-6: 24px;
+--space-8: 32px;
+--space-10: 40px;
+--space-12: 48px;
 ```
 
 ---
 
-## Best For
+---
 
+```css
+--radius-sm: 4px;
+--radius-md: 6px;
+--radius-lg: 8px;
+--radius-xl: 12px;
+--radius-full: 9999px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Too Many Colors
+
+- Wrong: Colorful, playful palette
+- Correct: Restrained, professional colors
+- Reason: Enterprise users expect seriousness
+
+#### Error 2: Low Information Density
+
+- Wrong: Large fonts, lots of whitespace
+- Correct: Efficient, dense data display
+- Reason: Enterprise users need data efficiency
+
+#### Error 3: Slow Performance
+
+- Wrong: Heavy animations, large assets
+- Correct: Optimized, fast-loading
+- Reason: Enterprise users value efficiency
+
+#### Error 4: Inconsistent Patterns
+
+- Wrong: Different UI patterns per page
+- Correct: Consistent design system
+- Reason: Reduces learning curve
+
+#### Error 5: Poor Mobile Support
+
+- Wrong: Desktop-only design
+- Correct: Responsive, mobile-friendly
+- Reason: Enterprise users work everywhere
+
+#### Error 6: Missing Keyboard Support
+
+- Wrong: Mouse-only interactions
+- Correct: Full keyboard navigation
+- Reason: Power users need efficiency
+
+### Negative Checklist
+
+- Don't use too many colors
+- Don't sacrifice information density
+- Don't have slow performance
+- Don't create inconsistent patterns
+- Don't ignore mobile users
+- Don't forget keyboard navigation
+- Don't skip accessibility requirements
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Enterprise Dashboard
+
+**Core Applications:**
+
+- KPI metric cards
+- Data charts
+- Recent activity
+- Quick actions
+
+**Adjustments:**
+
+- Add customizable widgets
+- Include date range picker
+- Enable dashboard export
+
+### Scenario 2: CRM System
+
+**Core Applications:**
+
+- Contact tables
+- Pipeline views
+- Activity timeline
+- Communication logs
+
+**Adjustments:**
+
+- Add kanban views
+- Include email integration
+- Enable task management
+
+### Scenario 3: Inventory Management
+
+**Core Applications:**
+
+- Product tables
+- Stock levels
+- Order management
+- Supplier info
+
+**Adjustments:**
+
+- Add barcode scanning
+- Include low stock alerts
+- Enable bulk operations
+
+### Scenario 4: User Management
+
+**Core Applications:**
+
+- User tables
+- Role management
+- Permission settings
+- Activity logs
+
+**Adjustments:**
+
+- Add audit trails
+- Include SSO options
+- Enable bulk user actions
+
+### Scenario 5: Analytics Platform
+
+**Core Applications:**
+
+- Data visualizations
+- Report builder
+- Metric comparisons
+- Trend analysis
+
+**Adjustments:**
+
+- Add custom dashboards
+- Include export options
+- Enable scheduled reports
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Dashboard Clean Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Enterprise Admin, Dashboard, B2B, Data-Driven, Efficient
+
+### Best Fit
 - Enterprise admin panels
 - B2B dashboards
 - CRM systems

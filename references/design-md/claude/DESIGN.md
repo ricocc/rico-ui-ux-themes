@@ -1,10 +1,6 @@
-# Claude Style
+﻿# Design System Inspired by Claude Style
 
-Rational, Restrained, Warm, Unique
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -44,13 +40,15 @@ Claude's design philosophy is injecting warmth into rational restraint. Not a co
 
 ---
 
-## Overview
+---
 
 Claude style originates from Claude Code official VS Code theme—unique warm white tone + ocher orange accent. Suitable for developer tools, AI products.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -158,89 +156,34 @@ Claude style originates from Claude Code official VS Code theme—unique warm wh
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Fast, Precise, Non-Intrusive**
+```css
+--font-size-xs: 11px;
+--font-size-sm: 13px;
+--font-size-base: 14px;
+--font-size-lg: 16px;
+--font-size-xl: 18px;
+--font-size-2xl: 20px;
+--font-size-3xl: 24px;
+--font-size-4xl: 30px;
+```
 
-Developer tools need fast response, animations cannot affect efficiency.
+### Font Weights
 
-#### State Feedback
-
-- Focus: Border highlight + glow (ocher orange)
-- Hover: Slight background change
-- Click: Slight scale (scale 0.98)
-
-#### Transition Duration
-
-- Fast: 100ms (button hover)
-- Normal: 150ms (panel expand)
-- Slow: 200ms (page transition)
-
-**Why So Fast?**
-- Developer tools need efficiency
-- Reduce waiting feeling
-- Avoid sluggishness
-
-#### Animations to Avoid
-
-- Rotating spinners (use solid progress bar instead)
-- Bounce effects
-- Complex 3D effects
-- Long animations (> 300ms)
-
-### Feedback Mechanisms
-
-**Instant, Clear**
-
-- Button click: Immediate background change
-- Input focus: Immediate border highlight
-- Operation success: Toast notification (1.5s auto-dismiss)
-- Operation failure: Red border + error text
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**4px Grid System**
-
-- All spacing is multiples of 4
-- Compact but not crowded
-- Suitable for high information density scenarios
-
-**Common Spacing:**
-
-- Small spacing: 4px, 8px (related elements)
-- Medium spacing: 12px, 16px (inside components)
-- Large spacing: 24px, 32px (between modules)
-
-### Compact Layout
-
-**Information Density First**
-
-Developer tools need to display lots of information, layout is relatively compact:
-
-- Button height: 32px (smaller than standard 44px)
-- Spacing: 12-16px (smaller than standard 24px)
-- Font size: 13-14px (smaller than standard 16px)
-
-**Why So Compact?**
-- Screen space is precious
-- Developers are used to dense information
-- Improve work efficiency
-
-### Content Max Width
-
-- Editor area: Unlimited (full width)
-- Sidebar: 280-320px
-- Terminal panel: Height 200px (adjustable)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Buttons
 
@@ -299,200 +242,7 @@ Developer tools need to display lots of information, layout is relatively compac
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: Developer Tools (IDE/Editor)
-
-**Core Applications:**
-
-- Ocher orange status bar
-- Warm white editor background
-- Compact toolbar
-- Syntax highlighting (ocher orange keywords)
-
-**Adjustments:**
-
-- Maintain compact layout
-- Emphasize code readability
-- Use dark mode (#171615 background)
-
-### Scenario 2: AI Product Interface
-
-**Core Applications:**
-
-- Ocher orange primary button ("Generate", "Execute")
-- Warm white background
-- Gold highlight (AI response section)
-- Restrained animations
-
-**Adjustments:**
-
-- Increase whitespace (more generous than developer tools)
-- Emphasize conversational feel
-- Use avatars and identity indicators
-
-### Scenario 3: Technical Documentation
-
-**Core Applications:**
-
-- Warm white background (#FAFAF9)
-- Ocher orange links
-- Clear hierarchy structure
-- Code block warm gray background (#FDFCFB)
-
-**Adjustments:**
-
-- Increase line height (1.6-1.8)
-- Increase content max width (65ch)
-- Optimize reading experience
-
-### Scenario 4: API Documentation
-
-**Core Applications:**
-
-- Code blocks use monospace font
-- Ocher orange identifies methods and parameters
-- Clear request/response examples
-- Side navigation (280px)
-
-**Adjustments:**
-
-- Strengthen code display
-- Use code copy button
-- Highlight key information
-
-### Scenario 5: Terminal CLI
-
-**Key Adjustments:**
-
-- Dark background (#171615)
-- Green/ocher orange prompt
-- Monospace font
-- Minimized decoration
-
-**Keep Unchanged:**
-
-- Ocher orange brand elements
-- Restrained aesthetic
-- Fast response
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Overusing Ocher Orange
-
-- Wrong: All buttons, all icons use ocher orange
-- Correct: Sparingly applied, not exceeding 8% of page area
-- Reason: Loses restrained aesthetic, appears cluttered
-
-#### Error 2: Using Cool White Tones
-
-- Wrong: #FFFFFF pure white background
-- Correct: #FAFAF9 warm white background
-- Reason: Loses warmth, cannot convey "warm rationality"
-
-#### Error 3: Border Radius Too Large
-
-- Wrong: 12px, 16px border-radius
-- Correct: 4-8px border-radius
-- Reason: Loses professionalism, appears insufficiently rational
-
-#### Error 4: Animations Too Slow
-
-- Wrong: 300ms, 500ms slow transitions
-- Correct: 100-150ms fast response
-- Reason: Affects work efficiency, developers don't need flashy animations
-
-#### Error 5: Too Much Whitespace
-
-- Wrong: Lots of whitespace, like marketing pages
-- Correct: Compact layout, high information density
-- Reason: Screen space is precious, developers need to see more information
-
-#### Error 6: Font Size Too Large
-
-- Wrong: 16px, 18px body text
-- Correct: 13-14px body text
-- Reason: Loses compact feel, doesn't fit developer tool positioning
-
-### Negative Checklist
-
-- Don't use pure white (#FFFFFF), use warm white (#FAFAF9)
-- Don't use large border-radius (> 8px), use small (4-8px)
-- Don't use slow animations (> 200ms), use fast response (100-150ms)
-- Don't over-decorate, maintain restraint
-- Don't use high saturation colors, use low saturation professional colors
-- Don't use rotating spinners, use progress bars or solid indicators
-- Don't hide risks, maintain transparent and auditable
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 11px;
---font-size-sm: 13px;
---font-size-base: 14px;
---font-size-lg: 16px;
---font-size-xl: 18px;
---font-size-2xl: 20px;
---font-size-3xl: 24px;
---font-size-4xl: 30px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 4px;
---space-2: 8px;
---space-3: 12px;
---space-4: 16px;
---space-5: 20px;
---space-6: 24px;
---space-8: 32px;
---space-10: 40px;
---space-12: 48px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 4px;
---radius-md: 6px;
---radius-lg: 8px;
---radius-xl: 10px;
---radius-2xl: 12px;
---radius-full: 9999px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05);
---shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
---shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -596,20 +346,240 @@ Developer tools need to display lots of information, layout is relatively compac
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**4px Grid System**
+
+- All spacing is multiples of 4
+- Compact but not crowded
+- Suitable for high information density scenarios
+
+**Common Spacing:**
+
+- Small spacing: 4px, 8px (related elements)
+- Medium spacing: 12px, 16px (inside components)
+- Large spacing: 24px, 32px (between modules)
+
+### Compact Layout
+
+**Information Density First**
+
+Developer tools need to display lots of information, layout is relatively compact:
+
+- Button height: 32px (smaller than standard 44px)
+- Spacing: 12-16px (smaller than standard 24px)
+- Font size: 13-14px (smaller than standard 16px)
+
+**Why So Compact?**
+- Screen space is precious
+- Developers are used to dense information
+- Improve work efficiency
+
+### Content Max Width
+
+- Editor area: Unlimited (full width)
+- Sidebar: 280-320px
+- Terminal panel: Height 200px (adjustable)
+
+---
+
+---
 
 ```css
---duration-fast: 100ms;
---duration-normal: 150ms;
---duration-slow: 200ms;
-
---ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 20px;
+--space-6: 24px;
+--space-8: 32px;
+--space-10: 40px;
+--space-12: 48px;
 ```
 
 ---
 
-## Best For
+---
 
+```css
+--radius-sm: 4px;
+--radius-md: 6px;
+--radius-lg: 8px;
+--radius-xl: 10px;
+--radius-2xl: 12px;
+--radius-full: 9999px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05);
+--shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+--shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Overusing Ocher Orange
+
+- Wrong: All buttons, all icons use ocher orange
+- Correct: Sparingly applied, not exceeding 8% of page area
+- Reason: Loses restrained aesthetic, appears cluttered
+
+#### Error 2: Using Cool White Tones
+
+- Wrong: #FFFFFF pure white background
+- Correct: #FAFAF9 warm white background
+- Reason: Loses warmth, cannot convey "warm rationality"
+
+#### Error 3: Border Radius Too Large
+
+- Wrong: 12px, 16px border-radius
+- Correct: 4-8px border-radius
+- Reason: Loses professionalism, appears insufficiently rational
+
+#### Error 4: Animations Too Slow
+
+- Wrong: 300ms, 500ms slow transitions
+- Correct: 100-150ms fast response
+- Reason: Affects work efficiency, developers don't need flashy animations
+
+#### Error 5: Too Much Whitespace
+
+- Wrong: Lots of whitespace, like marketing pages
+- Correct: Compact layout, high information density
+- Reason: Screen space is precious, developers need to see more information
+
+#### Error 6: Font Size Too Large
+
+- Wrong: 16px, 18px body text
+- Correct: 13-14px body text
+- Reason: Loses compact feel, doesn't fit developer tool positioning
+
+### Negative Checklist
+
+- Don't use pure white (#FFFFFF), use warm white (#FAFAF9)
+- Don't use large border-radius (> 8px), use small (4-8px)
+- Don't use slow animations (> 200ms), use fast response (100-150ms)
+- Don't over-decorate, maintain restraint
+- Don't use high saturation colors, use low saturation professional colors
+- Don't use rotating spinners, use progress bars or solid indicators
+- Don't hide risks, maintain transparent and auditable
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Developer Tools (IDE/Editor)
+
+**Core Applications:**
+
+- Ocher orange status bar
+- Warm white editor background
+- Compact toolbar
+- Syntax highlighting (ocher orange keywords)
+
+**Adjustments:**
+
+- Maintain compact layout
+- Emphasize code readability
+- Use dark mode (#171615 background)
+
+### Scenario 2: AI Product Interface
+
+**Core Applications:**
+
+- Ocher orange primary button ("Generate", "Execute")
+- Warm white background
+- Gold highlight (AI response section)
+- Restrained animations
+
+**Adjustments:**
+
+- Increase whitespace (more generous than developer tools)
+- Emphasize conversational feel
+- Use avatars and identity indicators
+
+### Scenario 3: Technical Documentation
+
+**Core Applications:**
+
+- Warm white background (#FAFAF9)
+- Ocher orange links
+- Clear hierarchy structure
+- Code block warm gray background (#FDFCFB)
+
+**Adjustments:**
+
+- Increase line height (1.6-1.8)
+- Increase content max width (65ch)
+- Optimize reading experience
+
+### Scenario 4: API Documentation
+
+**Core Applications:**
+
+- Code blocks use monospace font
+- Ocher orange identifies methods and parameters
+- Clear request/response examples
+- Side navigation (280px)
+
+**Adjustments:**
+
+- Strengthen code display
+- Use code copy button
+- Highlight key information
+
+### Scenario 5: Terminal CLI
+
+**Key Adjustments:**
+
+- Dark background (#171615)
+- Green/ocher orange prompt
+- Monospace font
+- Minimized decoration
+
+**Keep Unchanged:**
+
+- Ocher orange brand elements
+- Restrained aesthetic
+- Fast response
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Claude Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Rational, Restrained, Warm, Unique
+
+### Best Fit
 - Developer tools
 - AI products
 - Code editors

@@ -1,10 +1,6 @@
-# Airbnb Style
+﻿# Design System Inspired by Airbnb Style
 
-Warm, Human, Trust, Belonging, Inclusive
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -44,13 +40,15 @@ Airbnb's design philosophy centers on "helping anyone belong anywhere." Design i
 
 ---
 
-## Overview
+---
 
 Airbnb style originates from the Airbnb accommodation platform—warm coral red brand color (#FF5A5F) + large image storytelling, conveying human care and trust. Suitable for travel, accommodation, and community products.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -166,119 +164,43 @@ Airbnb style originates from the Airbnb accommodation platform—warm coral red 
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Restrained, Natural, Meaningful**
+```css
+--font-size-xs: 12px;
+--font-size-sm: 14px;
+--font-size-base: 16px;
+--font-size-md: 18px;
+--font-size-lg: 20px;
+--font-size-xl: 24px;
+--font-size-2xl: 30px;
+--font-size-3xl: 36px;
+--font-size-4xl: 48px;
+--font-size-5xl: 60px;
+```
 
-Animations are not for showing off, but for:
+### Font Weights
 
-- Providing clear state feedback
-- Guiding user attention
-- Conveying brand character
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+```
 
-#### Entrance Animations
+### Font Family
 
-- Fade in + translateY
-- Duration: 200ms
-- Easing: ease-out
-- Gentle appearance, not abrupt
-
-#### Hover Feedback
-
-- Cards: translateY(-4px)
-- Buttons: Background darkens by 10%
-- Icons: Scale 1.05x
-- Images: Scale 1.03
-
-#### State Transitions
-
-- Smooth transitions (200ms ease-out)
-- Avoid abrupt changes
-- Maintain visual continuity
-
-#### Animations to Avoid
-
-- Rapid flashing (causes anxiety)
-- Bounce effects (unprofessional)
-- Multiple overlapping animations (appears messy)
-- Rotating spinners (too common)
-
-### Feedback Mechanisms
-
-**Instant, Clear, Gentle**
-
-#### Button Feedback
-
-- Click: Scale 0.98
-- Hover: Background change + slight lift
-- Disabled: Opacity 0.5 + not-allowed
-
-#### Input Feedback
-
-- Focus: Border highlight + glow
-- Error: Red border + shake animation
-- Success: Green border + checkmark icon
-
-#### Loading States
-
-- Gentle pulse (breathing effect)
-- Avoid rotating spinners (too common)
-- Skeleton screens for content loading
+```css
+--font-family: 'Airbnb Cereal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**8px Grid System**
-
-- All spacing is multiples of 4
-- Ensures consistent visual rhythm
-- Simpler development implementation
-
-**Common Spacing:**
-
-- Page edges: 64px (desktop)
-- Between modules: 48px
-- Between cards: 24px
-- Inside cards: 12-16px
-- Small element spacing: 8px
-
-### Whitespace Principles
-
-**Generous Whitespace, Let Content Breathe**
-
-#### Horizontal Whitespace
-
-- Desktop: 64px
-- Tablet: 40px
-- Mobile: 16px
-
-#### Vertical Whitespace
-
-- Page top: 80px (space for navbar)
-- Between modules: 48-64px
-- Between paragraphs: 24px
-
-#### Why So Much Whitespace?
-
-- Let property photos be the hero
-- Convey a calm, elegant lifestyle
-- Align with premium travel positioning
-- Improve reading comfort
-
-### Content Max Width
-
-- Desktop: 1200px (centered content)
-- Card max width: 400px
-- Text reading width: 65ch (optimal reading experience)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Buttons
 
@@ -351,81 +273,7 @@ Animations are not for showing off, but for:
 
 ---
 
-## Typography Scale
-
-```css
---font-size-xs: 12px;
---font-size-sm: 14px;
---font-size-base: 16px;
---font-size-md: 18px;
---font-size-lg: 20px;
---font-size-xl: 24px;
---font-size-2xl: 30px;
---font-size-3xl: 36px;
---font-size-4xl: 48px;
---font-size-5xl: 60px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
-```
-
-### Font Family
-
-```css
---font-family: 'Airbnb Cereal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-```
-
 ---
-
-## Spacing System
-
-```css
---space-1: 4px;
---space-2: 8px;
---space-3: 12px;
---space-4: 16px;
---space-5: 20px;
---space-6: 24px;
---space-8: 32px;
---space-10: 40px;
---space-12: 48px;
---space-16: 64px;
---space-24: 96px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 8px;
---radius-md: 12px;
---radius-lg: 16px;
---radius-xl: 24px;
---radius-2xl: 32px;
---radius-full: 9999px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.08);
---shadow-md: 0 2px 8px rgba(0, 0, 0, 0.12);
---shadow-lg: 0 6px 20px rgba(0, 0, 0, 0.15);
---shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.2);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -601,27 +449,158 @@ Animations are not for showing off, but for:
 
 ---
 
-## Animations
+---
 
-```css
---duration-fast: 0.15s;
---duration-normal: 0.2s;
---duration-slow: 0.3s;
+## 5. Layout Principles
 
---ease-out: cubic-bezier(0.25, 0.1, 0.25, 1);
---ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
-```
+### Spacing Strategy
 
-### Animation Characteristics
+**8px Grid System**
 
-- **Card Hover:** Slight lift (translateY -4px)
-- **Image Scale:** Image slightly enlarges on hover
-- **Search Expand:** Shadow deepens on focus
-- **Smooth Transitions:** All state changes transition smoothly
+- All spacing is multiples of 4
+- Ensures consistent visual rhythm
+- Simpler development implementation
+
+**Common Spacing:**
+
+- Page edges: 64px (desktop)
+- Between modules: 48px
+- Between cards: 24px
+- Inside cards: 12-16px
+- Small element spacing: 8px
+
+### Whitespace Principles
+
+**Generous Whitespace, Let Content Breathe**
+
+#### Horizontal Whitespace
+
+- Desktop: 64px
+- Tablet: 40px
+- Mobile: 16px
+
+#### Vertical Whitespace
+
+- Page top: 80px (space for navbar)
+- Between modules: 48-64px
+- Between paragraphs: 24px
+
+#### Why So Much Whitespace?
+
+- Let property photos be the hero
+- Convey a calm, elegant lifestyle
+- Align with premium travel positioning
+- Improve reading comfort
+
+### Content Max Width
+
+- Desktop: 1200px (centered content)
+- Card max width: 400px
+- Text reading width: 65ch (optimal reading experience)
 
 ---
 
-## Application Scenarios
+---
+
+```css
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 20px;
+--space-6: 24px;
+--space-8: 32px;
+--space-10: 40px;
+--space-12: 48px;
+--space-16: 64px;
+--space-24: 96px;
+```
+
+---
+
+---
+
+```css
+--radius-sm: 8px;
+--radius-md: 12px;
+--radius-lg: 16px;
+--radius-xl: 24px;
+--radius-2xl: 32px;
+--radius-full: 9999px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.08);
+--shadow-md: 0 2px 8px rgba(0, 0, 0, 0.12);
+--shadow-lg: 0 6px 20px rgba(0, 0, 0, 0.15);
+--shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.2);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Overusing Coral Red
+
+- Wrong: Large area backgrounds, all buttons use coral red
+- Correct: Sparingly applied, not exceeding 10% of page area
+- Reason: Coral red has high saturation, large areas appear oppressive and cheap
+
+#### Error 2: Using Cool Gray Tones
+
+- Wrong: #F5F5F5 (cool gray) as background
+- Correct: #F7F7F7 (warm gray)
+- Reason: Loses warmth, cannot convey "home" atmosphere
+
+#### Error 3: Border Radius Too Small
+
+- Wrong: 4px border-radius (appears harsh)
+- Correct: 8-12px border-radius
+- Reason: Loses approachability, doesn't align with open and inclusive brand tone
+
+#### Error 4: Animations Too Fast
+
+- Wrong: 100ms rapid transitions
+- Correct: 200ms calm transitions
+- Reason: Loses elegance, appears rushed
+
+#### Error 5: Insufficient Whitespace
+
+- Wrong: Dense layout, minimized spacing
+- Correct: Generous whitespace, let content breathe
+- Reason: Loses premium feel, appears cheap
+
+#### Error 6: Using Pure Black & White
+
+- Wrong: #000000 text, #FFFFFF background (overused)
+- Correct: #222222 dark gray, #F7F7F7 warm gray
+- Reason: Too harsh, lacks warmth
+
+### Negative Checklist
+
+- Don't use pure black (#000000), use dark gray (#222222)
+- Don't use cool gray tones (#F5F5F5), use warm gray (#F7F7F7)
+- Don't use small border-radius (4px), use medium-large (8-12px)
+- Don't use fast animations (< 150ms), use calm animations (200ms)
+- Don't over-decorate, let content speak
+- Don't use sharp edges, keep rounded and friendly
+- Don't use rotating spinners, use gentle pulse or skeleton screens
+
+---
+
+---
+
+## 8. Responsive Behavior
 
 ### Scenario 1: Travel & Accommodation
 
@@ -702,60 +681,23 @@ Animations are not for showing off, but for:
 
 ---
 
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Overusing Coral Red
-
-- Wrong: Large area backgrounds, all buttons use coral red
-- Correct: Sparingly applied, not exceeding 10% of page area
-- Reason: Coral red has high saturation, large areas appear oppressive and cheap
-
-#### Error 2: Using Cool Gray Tones
-
-- Wrong: #F5F5F5 (cool gray) as background
-- Correct: #F7F7F7 (warm gray)
-- Reason: Loses warmth, cannot convey "home" atmosphere
-
-#### Error 3: Border Radius Too Small
-
-- Wrong: 4px border-radius (appears harsh)
-- Correct: 8-12px border-radius
-- Reason: Loses approachability, doesn't align with open and inclusive brand tone
-
-#### Error 4: Animations Too Fast
-
-- Wrong: 100ms rapid transitions
-- Correct: 200ms calm transitions
-- Reason: Loses elegance, appears rushed
-
-#### Error 5: Insufficient Whitespace
-
-- Wrong: Dense layout, minimized spacing
-- Correct: Generous whitespace, let content breathe
-- Reason: Loses premium feel, appears cheap
-
-#### Error 6: Using Pure Black & White
-
-- Wrong: #000000 text, #FFFFFF background (overused)
-- Correct: #222222 dark gray, #F7F7F7 warm gray
-- Reason: Too harsh, lacks warmth
-
-### Negative Checklist
-
-- Don't use pure black (#000000), use dark gray (#222222)
-- Don't use cool gray tones (#F5F5F5), use warm gray (#F7F7F7)
-- Don't use small border-radius (4px), use medium-large (8-12px)
-- Don't use fast animations (< 150ms), use calm animations (200ms)
-- Don't over-decorate, let content speak
-- Don't use sharp edges, keep rounded and friendly
-- Don't use rotating spinners, use gentle pulse or skeleton screens
-
 ---
 
-## Best For
+## 9. Agent Prompt Guide
 
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Airbnb Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Warm, Human, Trust, Belonging, Inclusive
+
+### Best Fit
 - Travel/Accommodation platforms
 - Community/Sharing economy
 - Local services

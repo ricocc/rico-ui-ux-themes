@@ -1,10 +1,6 @@
-# Radio Static Style
+﻿# Design System Inspired by Radio Static Style
 
-Audio Culture, TV Static, Retro Media, Independent Spirit
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -44,13 +40,15 @@ Radio Static design philosophy creates a retro media style for community radio a
 
 ---
 
-## Overview
+---
 
 Radio Static style is designed for community radio, audio media, and music platforms. Black dominant, TV static effects, suitable for audio culture products that need to convey independence and authenticity.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -149,92 +147,45 @@ Radio Static style is designed for community radio, audio media, and music platf
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Retro, Textured, Not Overdone**
+```css
+--font-size-xs: 12px;
+--font-size-sm: 14px;
+--font-size-base: 16px;
+--font-size-md: 18px;
+--font-size-lg: 20px;
+--font-size-xl: 24px;
+--font-size-2xl: 32px;
+--font-size-3xl: 48px;
+```
 
-Audio media needs smooth playback experience, animations should have retro texture but not be excessive.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+--font-weight-black: 900;
+```
 
-- Focus: White border + glow
-- Hover: Slight background change (#1A1A1A) + text inversion
-- Click: Immediate response, slight scale (scale 0.98)
+### Font Family
 
-#### Transition Duration
-
-- Fast: 100ms (button hover)
-- Normal: 200ms (panel expand)
-- Slow: 300ms (page transition)
-
-**Why This Design?**
-- Fast response improves interaction experience
-- Maintains retro texture
-- Doesn't affect audio playback
-
-#### Signature Animations
-
-- TV static effect (page transitions)
-- Audio wave animation (playing)
-- Tape reel effect (fast-forward/rewind)
-
-### Feedback Mechanisms
-
-**Instant, Obvious, Textured**
-
-- Button click: Immediate background color change
-- Playback control: Immediate response
-- Operation success: White flash
-- Operation failure: Red flash
-- Loading state: Retro spinner or audio wave animation
+```css
+/* Retro media fonts */
+--font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+--font-family-display: 'Arial Black', 'Impact', sans-serif;
+--font-family-mono: 'Courier New', 'Fira Code', monospace;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**8px Grid System**
-
-- All spacing is multiples of 8
-- Ensures consistent visual rhythm
-- Suitable for audio media standards
-
-**Common Spacing:**
-
-- Small spacing: 8px, 16px (related elements)
-- Medium spacing: 24px, 32px (inside components)
-- Large spacing: 48px, 64px (between modules)
-
-### Black Dominant
-
-**Visual Impact First**
-
-Audio media needs strong visual impact:
-
-- Main background: Black (#000000)
-- Secondary background: Dark gray (#0A0A0A)
-- Text: White (#FFFFFF)
-- Maintain high contrast
-
-**Why This Design?**
-- Strong visual impact
-- Matches retro media aesthetics
-- Highlights audio content
-- Independent alternative feel
-
-### Content Max Width
-
-- Player area: Unlimited (full width)
-- Content area: 1200px
-- Sidebar: 320px
-- Mobile: 100% (full width)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Player
 
@@ -300,208 +251,7 @@ Audio media needs strong visual impact:
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: Community Radio
-
-**Core Applications:**
-
-- Black dominant design
-- TV static effects
-- Program schedule
-- Live player
-
-**Adjustments:**
-
-- Maintain black-white dominant
-- Reinforce program information
-- Optimize playback experience
-
-### Scenario 2: Music Podcast
-
-**Core Applications:**
-
-- Playlist
-- Episode titles and descriptions
-- Playback controls
-- Share functionality
-
-**Adjustments:**
-
-- Add album artwork
-- Reinforce playlist
-- Optimize mobile experience
-
-### Scenario 3: Audio Blog
-
-**Core Applications:**
-
-- Episode archive
-- Categories and tags
-- Search function
-- Subscribe function
-
-**Adjustments:**
-
-- Add text content
-- Optimize archive browsing
-- Reinforce subscribe function
-
-### Scenario 4: Music Sharing Platform
-
-**Core Applications:**
-
-- User uploads
-- Music playback
-- Comments and interaction
-- Social features
-
-**Adjustments:**
-
-- Add user elements
-- Reinforce social features
-- Optimize discovery mechanism
-
-### Scenario 5: Sound Art Project
-
-**Core Applications:**
-
-- Immersive experience
-- Sound visualization
-- Art display
-- Interactive design
-
-**Adjustments:**
-
-- Add experimental elements
-- Reinforce sound visualization
-- Optimize immersive experience
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Overusing Color
-
-- Wrong: Lots of colored elements
-- Correct: Maintain black-white dominant
-- Reason: Loses retro texture, loses independent spirit
-
-#### Error 2: Excessive Static Effects
-
-- Wrong: Static effects everywhere
-- Correct: Moderate use, serving design goals
-- Reason: Affects readability, appears flashy
-
-#### Error 3: Insufficient Contrast
-
-- Wrong: Too much gray text, low contrast
-- Correct: Maintain high contrast (white text)
-- Reason: Affects readability, loses visual impact
-
-#### Error 4: Animations Too Slow
-
-- Wrong: 500ms, 800ms slow transitions
-- Correct: 100-200ms fast response
-- Reason: Affects interaction experience
-
-#### Error 5: Border Radius Too Large
-
-- Wrong: 12px, 16px large radius
-- Correct: 0-4px small radius or square corners
-- Reason: Loses retro texture
-
-#### Error 6: Shadows Too Heavy
-
-- Wrong: Heavy shadows, multiple shadows
-- Correct: Subtle shadows or no shadows
-- Reason: Appears too modern, loses retro feel
-
-### Negative Checklist
-
-- Don't overuse color, maintain black-white dominant
-- Don't overuse static effects, use moderately
-- Don't reduce contrast, maintain high contrast
-- Don't use large radius (> 4px), use small radius (0-4px)
-- Don't use heavy shadows, use subtle shadows or no shadows
-- Don't use slow animations (> 300ms), use fast animations (100-200ms)
-- Don't ignore audio playback functionality, optimize playback experience
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 12px;
---font-size-sm: 14px;
---font-size-base: 16px;
---font-size-md: 18px;
---font-size-lg: 20px;
---font-size-xl: 24px;
---font-size-2xl: 32px;
---font-size-3xl: 48px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
---font-weight-black: 900;
-```
-
-### Font Family
-
-```css
-/* Retro media fonts */
---font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
---font-family-display: 'Arial Black', 'Impact', sans-serif;
---font-family-mono: 'Courier New', 'Fira Code', monospace;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 8px;
---space-2: 16px;
---space-3: 24px;
---space-4: 32px;
---space-5: 48px;
---space-6: 64px;
---space-8: 80px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-none: 0;
---radius-sm: 2px;
---radius-md: 4px;
---radius-lg: 8px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
---shadow-md: 0 4px 8px rgba(0, 0, 0, 0.6);
---shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.7);
---shadow-glow: 0 0 20px rgba(255, 255, 255, 0.3);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -701,20 +451,240 @@ Audio media needs strong visual impact:
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**8px Grid System**
+
+- All spacing is multiples of 8
+- Ensures consistent visual rhythm
+- Suitable for audio media standards
+
+**Common Spacing:**
+
+- Small spacing: 8px, 16px (related elements)
+- Medium spacing: 24px, 32px (inside components)
+- Large spacing: 48px, 64px (between modules)
+
+### Black Dominant
+
+**Visual Impact First**
+
+Audio media needs strong visual impact:
+
+- Main background: Black (#000000)
+- Secondary background: Dark gray (#0A0A0A)
+- Text: White (#FFFFFF)
+- Maintain high contrast
+
+**Why This Design?**
+- Strong visual impact
+- Matches retro media aesthetics
+- Highlights audio content
+- Independent alternative feel
+
+### Content Max Width
+
+- Player area: Unlimited (full width)
+- Content area: 1200px
+- Sidebar: 320px
+- Mobile: 100% (full width)
+
+---
+
+---
 
 ```css
---duration-fast: 100ms;
---duration-normal: 200ms;
---duration-slow: 300ms;
-
---ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+--space-1: 8px;
+--space-2: 16px;
+--space-3: 24px;
+--space-4: 32px;
+--space-5: 48px;
+--space-6: 64px;
+--space-8: 80px;
 ```
 
 ---
 
-## Best For
+---
 
+```css
+--radius-none: 0;
+--radius-sm: 2px;
+--radius-md: 4px;
+--radius-lg: 8px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+--shadow-md: 0 4px 8px rgba(0, 0, 0, 0.6);
+--shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.7);
+--shadow-glow: 0 0 20px rgba(255, 255, 255, 0.3);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Overusing Color
+
+- Wrong: Lots of colored elements
+- Correct: Maintain black-white dominant
+- Reason: Loses retro texture, loses independent spirit
+
+#### Error 2: Excessive Static Effects
+
+- Wrong: Static effects everywhere
+- Correct: Moderate use, serving design goals
+- Reason: Affects readability, appears flashy
+
+#### Error 3: Insufficient Contrast
+
+- Wrong: Too much gray text, low contrast
+- Correct: Maintain high contrast (white text)
+- Reason: Affects readability, loses visual impact
+
+#### Error 4: Animations Too Slow
+
+- Wrong: 500ms, 800ms slow transitions
+- Correct: 100-200ms fast response
+- Reason: Affects interaction experience
+
+#### Error 5: Border Radius Too Large
+
+- Wrong: 12px, 16px large radius
+- Correct: 0-4px small radius or square corners
+- Reason: Loses retro texture
+
+#### Error 6: Shadows Too Heavy
+
+- Wrong: Heavy shadows, multiple shadows
+- Correct: Subtle shadows or no shadows
+- Reason: Appears too modern, loses retro feel
+
+### Negative Checklist
+
+- Don't overuse color, maintain black-white dominant
+- Don't overuse static effects, use moderately
+- Don't reduce contrast, maintain high contrast
+- Don't use large radius (> 4px), use small radius (0-4px)
+- Don't use heavy shadows, use subtle shadows or no shadows
+- Don't use slow animations (> 300ms), use fast animations (100-200ms)
+- Don't ignore audio playback functionality, optimize playback experience
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Community Radio
+
+**Core Applications:**
+
+- Black dominant design
+- TV static effects
+- Program schedule
+- Live player
+
+**Adjustments:**
+
+- Maintain black-white dominant
+- Reinforce program information
+- Optimize playback experience
+
+### Scenario 2: Music Podcast
+
+**Core Applications:**
+
+- Playlist
+- Episode titles and descriptions
+- Playback controls
+- Share functionality
+
+**Adjustments:**
+
+- Add album artwork
+- Reinforce playlist
+- Optimize mobile experience
+
+### Scenario 3: Audio Blog
+
+**Core Applications:**
+
+- Episode archive
+- Categories and tags
+- Search function
+- Subscribe function
+
+**Adjustments:**
+
+- Add text content
+- Optimize archive browsing
+- Reinforce subscribe function
+
+### Scenario 4: Music Sharing Platform
+
+**Core Applications:**
+
+- User uploads
+- Music playback
+- Comments and interaction
+- Social features
+
+**Adjustments:**
+
+- Add user elements
+- Reinforce social features
+- Optimize discovery mechanism
+
+### Scenario 5: Sound Art Project
+
+**Core Applications:**
+
+- Immersive experience
+- Sound visualization
+- Art display
+- Interactive design
+
+**Adjustments:**
+
+- Add experimental elements
+- Reinforce sound visualization
+- Optimize immersive experience
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Radio Static Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Audio Culture, TV Static, Retro Media, Independent Spirit
+
+### Best Fit
 - Community radio
 - Music podcasts
 - Audio blogs

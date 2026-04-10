@@ -1,10 +1,6 @@
-# Trust Finance Style
+﻿# Design System Inspired by Trust Finance Style
 
-Secure, Trustworthy, Professional, Stable, Reliable
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -44,13 +40,15 @@ Trust Finance design philosophy conveys security and professionalism. In fintech
 
 ---
 
-## Overview
+---
 
 Trust Finance style is designed for fintech, banking, insurance, B2B, and other industries that need to build strong trust. Deep blue primary tone conveys security and reliability, gold accents convey success and wealth.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -170,93 +168,44 @@ Trust Finance style is designed for fintech, banking, insurance, B2B, and other 
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Restrained, Professional, Meaningful**
+```css
+--font-size-xs: 12px;
+--font-size-sm: 14px;
+--font-size-base: 16px;
+--font-size-md: 18px;
+--font-size-lg: 20px;
+--font-size-xl: 24px;
+--font-size-2xl: 32px;
+--font-size-3xl: 40px;
+--font-size-4xl: 48px;
+```
 
-Financial products need to convey stability, animations cannot be too flashy.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+```
 
-- Focus: Border highlight (deep blue) + glow (subtle)
-- Hover: Slight background change (#EBECF0)
-- Click: Slight scale (scale 0.98)
+### Font Family
 
-#### Transition Duration
-
-- Fast: 150ms (button hover)
-- Normal: 200ms (panel expand)
-- Slow: 300ms (page transition)
-
-**Why So Restrained?**
-- Conveys professional stability
-- Avoids distraction
-- Increases credibility
-
-#### Animations to Avoid
-
-- Rapid flashing (causes anxiety)
-- Bounce effects (unprofessional)
-- Complex 3D effects (excessive)
-- Long animations (> 400ms)
-- Colorful gradient animations (too flashy)
-
-### Feedback Mechanisms
-
-**Instant, Clear, Professional**
-
-- Button click: Immediate background change
-- Input focus: Immediate border highlight (deep blue)
-- Operation success: Green prompt (3s auto-dismiss)
-- Operation failure: Red prompt + error explanation
-- Loading state: Minimal spinner (deep blue)
+```css
+/* Professional modern font */
+--font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+--font-family-mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**8px Grid System**
-
-- All spacing is multiples of 8
-- Ensures consistent visual rhythm
-- Conveys professional sense of order
-
-**Common Spacing:**
-
-- Small spacing: 8px, 16px (related elements)
-- Medium spacing: 24px, 32px (inside components)
-- Large spacing: 48px, 64px (between modules)
-- Page edges: 64px (desktop)
-
-### Whitespace Principles
-
-**Generous Whitespace, Conveying Stability**
-
-- Page horizontal whitespace: 64px (desktop)
-- Content max width: 1200px
-- Module spacing: 48-64px
-- Inside cards: 24-32px
-
-**Why So Much Whitespace?**
-- Conveys stability, unhurriedness
-- Improves readability
-- Matches high-end financial positioning
-- Reduces visual pressure
-
-### Content Max Width
-
-- Dashboard: 1400px (data display)
-- Tables: Full width (data dense)
-- Articles: 800px (reading experience)
-- Forms: 600px (focused)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Buttons
 
@@ -325,83 +274,7 @@ Financial products need to convey stability, animations cannot be too flashy.
 
 ---
 
-## Typography Scale
-
-```css
---font-size-xs: 12px;
---font-size-sm: 14px;
---font-size-base: 16px;
---font-size-md: 18px;
---font-size-lg: 20px;
---font-size-xl: 24px;
---font-size-2xl: 32px;
---font-size-3xl: 40px;
---font-size-4xl: 48px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
-```
-
-### Font Family
-
-```css
-/* Professional modern font */
---font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
---font-family-mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
-```
-
 ---
-
-## Spacing System
-
-```css
---space-1: 4px;
---space-2: 8px;
---space-3: 16px;
---space-4: 24px;
---space-5: 32px;
---space-6: 48px;
---space-8: 64px;
---space-10: 80px;
---space-12: 96px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 4px;
---radius-md: 6px;
---radius-lg: 8px;
---radius-xl: 12px;
---radius-2xl: 16px;
---radius-full: 9999px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
---shadow-md: 0 4px 6px rgba(0, 0, 0, 0.08);
---shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.10);
---shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.12);
-
-/* Focus shadow */
---shadow-focus: 0 0 0 3px rgba(0, 82, 204, 0.2);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -586,28 +459,151 @@ Financial products need to convey stability, animations cannot be too flashy.
 
 ---
 
-## Animations
+---
 
-```css
---duration-fast: 0.15s;
---duration-normal: 0.2s;
---duration-slow: 0.3s;
+## 5. Layout Principles
 
---ease-out: cubic-bezier(0.25, 0.1, 0.25, 1);
---ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
-```
+### Spacing Strategy
 
-### Animation Characteristics
+**8px Grid System**
 
-- **Restrained Animations:** 150-200ms transitions
-- **Gentle Hover:** Background change, shadow enhancement
-- **Focus Feedback:** Blue glow (3px)
-- **Loading States:** Minimal spinner (deep blue)
-- **Fade Effects:** Page transitions 300ms
+- All spacing is multiples of 8
+- Ensures consistent visual rhythm
+- Conveys professional sense of order
+
+**Common Spacing:**
+
+- Small spacing: 8px, 16px (related elements)
+- Medium spacing: 24px, 32px (inside components)
+- Large spacing: 48px, 64px (between modules)
+- Page edges: 64px (desktop)
+
+### Whitespace Principles
+
+**Generous Whitespace, Conveying Stability**
+
+- Page horizontal whitespace: 64px (desktop)
+- Content max width: 1200px
+- Module spacing: 48-64px
+- Inside cards: 24-32px
+
+**Why So Much Whitespace?**
+- Conveys stability, unhurriedness
+- Improves readability
+- Matches high-end financial positioning
+- Reduces visual pressure
+
+### Content Max Width
+
+- Dashboard: 1400px (data display)
+- Tables: Full width (data dense)
+- Articles: 800px (reading experience)
+- Forms: 600px (focused)
 
 ---
 
-## Application Scenarios
+---
+
+```css
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 16px;
+--space-4: 24px;
+--space-5: 32px;
+--space-6: 48px;
+--space-8: 64px;
+--space-10: 80px;
+--space-12: 96px;
+```
+
+---
+
+---
+
+```css
+--radius-sm: 4px;
+--radius-md: 6px;
+--radius-lg: 8px;
+--radius-xl: 12px;
+--radius-2xl: 16px;
+--radius-full: 9999px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
+--shadow-md: 0 4px 6px rgba(0, 0, 0, 0.08);
+--shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.10);
+--shadow-xl: 0 20px 40px rgba(0, 0, 0, 0.12);
+
+/* Focus shadow */
+--shadow-focus: 0 0 0 3px rgba(0, 82, 204, 0.2);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Using Vivid Colors
+
+- Wrong: Vivid red, orange, yellow
+- Correct: Deep blue, gold and other restrained professional colors
+- Reason: Loses trust, appears unprofessional
+
+#### Error 2: Border Radius Too Large
+
+- Wrong: 12px, 16px large border-radius
+- Correct: 6-8px small border-radius
+- Reason: Loses professionalism, appears insufficiently stable
+
+#### Error 3: Too Many Animations
+
+- Wrong: Flashy animations, bounce, rotation
+- Correct: Restrained transitions (150-200ms)
+- Reason: Loses professionalism, distracts attention
+
+#### Error 4: Insufficient Whitespace
+
+- Wrong: Dense layout, information overload
+- Correct: Generous whitespace (48-64px spacing)
+- Reason: Loses stability, reduces credibility
+
+#### Error 5: Using Pure Black
+
+- Wrong: #000000 pure black text
+- Correct: #172B4D deep blue-black
+- Reason: Too harsh, doesn't fit blue tone system
+
+#### Error 6: Lacking Gold Accents
+
+- Wrong: All deep blue, no secondary color
+- Correct: Gold accents (wealth, VIP, success)
+- Reason: Loses layering, cannot convey wealth attribute
+
+### Negative Checklist
+
+- Don't use vivid colors, use deep blue and gold
+- Don't use large border-radius (> 8px), use small (6-8px)
+- Don't use flashy animations, use restrained transitions
+- Don't use dense layout, use generous whitespace
+- Don't use pure black (#000000), use deep blue-black (#172B4D)
+- Don't lack gold accents
+- Don't over-decorate, maintain professional simplicity
+
+---
+
+---
+
+## 8. Responsive Behavior
 
 ### Scenario 1: Fintech
 
@@ -686,60 +682,23 @@ Financial products need to convey stability, animations cannot be too flashy.
 
 ---
 
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Using Vivid Colors
-
-- Wrong: Vivid red, orange, yellow
-- Correct: Deep blue, gold and other restrained professional colors
-- Reason: Loses trust, appears unprofessional
-
-#### Error 2: Border Radius Too Large
-
-- Wrong: 12px, 16px large border-radius
-- Correct: 6-8px small border-radius
-- Reason: Loses professionalism, appears insufficiently stable
-
-#### Error 3: Too Many Animations
-
-- Wrong: Flashy animations, bounce, rotation
-- Correct: Restrained transitions (150-200ms)
-- Reason: Loses professionalism, distracts attention
-
-#### Error 4: Insufficient Whitespace
-
-- Wrong: Dense layout, information overload
-- Correct: Generous whitespace (48-64px spacing)
-- Reason: Loses stability, reduces credibility
-
-#### Error 5: Using Pure Black
-
-- Wrong: #000000 pure black text
-- Correct: #172B4D deep blue-black
-- Reason: Too harsh, doesn't fit blue tone system
-
-#### Error 6: Lacking Gold Accents
-
-- Wrong: All deep blue, no secondary color
-- Correct: Gold accents (wealth, VIP, success)
-- Reason: Loses layering, cannot convey wealth attribute
-
-### Negative Checklist
-
-- Don't use vivid colors, use deep blue and gold
-- Don't use large border-radius (> 8px), use small (6-8px)
-- Don't use flashy animations, use restrained transitions
-- Don't use dense layout, use generous whitespace
-- Don't use pure black (#000000), use deep blue-black (#172B4D)
-- Don't lack gold accents
-- Don't over-decorate, maintain professional simplicity
-
 ---
 
-## Best For
+## 9. Agent Prompt Guide
 
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Trust Finance Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Secure, Trustworthy, Professional, Stable, Reliable
+
+### Best Fit
 - Fintech
 - Banking/Payments
 - Insurance

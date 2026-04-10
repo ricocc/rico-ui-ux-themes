@@ -1,10 +1,6 @@
-# Professional Blue Style
+﻿# Design System Inspired by Professional Blue Style
 
-Professional Reliable, Enterprise-Grade, Clear Readable, Trustworthy
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -44,13 +40,15 @@ Professional Blue design philosophy creates a professional enterprise-grade styl
 
 ---
 
-## Overview
+---
 
 Professional Blue style is designed for SaaS, B2B products, and enterprise applications. Stable blue primary color, clear information architecture, suitable for products that need to convey professionalism and reliability.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -150,92 +148,44 @@ Professional Blue style is designed for SaaS, B2B products, and enterprise appli
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Fluid, Professional, Meaningful**
+```css
+--font-size-xs: 12px;
+--font-size-sm: 14px;
+--font-size-base: 16px;
+--font-size-md: 18px;
+--font-size-lg: 20px;
+--font-size-xl: 24px;
+--font-size-2xl: 30px;
+--font-size-3xl: 36px;
+--font-size-4xl: 48px;
+```
 
-Enterprise products need fluid but not flashy animations, enhancing professional feel.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+```
 
-- Focus: Border highlight (blue) + glow
-- Hover: Slight background change (#F0F2F5)
-- Click: Slight scale (scale 0.98)
+### Font Family
 
-#### Transition Duration
-
-- Fast: 150ms (button hover)
-- Normal: 200ms (panel expand)
-- Slow: 300ms (page transition)
-
-**Why This Design?**
-- Enterprise products need fluidity
-- Not too fast (appears unstable)
-- Not too slow (affects efficiency)
-
-#### Animations to Avoid
-
-- Rotating spinners (use linear progress bar)
-- Bounce effects (unprofessional)
-- Complex 3D effects (too flashy)
-- Long animations (> 300ms)
-
-### Feedback Mechanisms
-
-**Instant, Clear, Professional**
-
-- Button click: Immediate background change
-- Input focus: Immediate border highlight
-- Operation success: Green prompt (2s auto-dismiss)
-- Operation failure: Red prompt + error explanation
-- Loading state: Linear progress bar or skeleton screen
+```css
+/* Modern business font */
+--font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+--font-family-mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**8px Grid System**
-
-- All spacing is multiples of 8
-- Ensures consistent visual rhythm
-- Suitable for enterprise product standards
-
-**Common Spacing:**
-
-- Small spacing: 8px, 16px (related elements)
-- Medium spacing: 24px, 32px (inside components)
-- Large spacing: 48px, 64px (between modules)
-
-### Whitespace Principles
-
-**Moderate Whitespace, Professional Clean**
-
-Enterprise products need moderate whitespace to maintain professional feel:
-
-- Page horizontal padding: 48px (desktop)
-- Content max width: 1200px
-- Module spacing: 48px
-- Keep clean and not crowded
-
-**Why This Design?**
-- Professional feel needs moderate whitespace
-- Avoid being too dense (like consumer products)
-- Maintain clear information hierarchy
-
-### Content Max Width
-
-- Dashboard: Unlimited (full width)
-- Content area: 1200px
-- Sidebar: 280px
-- Mobile: 100% (full width)
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Buttons
 
@@ -300,208 +250,7 @@ Enterprise products need moderate whitespace to maintain professional feel:
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: SaaS Dashboard
-
-**Core Applications:**
-
-- Blue primary button ("Get Started", "Upgrade")
-- White background + light gray cards
-- Clear data visualization
-- Fixed top navigation
-
-**Adjustments:**
-
-- Keep information density moderate
-- Reinforce data display
-- Optimize filtering and search
-
-### Scenario 2: B2B Marketing Pages
-
-**Core Applications:**
-
-- Blue CTA buttons
-- Clear value proposition display
-- Customer cases and testimonials
-- Professional product screenshots
-
-**Adjustments:**
-
-- Increase whitespace
-- Reinforce visual impact
-- Optimize mobile experience
-
-### Scenario 3: Enterprise Admin Panel
-
-**Core Applications:**
-
-- Sidebar navigation (280px)
-- Table data display
-- Filtering and sorting functions
-- Batch operation toolbar
-
-**Adjustments:**
-
-- Reinforce table readability
-- Optimize operation flow
-- Add dark mode
-
-### Scenario 4: Data Analytics and Reports
-
-**Core Applications:**
-
-- Clear data cards
-- Charts and visualization
-- Export and share functions
-- Time range selection
-
-**Adjustments:**
-
-- Highlight key metrics
-- Optimize chart colors
-- Reinforce interaction features
-
-### Scenario 5: Enterprise Documentation and Help Center
-
-**Core Applications:**
-
-- Clear hierarchy structure
-- Blue links
-- Side navigation
-- Search function
-
-**Adjustments:**
-
-- Increase line height (1.6-1.8)
-- Increase content max width (75ch)
-- Optimize reading experience
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Overusing Blue
-
-- Wrong: All buttons, all icons use blue
-- Correct: Restrained accents, not exceeding 10% of page area
-- Reason: Loses professional feel, appears cluttered
-
-#### Error 2: Information Density Too High
-
-- Wrong: Overly compact layout
-- Correct: Moderate whitespace, keep clean
-- Reason: Loses professional feel, appears unreliable
-
-#### Error 3: Border Radius Too Small
-
-- Wrong: 2px, 4px radius
-- Correct: 6-8px radius
-- Reason: Appears too harsh, not friendly
-
-#### Error 4: Animations Too Fast
-
-- Wrong: 100ms fast transitions
-- Correct: 150-300ms fluid transitions
-- Reason: Appears unstable
-
-#### Error 5: Shadows Too Heavy
-
-- Wrong: Large shadows, multiple shadows
-- Correct: Subtle shadows (0 2px 8px)
-- Reason: Loses professional feel, appears flashy
-
-#### Error 6: Font Size Too Small
-
-- Wrong: 12px, 13px body text
-- Correct: 14-16px body text
-- Reason: Affects readability
-
-### Negative Checklist
-
-- Don't use small radius (< 6px), use medium radius (6-8px)
-- Don't use heavy shadows, use subtle shadows (0 2px 8px)
-- Don't use fast animations (< 150ms), use fluid animations (150-300ms)
-- Don't overuse blue, restrained accents (≤ 10%)
-- Don't have high information density, maintain moderate whitespace
-- Don't use flashy decorations, maintain clean professional
-- Don't ignore accessibility, meet WCAG 2.1 AA
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 12px;
---font-size-sm: 14px;
---font-size-base: 16px;
---font-size-md: 18px;
---font-size-lg: 20px;
---font-size-xl: 24px;
---font-size-2xl: 30px;
---font-size-3xl: 36px;
---font-size-4xl: 48px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
-```
-
-### Font Family
-
-```css
-/* Modern business font */
---font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
---font-family-mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 8px;
---space-2: 16px;
---space-3: 24px;
---space-4: 32px;
---space-5: 48px;
---space-6: 64px;
---space-8: 80px;
---space-10: 96px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 4px;
---radius-md: 6px;
---radius-lg: 8px;
---radius-xl: 12px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
---shadow-md: 0 2px 8px rgba(0, 0, 0, 0.08);
---shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
---shadow-xl: 0 8px 24px rgba(0, 0, 0, 0.15);
-```
-
----
-
-## Component Specifications
 
 ### Buttons
 
@@ -679,20 +428,222 @@ Enterprise products need moderate whitespace to maintain professional feel:
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**8px Grid System**
+
+- All spacing is multiples of 8
+- Ensures consistent visual rhythm
+- Suitable for enterprise product standards
+
+**Common Spacing:**
+
+- Small spacing: 8px, 16px (related elements)
+- Medium spacing: 24px, 32px (inside components)
+- Large spacing: 48px, 64px (between modules)
+
+### Whitespace Principles
+
+**Moderate Whitespace, Professional Clean**
+
+Enterprise products need moderate whitespace to maintain professional feel:
+
+- Page horizontal padding: 48px (desktop)
+- Content max width: 1200px
+- Module spacing: 48px
+- Keep clean and not crowded
+
+**Why This Design?**
+- Professional feel needs moderate whitespace
+- Avoid being too dense (like consumer products)
+- Maintain clear information hierarchy
+
+### Content Max Width
+
+- Dashboard: Unlimited (full width)
+- Content area: 1200px
+- Sidebar: 280px
+- Mobile: 100% (full width)
+
+---
+
+---
 
 ```css
---duration-fast: 150ms;
---duration-normal: 200ms;
---duration-slow: 300ms;
-
---ease-out: cubic-bezier(0.16, 1, 0.3, 1);
---ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+--space-1: 8px;
+--space-2: 16px;
+--space-3: 24px;
+--space-4: 32px;
+--space-5: 48px;
+--space-6: 64px;
+--space-8: 80px;
+--space-10: 96px;
 ```
 
 ---
 
-## Data Visualization
+---
+
+```css
+--radius-sm: 4px;
+--radius-md: 6px;
+--radius-lg: 8px;
+--radius-xl: 12px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+--shadow-md: 0 2px 8px rgba(0, 0, 0, 0.08);
+--shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.12);
+--shadow-xl: 0 8px 24px rgba(0, 0, 0, 0.15);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Overusing Blue
+
+- Wrong: All buttons, all icons use blue
+- Correct: Restrained accents, not exceeding 10% of page area
+- Reason: Loses professional feel, appears cluttered
+
+#### Error 2: Information Density Too High
+
+- Wrong: Overly compact layout
+- Correct: Moderate whitespace, keep clean
+- Reason: Loses professional feel, appears unreliable
+
+#### Error 3: Border Radius Too Small
+
+- Wrong: 2px, 4px radius
+- Correct: 6-8px radius
+- Reason: Appears too harsh, not friendly
+
+#### Error 4: Animations Too Fast
+
+- Wrong: 100ms fast transitions
+- Correct: 150-300ms fluid transitions
+- Reason: Appears unstable
+
+#### Error 5: Shadows Too Heavy
+
+- Wrong: Large shadows, multiple shadows
+- Correct: Subtle shadows (0 2px 8px)
+- Reason: Loses professional feel, appears flashy
+
+#### Error 6: Font Size Too Small
+
+- Wrong: 12px, 13px body text
+- Correct: 14-16px body text
+- Reason: Affects readability
+
+### Negative Checklist
+
+- Don't use small radius (< 6px), use medium radius (6-8px)
+- Don't use heavy shadows, use subtle shadows (0 2px 8px)
+- Don't use fast animations (< 150ms), use fluid animations (150-300ms)
+- Don't overuse blue, restrained accents (≤ 10%)
+- Don't have high information density, maintain moderate whitespace
+- Don't use flashy decorations, maintain clean professional
+- Don't ignore accessibility, meet WCAG 2.1 AA
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: SaaS Dashboard
+
+**Core Applications:**
+
+- Blue primary button ("Get Started", "Upgrade")
+- White background + light gray cards
+- Clear data visualization
+- Fixed top navigation
+
+**Adjustments:**
+
+- Keep information density moderate
+- Reinforce data display
+- Optimize filtering and search
+
+### Scenario 2: B2B Marketing Pages
+
+**Core Applications:**
+
+- Blue CTA buttons
+- Clear value proposition display
+- Customer cases and testimonials
+- Professional product screenshots
+
+**Adjustments:**
+
+- Increase whitespace
+- Reinforce visual impact
+- Optimize mobile experience
+
+### Scenario 3: Enterprise Admin Panel
+
+**Core Applications:**
+
+- Sidebar navigation (280px)
+- Table data display
+- Filtering and sorting functions
+- Batch operation toolbar
+
+**Adjustments:**
+
+- Reinforce table readability
+- Optimize operation flow
+- Add dark mode
+
+### Scenario 4: Data Analytics and Reports
+
+**Core Applications:**
+
+- Clear data cards
+- Charts and visualization
+- Export and share functions
+- Time range selection
+
+**Adjustments:**
+
+- Highlight key metrics
+- Optimize chart colors
+- Reinforce interaction features
+
+### Scenario 5: Enterprise Documentation and Help Center
+
+**Core Applications:**
+
+- Clear hierarchy structure
+- Blue links
+- Side navigation
+- Search function
+
+**Adjustments:**
+
+- Increase line height (1.6-1.8)
+- Increase content max width (75ch)
+- Optimize reading experience
+
+---
 
 ### Chart Colors
 
@@ -725,8 +676,23 @@ Enterprise products need moderate whitespace to maintain professional feel:
 
 ---
 
-## Best For
+---
 
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **Professional Blue Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Professional Reliable, Enterprise-Grade, Clear Readable, Trustworthy
+
+### Best Fit
 - SaaS dashboards
 - B2B marketing pages
 - Enterprise admin panels

@@ -1,332 +1,336 @@
-# Rico UI/UX Themes - Website Design Optimization Skill
+# Rico UI/UX Themes - 网站设计优化技能
 
-English | [中文](README-zh.md)
+中文 | [English](README-en.md)
 
-One-click visual and interaction design optimization for websites. Supports 20 built-in themes, custom theme generation, and design reverse engineering from any website.
 
----
-
-## What Can This Skill Do?
-
-### Core Features
-
-1. **Smart Design Optimization** - Analyze existing code, automatically optimize color, typography, spacing, border-radius, shadows, and interactions
-2. **Apply Design Systems** - Apply mature design systems to your projects for visual consistency
-3. **Generate Themes from Websites** - Input any website URL to extract design patterns and create reusable theme documents
-4. **Natural Language Adjustments** - Describe changes in plain language: "make colors lighter", "increase border-radius"
-
-### Use Cases
-
-- Website visual design needs professional polish
-- Want to reference design styles from established products
-- Need consistent design systems across different projects
-- Starting from scratch and need design guidance
+一键优化网站的视觉设计与交互体验。支持 20 种内置主题、自定义主题生成、从任意网站逆向工程设计系统。
 
 ---
 
-## Installation
+## 这个技能能做什么？
 
-### Method 1: One-click Install via npx (Recommended)
+### 核心功能
+
+1. **智能优化网页设计** - 分析现有代码，自动优化颜色、排版、间距、圆角、阴影、交互
+2. **应用设计系统** - 将成熟的设计系统应用到你的项目中，保持视觉一致性
+3. **从网站生成主题** - 输入任意网站 URL，自动提取其设计特征并生成可复用的主题文档
+4. **自然语言调整** - 用中文描述需求，如"颜色太深了"、"圆角大一点"
+
+### 适用场景
+
+- 网站视觉设计不够专业，需要快速提升
+- 想要借鉴成熟产品的设计风格
+- 需要为不同项目应用统一的设计系统
+- 从零开始设计，需要设计参考
+
+---
+
+## 安装方法
+
+### 方法一：通过 npx 一键安装（推荐）
 
 ```bash
 npx skills add https://github.com/ricocc/rico-ui-ux-themes.git
 ```
 
-This is the simplest way - it automatically installs the skill to the correct directory.
+这是最简单的安装方式，会自动将技能安装到正确的目录。
 
-### Method 2: Clone via Git
+### 方法二：通过 Git 克隆
 
 ```bash
 git clone https://github.com/ricocc/rico-ui-ux-themes.git ~/.claude/skills/rico-ui-ux-themes
 ```
 
-### Method 3: Manual Install
+### 方法三：手动安装
 
-1. Download the ZIP file or clone locally
-2. Copy the `rico-ui-ux-themes` folder to Claude Code's skills directory:
+1. 下载本项目的 ZIP 文件或克隆到本地
+2. 将 `rico-ui-ux-themes` 文件夹复制到 Claude Code 的 skills 目录：
    - **macOS/Linux**: `~/.claude/skills/`
    - **Windows**: `%USERPROFILE%\.claude\skills\`
-3. Ensure folder structure:
+3. 确保文件夹结构如下：
    ```
    ~/.claude/skills/rico-ui-ux-themes/
-   ├── SKILL.md       # Skill definition file
-   └── README.md      # Documentation
+   ├── SKILL.md       # 技能定义文件
+   └── README.md      # 说明文档
    ```
 
-### Verify Installation
+### 验证安装
+
+重启 Claude Code 或重新加载 skills 后，输入：
 
 ```
-rico list themes
+rico 有哪些主题
 ```
 
-If you see a list of 20 themes, installation is successful.
+如果看到 20 个主题列表，说明安装成功。
 
 ---
 
-## Trigger Methods
+## 触发方式
 
-This skill supports two trigger modes:
+本技能支持两种触发模式：
 
-**Mode 1: Explicit Command (rico prefix)**
+**模式 1：显式命令（rico 前缀）**
 ```
-rico optimize design
-rico use Claude style
-rico create theme: stripe.com
-rico list themes
-```
-
-**Mode 2: Natural Language**
-```
-Optimize this website's visual design
-Apply Airbnb style to this page
-Generate a theme from apple.com
+rico 优化设计
+rico 用 Claude 风格
+rico 制作主题：stripe.com
+rico 有哪些主题
 ```
 
----
-
-## Optimization Workflows
-
-### Workflow 1: One-Click Optimization
-
+**模式 2：自然语言**
 ```
-User: rico optimize this website
-    ↓
-AI reads code
-    ↓
-6-Dimension Analysis:
-  • Color (contrast, saturation, brand usage)
-  • Typography (font size, line-height, weight, family)
-  • Spacing (grid system, whitespace, compactness)
-  • Border Radius (consistency, style unity)
-  • Shadow (weight, consistency, meaning)
-  • Interaction (button/link states, animations, feedback)
-    ↓
-Output optimized code + design decisions explained
-```
-
-### Workflow 2: Apply Specific Style
-
-```
-User: rico use Claude style for this page
-    ↓
-Load theme file (claude.md)
-    ↓
-Analyze differences between current code and theme
-    ↓
-Output optimized code matching the theme
-```
-
-### Workflow 3: Generate Theme from Website
-
-```
-User: rico create theme: duolingo.com
-    ↓
-Fetch target page content
-    ↓
-Visual Reverse Engineering:
-  • Extract color system
-  • Analyze typography standards
-  • Identify spacing patterns
-  • Parse component design
-    ↓
-Generate 14-chapter theme document
-    ↓
-Save to references/styles/duolingo.md
-    ↓
-Show preview, await confirmation
-    ↓
-Ask if user wants to apply to project
+优化这个网站的视觉设计
+给这个页面应用 Airbnb 风格
+从 apple.com 生成一个主题
 ```
 
 ---
 
-## Supported Tech Stacks
+## 优化流程
 
-Auto-detects and adapts to:
-
-| Tech Stack | Support | Special Handling |
-|------------|---------|------------------|
-| React | ✅ Full | JSX, styled-components, CSS Modules |
-| Vue | ✅ Full | Vue SFC, scoped styles |
-| Angular | ✅ Full | Component styles, global styles |
-| Mini Programs | ✅ Full | rpx, custom components |
-| HTML/CSS | ✅ Full | Native CSS, CSS variables |
-| Sass/SCSS | ✅ Full | Variables, mixins, nesting |
-| Tailwind | ✅ Full | Theme config, custom classes |
-| Next.js | ✅ Full | CSS Modules, Tailwind |
-
----
-
-## Built-in Themes (20 Themes)
-
-### By Use Case
-
-**Developer Tools** - Claude, Minimal Blue, Marketplace Dark, SaaS Dark, Agent Dark
-
-**Business & Enterprise** - Professional Blue, Trust Finance, Dashboard Clean
-
-**Creative Design** - Retro Vibrant, Creative Gallery, Neo-Brutalist, Creative Vitality
-
-**Audio & Music** - Radio Static, Record Club, Spotify
-
-**E-commerce** - Vibrant Commerce
-
-**Brand Styles** - Airbnb, Linear, Notion, Duolingo
-
-### View Theme Details
+### 流程一：一键优化
 
 ```
-rico list themes              # List all themes
-rico show Claude theme        # View detailed info about a theme
+用户：rico 帮我优化这个网站
+    ↓
+AI 读取代码
+    ↓
+8 维度分析：
+  • 颜色（对比度、饱和度、品牌色使用）
+  • 排版（字号、行高、字重、字体）
+  • 间距（栅格系统、留白、紧凑度）
+  • 圆角（大小一致性、风格统一）
+  • 阴影（权重、一致性、意义）
+  • 交互（按钮/链接状态、动效、反馈）
+  • 图标（一致性、语义用途、可访问性）
+  • 渐变（品牌契合度、可读性、层级影响）
+    ↓
+输出优化后的代码 + 设计决策说明
 ```
 
----
-
-## Usage Examples
-
-### Example 1: Quick Optimization
+### 流程二：应用特定风格
 
 ```
-User: rico optimize this login page
-
-AI: I analyzed your code and found these issues:
-    1. Primary button contrast ratio insufficient (2.1:1, recommended 4.5:1)
-    2. Input border-radius inconsistent (4px vs 8px)
-    3. Form spacing too tight, looks crowded
-    4. Missing hover/focus state feedback
-
-    Optimization plan:
-    [Output optimized code]
+用户：rico 用 Claude 风格优化这个页面
+    ↓
+加载主题文件（references/design-md/claude/DESIGN.md）
+    ↓
+分析当前代码与主题的差异
+    ↓
+输出符合主题风格的优化代码
 ```
 
-### Example 2: Apply Style
+### 流程三：从网站生成主题
 
 ```
-User: rico use Linear style for this dashboard
-
-AI: Linear style characteristics:
-    • Dark background + subtle gradients
-    • Small border-radius (4-6px) for professional feel
-    • Compact layout, high information density
-    • Fast animations (100-150ms)
-
-    Applying these features to your dashboard:
-    [Output optimized code]
-```
-
-### Example 3: Generate Theme
-
-```
-User: rico create theme: stripe.com
-
-AI: Analyzing Stripe's design patterns...
-
-    Extracted design system:
-    • Primary: #0052CC (trust blue)
-    • Border-radius: 8px (professional yet friendly)
-    • Spacing: 8px grid system
-    • Animations: 150-200ms ease-out
-
-    Generated theme file: references/styles/trust-finance.md
-
-    Confirm this theme? Can apply to your project after confirmation.
-```
-
-### Example 4: Natural Language Adjustments
-
-```
-User: rico optimize this page
-AI: [Output optimized code]
-
-User: Colors too dark
-AI: Adjusting background from #0D1117 to #161B22 for better readability
-    [Output adjusted code]
-
-User: Make border-radius larger
-AI: Increasing button radius from 6px to 10px, card radius from 8px to 12px
-    [Output adjusted code]
+用户：rico 制作主题：duolingo.com
+    ↓
+获取目标页面内容
+    ↓
+视觉逆向工程：
+  • 提取颜色系统
+  • 分析排版规范
+  • 识别间距规律
+  • 解析组件设计
+    ↓
+    生成标准化 DESIGN.md（9 个固定章节）
+    ↓
+保存到 references/design-md/duolingo/DESIGN.md
+    ↓
+展示预览，等待确认
+    ↓
+用户确认后询问是否应用到项目
 ```
 
 ---
 
-## Theme File Structure
+## 支持的技术栈
 
-Each theme document contains 14 chapters:
+自动识别并适配：
 
-1. **Design Philosophy** - Brand philosophy, core keywords
-2. **Color System** - Primary, background, text, accent colors with usage guidelines
-3. **Interaction Philosophy** - Animation principles, feedback mechanisms
-4. **Layout Principles** - Spacing strategy, grid system
-5. **Component Decisions** - Why buttons/inputs/cards are designed this way
-6. **Application Scenarios** - Suitable projects, how to adapt
-7. **Common Mistakes** - What to avoid when using this theme
-8. **Typography Scale** - Precise font size specifications
-9. **Spacing System** - Precise spacing specifications
-10. **Border Radius System** - Precise radius specifications
-11. **Shadow Specifications** - Shadow weights and use cases
-12. **Component Specifications** - Exact styles for buttons, inputs, cards
-13. **Animation Specifications** - Duration, easing functions
-14. **Suitable Scenarios** - Industry, product types
+| 技术栈 | 支持程度 | 特殊处理 |
+|--------|----------|----------|
+| React | ✅ 完整 | JSX、styled-components、CSS Modules |
+| Vue | ✅ 完整 | Vue SFC、scoped styles |
+| Angular | ✅ 完整 | 组件样式、全局样式 |
+| 小程序 | ✅ 完整 | rpx、自定义组件 |
+| HTML/CSS | ✅ 完整 | 原生 CSS、CSS 变量 |
+| Sass/SCSS | ✅ 完整 | 变量、mixins、嵌套 |
+| Tailwind | ✅ 完整 | 主题配置、自定义类 |
+| Next.js | ✅ 完整 | CSS Modules、Tailwind |
 
 ---
 
-## File Structure
+## 内置主题（20 种）
+
+### 按场景分类
+
+**开发者工具** - Claude、Minimal Blue、Marketplace Dark、SaaS Dark、Agent Dark
+
+**企业商务** - Professional Blue、Trust Finance、Dashboard Clean
+
+**创意设计** - Retro Vibrant、Creative Gallery、Neo-Brutalist、Creative Vitality
+
+**音频音乐** - Radio Static、Record Club、Spotify
+
+**电商零售** - Vibrant Commerce
+
+**知名品牌** - Airbnb、Linear、Notion、Duolingo
+
+### 查看主题详情
 
 ```
+rico 有哪些主题          # 列出所有主题
+rico 看看 Claude 主题    # 查看某个主题的详细信息
+```
+
+---
+
+## 使用示例
+
+### 示例 1：快速优化
+
+```
+用户：rico 帮我优化这个登录页
+
+AI：我分析了你的代码，发现以下问题：
+    1. 主按钮颜色对比度不足（2.1:1，建议 4.5:1）
+    2. 输入框圆角不一致（4px vs 8px）
+    3. 表单间距过小，视觉拥挤
+    4. 缺少 hover/focus 状态反馈
+
+    优化方案：
+    [输出优化后的代码]
+```
+
+### 示例 2：应用风格
+
+```
+用户：rico 用 Linear 风格设计这个仪表盘
+
+AI：Linear 风格特点：
+    • 深色背景 + 精致的微妙渐变
+    • 小圆角（4-6px）专业感
+    • 紧凑布局，信息密度高
+    • 快速动效（100-150ms）
+
+    应用这些特征到你的仪表盘：
+    [输出优化后的代码]
+```
+
+### 示例 3：生成主题
+
+```
+用户：rico 制作主题：stripe.com
+
+AI：正在分析 Stripe 的设计特征...
+
+    提取到的设计系统：
+    • 主色：#0052CC（信任蓝）
+    • 圆角：8px（专业但友好）
+    • 间距：8px 栅格系统
+    • 动效：150-200ms ease-out
+
+    生成主题文件：references/design-md/trust-finance/DESIGN.md
+
+    确认这个主题吗？确认后可以应用到你的项目。
+```
+
+### 示例 4：自然语言调整
+
+```
+用户：rico 优化这个页面
+AI：[输出优化代码]
+
+用户：颜色太深了
+AI：好的，我将背景色从 #0D1117 调整为 #161B22，提高可读性
+    [输出调整后的代码]
+
+用户：圆角再大一点
+AI：将按钮圆角从 6px 增加到 10px，卡片圆角从 8px 增加到 12px
+    [输出调整后的代码]
+```
+
+---
+
+## 主题文件结构
+
+内置主题以 DESIGN.md 作为唯一主题源：
+
+- `references/design-md/<theme-name>/DESIGN.md`
+
+每个文件固定为 9 个章节：
+
+1. Visual Theme & Atmosphere
+2. Color Palette & Roles
+3. Typography Rules
+4. Component Stylings
+5. Layout Principles
+6. Depth & Elevation
+7. Do's and Don'ts
+8. Responsive Behavior
+9. Agent Prompt Guide
+
+## 参考与致谢
+
+本项目在整理 DESIGN.md 方法时，参考并借鉴了 `awesome-design-md` 的部分公开设计文档结构与表达方式（用于学习与二次整理）。
+
+- 仓库地址：`https://github.com/VoltAgent/awesome-design-md`
+
+---
+
+## 文件目录
+
+``` 
 rico-ui-ux-themes/
-├── SKILL.md              # Core skill definition
-├── README.md             # This document
-├── README-zh.md          # Chinese documentation
+├── SKILL.md              # 技能核心定义
+├── README.md             # 本文档
+├── README-en.md          # 英文文档
 └── references/
-    ├── docs/             # Design reference docs
-    │   ├── color.md      # Color design guide
-    │   ├── typography.md # Typography design guide
+    ├── design-md/        # 主题唯一来源（DESIGN.md）
+    │   ├── claude/DESIGN.md
     │   └── ...
-    └── styles/           # Theme files (20 built-in + user-generated)
-        ├── claude.md
-        ├── minimal-blue.md
-        └── ...
+    ├── docs/             # 设计参考文档
+    │   ├── color.md      # 颜色设计指南
+    │   ├── typography.md # 排版设计指南
+    │   └── ...
+
 ```
 
 ---
 
-## FAQ
+## 常见问题
 
-### Can I use the optimized code directly?
+### 优化后代码可以直接使用吗？
 
-Yes, the output includes complete CSS variables, component styles, responsive design, and accessibility support (WCAG 2.1 AA). Ready to use in your project.
+是的，输出的代码包含完整的 CSS 变量、组件样式、响应式设计和无障碍支持（WCAG 2.1 AA），可以直接应用到项目中。
 
-### Can generated themes be shared?
+### 生成的主题可以分享吗？
 
-Yes, themes are saved as standard Markdown files in `references/styles/`. Share with team members or reuse across projects.
+可以，主题文件保存在 `references/design-md/<theme>/DESIGN.md`，是标准 Markdown 文档，可以分享给团队成员或在项目中复用。
 
-### Can I modify existing themes?
+### 支持修改已有的主题吗？
 
-Yes, after generating a theme, use natural language to adjust: "make colors lighter", "change border-radius to 12px".
+支持，生成主题后可以用自然语言调整，如"颜色太深了调浅一点"、"圆角改成 12px"。
 
-### How to choose the right theme?
+### 如何选择合适的主题？
 
-Based on your product type:
-- Developer Tools → Claude, Minimal Blue, Marketplace Dark
-- Enterprise SaaS → Professional Blue, Trust Finance
-- Creative Brands → Retro Vibrant, Neo-Brutalist
-- Audio Products → Radio Static, Spotify
-
----
-
-## Version History
-
-- **v1.0** - Initial release
+根据你的产品类型：
+- 开发者工具 → Claude、Minimal Blue、Marketplace Dark
+- 企业 SaaS → Professional Blue、Trust Finance
+- 创意品牌 → Retro Vibrant、Neo-Brutalist
+- 音频产品 → Radio Static、Spotify
 
 ---
 
-**Last Updated**: 2026-03-11
 
-- **Maintainer**:  [X @ricouii](https://x.com/ricouii)
 
-- **Blog**: [ricoui.com](https://ricoui.com)
+- **维护者**：[推特@ricouii](https://x.com/ricouii)
 
-- **WeChat**: Rico的设计漫想
+- **博客**：[ricoui.com](https://ricoui.com)
+
+- **微信公众号**: Rico的设计漫想
 
 <p align="left">
   <img src="https://ricoui.com/assets/about/wx.png" alt="WeChat QR" width="600">

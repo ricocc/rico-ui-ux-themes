@@ -1,10 +1,6 @@
-# SaaS Dark Style
+﻿# Design System Inspired by SaaS Dark Style
 
-Monitoring, Developer, Reliable, Real-time, Professional
-
----
-
-## Design Philosophy
+## 1. Visual Theme & Atmosphere
 
 ### Brand Philosophy
 
@@ -48,13 +44,15 @@ BetterStack Dark design philosophy creates a professional monitoring style for d
 
 ---
 
-## Overview
+---
 
 BetterStack Dark style is designed for monitoring dashboards, DevOps tools, observability platforms, and developer infrastructure. Dark theme with clear status indicators, suitable for scenarios requiring real-time data visibility and operational awareness.
 
 ---
 
-## Color System
+---
+
+## 2. Color Palette & Roles
 
 ### Brand Color
 
@@ -157,93 +155,43 @@ BetterStack Dark style is designed for monitoring dashboards, DevOps tools, obse
 
 ---
 
-## Interaction Philosophy
+---
 
-### Animation Principles
+## 3. Typography Rules
 
-**Fast, Precise, Informative**
+```css
+--font-size-xs: 11px;
+--font-size-sm: 12px;
+--font-size-base: 14px;
+--font-size-md: 16px;
+--font-size-lg: 18px;
+--font-size-xl: 20px;
+--font-size-2xl: 24px;
+--font-size-3xl: 32px;
+```
 
-Monitoring dashboards need fast, precise feedback. Animations should inform, not distract.
+### Font Weights
 
-#### State Feedback
+```css
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--font-weight-bold: 700;
+```
 
-- Focus: Blue border highlight
-- Hover: Background change (#1A1F2C)
-- Click: Immediate response
+### Font Family
 
-#### Transition Duration
-
-- Fast: 100ms (status changes)
-- Normal: 150ms (panel transitions)
-- Slow: 200ms (page transitions)
-
-**Why So Fast?**
-- Real-time data needs quick response
-- Developers expect efficiency
-- Reduces perceived latency
-
-#### Signature Animations
-
-- Pulse animation (live status indicators)
-- Number count animations (metric changes)
-- Progress bar animations
-- Status transition effects
-
-### Feedback Mechanisms
-
-**Instant, Clear, Actionable**
-
-- Status change: Immediate color transition
-- Metric update: Smooth number animation
-- Alert trigger: Visual + audio (optional)
-- Action success: Brief green flash
-- Action failure: Red highlight
+```css
+/* Developer-friendly fonts */
+--font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+--font-family-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace;
+```
 
 ---
 
-## Layout Principles
-
-### Spacing Strategy
-
-**8px Grid System - Information Dense**
-
-- All spacing is multiples of 8
-- Compact but readable
-- Optimized for data display
-
-**Common Spacing:**
-
-- Small spacing: 4px, 8px (related metrics)
-- Medium spacing: 12px, 16px (inside panels)
-- Large spacing: 24px, 32px (between sections)
-
-### Dashboard Layout
-
-**Information Hierarchy**
-
-Monitoring dashboards prioritize information:
-
-- Top bar: Status summary, alerts
-- Sidebar: Navigation, filtering
-- Main area: Metrics, charts, data
-- Bottom: Logs, details
-
-**Why This Layout?**
-- Critical info at top
-- Navigation always accessible
-- Maximum space for data
-- Familiar dashboard patterns
-
-### Content Max Width
-
-- Dashboard: Full width (fluid)
-- Panels: Flexible grid
-- Sidebar: 240-280px
-- Logs: Full width
-
 ---
 
-## Component Design Decisions
+## 4. Component Stylings
 
 ### Status Indicators
 
@@ -303,207 +251,7 @@ Monitoring dashboards prioritize information:
 
 ---
 
-## Application Scenarios
-
-### Scenario 1: Monitoring Dashboard
-
-**Core Applications:**
-
-- Real-time status indicators
-- Metric cards with live updates
-- Alert panels
-- Service health overview
-
-**Adjustments:**
-
-- Prioritize critical metrics
-- Add customizable layouts
-- Enable alert thresholds
-
-### Scenario 2: Error Tracking
-
-**Core Applications:**
-
-- Error list with severity
-- Stack traces
-- Error grouping
-- Resolution workflow
-
-**Adjustments:**
-
-- Add filtering options
-- Include environment context
-- Enable error assignments
-
-### Scenario 3: Log Management
-
-**Core Applications:**
-
-- Log stream view
-- Search and filter
-- Log details panel
-- Export functionality
-
-**Adjustments:**
-
-- Add syntax highlighting
-- Include time range picker
-- Enable saved searches
-
-### Scenario 4: Incident Management
-
-**Core Applications:**
-
-- Incident timeline
-- Status updates
-- Team collaboration
-- Resolution tracking
-
-**Adjustments:**
-
-- Add escalation workflows
-- Include runbooks
-- Enable integrations
-
-### Scenario 5: Uptime Monitoring
-
-**Core Applications:**
-
-- Service status grid
-- Response time charts
-- Incident history
-- Status page integration
-
-**Adjustments:**
-
-- Add public status page
-- Include SSL monitoring
-- Enable webhook alerts
-
 ---
-
-## Common Mistakes
-
-### Common Errors
-
-#### Error 1: Status Color Confusion
-
-- Wrong: Non-standard status colors
-- Correct: Green=success, Red=error, Yellow=warning
-- Reason: Universal recognition, instant understanding
-
-#### Error 2: Information Overload
-
-- Wrong: Too many metrics visible
-- Correct: Prioritize and group information
-- Reason: Overwhelming, reduces effectiveness
-
-#### Error 3: Slow Updates
-
-- Wrong: Delayed data refresh
-- Correct: Real-time or near real-time updates
-- Reason: Monitoring requires current data
-
-#### Error 4: Poor Contrast
-
-- Wrong: Low contrast text or indicators
-- Correct: High contrast for readability
-- Reason: Dark theme needs strong contrast
-
-#### Error 5: Missing Context
-
-- Wrong: Numbers without comparison
-- Correct: Trends, comparisons, thresholds
-- Reason: Context enables understanding
-
-#### Error 6: Inconsistent Patterns
-
-- Wrong: Different interaction patterns
-- Correct: Consistent design system
-- Reason: Increases cognitive load
-
-### Negative Checklist
-
-- Don't use non-standard status colors
-- Don't overload with information
-- Don't have slow update cycles
-- Don't use low contrast elements
-- Don't show metrics without context
-- Don't create inconsistent patterns
-- Don't ignore accessibility requirements
-
----
-
-## Typography Scale
-
-```css
---font-size-xs: 11px;
---font-size-sm: 12px;
---font-size-base: 14px;
---font-size-md: 16px;
---font-size-lg: 18px;
---font-size-xl: 20px;
---font-size-2xl: 24px;
---font-size-3xl: 32px;
-```
-
-### Font Weights
-
-```css
---font-weight-normal: 400;
---font-weight-medium: 500;
---font-weight-semibold: 600;
---font-weight-bold: 700;
-```
-
-### Font Family
-
-```css
-/* Developer-friendly fonts */
---font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
---font-family-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace;
-```
-
----
-
-## Spacing System
-
-```css
---space-1: 4px;
---space-2: 8px;
---space-3: 12px;
---space-4: 16px;
---space-5: 20px;
---space-6: 24px;
---space-8: 32px;
---space-10: 40px;
-```
-
----
-
-## Border Radius System
-
-```css
---radius-sm: 4px;
---radius-md: 6px;
---radius-lg: 8px;
---radius-xl: 12px;
-```
-
----
-
-## Shadows
-
-```css
---shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
---shadow-md: 0 4px 6px rgba(0, 0, 0, 0.25);
---shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.3);
---shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.3);
-```
-
----
-
-## Component Specifications
 
 ### Status Badge
 
@@ -807,20 +555,241 @@ Monitoring dashboards prioritize information:
 
 ---
 
-## Animations
+---
+
+## 5. Layout Principles
+
+### Spacing Strategy
+
+**8px Grid System - Information Dense**
+
+- All spacing is multiples of 8
+- Compact but readable
+- Optimized for data display
+
+**Common Spacing:**
+
+- Small spacing: 4px, 8px (related metrics)
+- Medium spacing: 12px, 16px (inside panels)
+- Large spacing: 24px, 32px (between sections)
+
+### Dashboard Layout
+
+**Information Hierarchy**
+
+Monitoring dashboards prioritize information:
+
+- Top bar: Status summary, alerts
+- Sidebar: Navigation, filtering
+- Main area: Metrics, charts, data
+- Bottom: Logs, details
+
+**Why This Layout?**
+- Critical info at top
+- Navigation always accessible
+- Maximum space for data
+- Familiar dashboard patterns
+
+### Content Max Width
+
+- Dashboard: Full width (fluid)
+- Panels: Flexible grid
+- Sidebar: 240-280px
+- Logs: Full width
+
+---
+
+---
 
 ```css
---duration-fast: 100ms;
---duration-normal: 150ms;
---duration-slow: 200ms;
-
---ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+--space-1: 4px;
+--space-2: 8px;
+--space-3: 12px;
+--space-4: 16px;
+--space-5: 20px;
+--space-6: 24px;
+--space-8: 32px;
+--space-10: 40px;
 ```
 
 ---
 
-## Best For
+---
 
+```css
+--radius-sm: 4px;
+--radius-md: 6px;
+--radius-lg: 8px;
+--radius-xl: 12px;
+```
+
+---
+
+---
+
+## 6. Depth & Elevation
+
+```css
+--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+--shadow-md: 0 4px 6px rgba(0, 0, 0, 0.25);
+--shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.3);
+--shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+```
+
+---
+
+---
+
+## 7. Do's and Don'ts
+
+### Common Errors
+
+#### Error 1: Status Color Confusion
+
+- Wrong: Non-standard status colors
+- Correct: Green=success, Red=error, Yellow=warning
+- Reason: Universal recognition, instant understanding
+
+#### Error 2: Information Overload
+
+- Wrong: Too many metrics visible
+- Correct: Prioritize and group information
+- Reason: Overwhelming, reduces effectiveness
+
+#### Error 3: Slow Updates
+
+- Wrong: Delayed data refresh
+- Correct: Real-time or near real-time updates
+- Reason: Monitoring requires current data
+
+#### Error 4: Poor Contrast
+
+- Wrong: Low contrast text or indicators
+- Correct: High contrast for readability
+- Reason: Dark theme needs strong contrast
+
+#### Error 5: Missing Context
+
+- Wrong: Numbers without comparison
+- Correct: Trends, comparisons, thresholds
+- Reason: Context enables understanding
+
+#### Error 6: Inconsistent Patterns
+
+- Wrong: Different interaction patterns
+- Correct: Consistent design system
+- Reason: Increases cognitive load
+
+### Negative Checklist
+
+- Don't use non-standard status colors
+- Don't overload with information
+- Don't have slow update cycles
+- Don't use low contrast elements
+- Don't show metrics without context
+- Don't create inconsistent patterns
+- Don't ignore accessibility requirements
+
+---
+
+---
+
+## 8. Responsive Behavior
+
+### Scenario 1: Monitoring Dashboard
+
+**Core Applications:**
+
+- Real-time status indicators
+- Metric cards with live updates
+- Alert panels
+- Service health overview
+
+**Adjustments:**
+
+- Prioritize critical metrics
+- Add customizable layouts
+- Enable alert thresholds
+
+### Scenario 2: Error Tracking
+
+**Core Applications:**
+
+- Error list with severity
+- Stack traces
+- Error grouping
+- Resolution workflow
+
+**Adjustments:**
+
+- Add filtering options
+- Include environment context
+- Enable error assignments
+
+### Scenario 3: Log Management
+
+**Core Applications:**
+
+- Log stream view
+- Search and filter
+- Log details panel
+- Export functionality
+
+**Adjustments:**
+
+- Add syntax highlighting
+- Include time range picker
+- Enable saved searches
+
+### Scenario 4: Incident Management
+
+**Core Applications:**
+
+- Incident timeline
+- Status updates
+- Team collaboration
+- Resolution tracking
+
+**Adjustments:**
+
+- Add escalation workflows
+- Include runbooks
+- Enable integrations
+
+### Scenario 5: Uptime Monitoring
+
+**Core Applications:**
+
+- Service status grid
+- Response time charts
+- Incident history
+- Status page integration
+
+**Adjustments:**
+
+- Add public status page
+- Include SSL monitoring
+- Enable webhook alerts
+
+---
+
+---
+
+## 9. Agent Prompt Guide
+
+### Quick Prompt
+Use this DESIGN.md as the source of truth. Build a page in the **SaaS Dark Style** style.
+
+### Implementation Priorities
+1. Start from the palette and token roles in Section 2.
+2. Apply typography and spacing rhythm before visual polish.
+3. Keep component states (default/hover/focus/active) consistent.
+4. Preserve accessibility and responsive behavior while matching style.
+
+### Theme Identity
+Monitoring, Developer, Reliable, Real-time, Professional
+
+### Best Fit
 - Monitoring dashboards
 - Error tracking platforms
 - Log management systems
